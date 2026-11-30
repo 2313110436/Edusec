@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile for Render.com deployment
-FROM rust:1.85-slim AS builder
+FROM rust:1-slim AS builder
 WORKDIR /app/backend
 COPY backend/Cargo.toml backend/Cargo.lock* ./
 COPY backend/src ./src
