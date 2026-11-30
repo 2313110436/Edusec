@@ -1,0 +1,1413 @@
+
+{
+  "metadata": {
+    "name": "EduSec - Catálogo de Matemáticas",
+    "version": 1,
+    "language": "es",
+    "total_grades": 5,
+    "total_topics": 126
+  },
+  "grades": [
+    {
+      "grade": 1,
+      "title": "Matemáticas - Grado 1",
+      "folder": "grado1",
+      "total_topics": 34,
+      "topics": [
+        {
+          "id": "G1T1",
+          "number": 1,
+          "folder": "tema01",
+          "title": "Números enteros y sus operaciones",
+          "subtopics": [
+            "Posición y desplazamiento según los signos",
+            "Relación de orden y comparación de números enteros"
+          ]
+        },
+        {
+          "id": "G1T2",
+          "number": 2,
+          "folder": "tema02",
+          "title": "Operaciones con números enteros en la recta numérica",
+          "subtopics": [
+            "Adición y sustracción de números enteros en la recta numérica",
+            "Multiplicación de números enteros en la recta numérica (con el mismo signo)",
+            "División de números enteros en la recta numérica"
+          ]
+        },
+        {
+          "id": "G1T3",
+          "number": 3,
+          "folder": "tema03",
+          "title": "Fracciones y sus representaciones",
+          "subtopics": [
+            "Relación entre fracción, decimal y porcentaje"
+          ]
+        },
+        {
+          "id": "G1T4",
+          "number": 4,
+          "folder": "tema04",
+          "title": "Fracciones homogéneas y fracciones equivalentes",
+          "subtopics": [
+            "Concepto de fracción",
+            "Clases de fracción",
+            "Representación en la recta numérica",
+            "Relaciones de orden y comparación de fracciones homogéneas y fracciones equivalentes"
+          ]
+        },
+        {
+          "id": "G1T5",
+          "number": 5,
+          "folder": "tema05",
+          "title": "Operaciones con fracciones",
+          "subtopics": [
+            "Adición y sustracción de fracciones homogéneas y fracciones equivalentes",
+            "Propiedades de la adición de fracciones homogéneas",
+            "Multiplicación de un número entero por una fracción. Propiedades de la multiplicación de números enteros por una fracción"
+          ]
+        },
+        {
+          "id": "G1T6",
+          "number": 6,
+          "folder": "tema06",
+          "title": "Fracciones decimales",
+          "subtopics": [
+            "Comparación de fracciones decimales",
+            "Números decimales y valor posicional"
+          ]
+        },
+        {
+          "id": "G1T7",
+          "number": 7,
+          "folder": "tema07",
+          "title": "Operaciones con números decimales",
+          "subtopics": [
+            "Adición y sustracción con decimales hasta la centésima",
+            "Multiplicación y división con decimales"
+          ]
+        },
+        {
+          "id": "G1T8",
+          "number": 8,
+          "folder": "tema08",
+          "title": "Aproximación en expresiones decimales (hasta la centésima)",
+          "subtopics": [
+            "Redondeo por exceso y defecto; truncamiento de decimales"
+          ]
+        },
+        {
+          "id": "G1T9",
+          "number": 9,
+          "folder": "tema09",
+          "title": "Problemas que incluyan unidades de masa (kilogramo, gramo), decimales y fracciones, hasta dos etapas",
+          "subtopics": [
+            "Problemas de comparación – igualación, comparación – comparación, igualación – igualación",
+            "Operaciones combinadas entre fracciones y expresiones decimales"
+          ]
+        },
+        {
+          "id": "G1T10",
+          "number": 10,
+          "folder": "tema10",
+          "title": "Aumento y descuento porcentual",
+          "subtopics": [
+            "Aumento porcentual",
+            "Descuento porcentual"
+          ]
+        },
+        {
+          "id": "G1T11",
+          "number": 11,
+          "folder": "tema11",
+          "title": "Patrones",
+          "subtopics": [
+            "Patrones aditivos con fracciones",
+            "Patrones gráficos por traslación y rotación",
+            "Patrones multiplicativos con números naturales",
+            "Patrones recursivos de primer orden"
+          ]
+        },
+        {
+          "id": "G1T12",
+          "number": 12,
+          "folder": "tema12",
+          "title": "Igualdad",
+          "subtopics": [
+            "Propiedades de la igualdad: propiedad reflexiva, simétrica y transitiva, monotonía de la adición, monotonía de la multiplicación y división",
+            "Ecuación de primer grado y su resolución empleando propiedades"
+          ]
+        },
+        {
+          "id": "G1T13",
+          "number": 13,
+          "folder": "tema13",
+          "title": "Ecuaciones de la forma: ax+b=0, a y b ∈ Q, a ≠ 0",
+          "subtopics": [
+            "Resolución utilizando propiedades de la adición y de la multiplicación"
+          ]
+        },
+        {
+          "id": "G1T14",
+          "number": 14,
+          "folder": "tema14",
+          "title": "Resolución de problemas de ecuaciones de primer grado",
+          "subtopics": [
+            "Problemas de edades",
+            "Problemas de reparto"
+          ]
+        },
+        {
+          "id": "G1T15",
+          "number": 15,
+          "folder": "tema15",
+          "title": "Inecuaciones de la forma: ax+b>0, ax+b<0, ax+b≤0, ax+b≥0; a y b ∈ Q",
+          "subtopics": [
+            "Definición. Símbolos utilizados: <, >, ≤, ≥"
+          ]
+        },
+        {
+          "id": "G1T16",
+          "number": 16,
+          "folder": "tema16",
+          "title": "Resolución de problemas de inecuaciones de primer grado",
+          "subtopics": [
+            "Problemas relativos a: edades, dinero, movimiento, trabajo conjunto y de comparación algebraica"
+          ]
+        },
+        {
+          "id": "G1T17",
+          "number": 17,
+          "folder": "tema17",
+          "title": "Magnitudes directamente proporcionales",
+          "subtopics": [
+            "Magnitudes directamente proporcionales, constante de proporcionalidad directa y razón proporcional"
+          ]
+        },
+        {
+          "id": "G1T18",
+          "number": 18,
+          "folder": "tema18",
+          "title": "Función lineal",
+          "subtopics": [
+            "Función lineal de la forma: f(x)=ax",
+            "Variables y par ordenado. Representación en el plano cartesiano"
+          ]
+        },
+        {
+          "id": "G1T19",
+          "number": 19,
+          "folder": "tema19",
+          "title": "Función lineal, problemas",
+          "subtopics": [
+            "Problemas de ajuste lineal de datos (interpolación), modelación de ingresos, costos variables",
+            "Extrapolación",
+            "Interpretación de pendiente positiva y negativa (idea de función afín: f(x)=ax+b). Problemas de crecimiento y decrecimiento"
+          ]
+        },
+        {
+          "id": "G1T20",
+          "number": 20,
+          "folder": "tema20",
+          "title": "Escala",
+          "subtopics": [
+            "Representación. Identificación en mapas y planos",
+            "Tipos de escala numérica y gráfica según su expresión y valores",
+            "Interpretación de medidas a escala en mapas y planos"
+          ]
+        },
+        {
+          "id": "G1T21",
+          "number": 21,
+          "folder": "tema21",
+          "title": "Plano cartesiano",
+          "subtopics": [
+            "Localización de objetos en mapas con coordenadas"
+          ]
+        },
+        {
+          "id": "G1T22",
+          "number": 22,
+          "folder": "tema22",
+          "title": "Construcción de figuras geométricas",
+          "subtopics": [
+            "Recta, segmentos paralelos, secantes, ángulos en la construcción de figuras triangulares y cuadrangulares",
+            "Construcción de triángulos con regla y compás",
+            "Construcción de cuadriláteros con regla y compás"
+          ]
+        },
+        {
+          "id": "G1T23",
+          "number": 23,
+          "folder": "tema23",
+          "title": "Figuras bidimensionales",
+          "subtopics": [
+            "Triángulos: clasificación y propiedades",
+            "Cuadriláteros: clasificación y propiedades"
+          ]
+        },
+        {
+          "id": "G1T24",
+          "number": 24,
+          "folder": "tema24",
+          "title": "Medidas de figuras bidimensionales",
+          "subtopics": [
+            "Lado, perímetro y área de formas compuestas (por composición de formas rectangulares)",
+            "Lado, perímetro, área de triángulos y cuadriláteros"
+          ]
+        },
+        {
+          "id": "G1T25",
+          "number": 25,
+          "folder": "tema25",
+          "title": "Formas tridimensionales",
+          "subtopics": [
+            "Desarrollo de cuerpos geométricos (prismas de base rectangular y triangular)",
+            "Vistas de cuerpos geométricos compuestos (unidades referenciales)"
+          ]
+        },
+        {
+          "id": "G1T26",
+          "number": 26,
+          "folder": "tema26",
+          "title": "Medidas de formas tridimensionales",
+          "subtopics": [
+            "Área lateral y total de prismas de base rectangular y triangular. Medidas de ángulos de prismas"
+          ]
+        },
+        {
+          "id": "G1T27",
+          "number": 27,
+          "folder": "tema27",
+          "title": "Transformaciones geométricas isométricas",
+          "subtopics": [
+            "Transformaciones geométricas para la construcción de figuras triangulares y cuadrangulares congruentes por traslación",
+            "Transformaciones geométricas para la construcción de figuras triangulares y cuadrangulares semejantes (ampliación/reducción) por escalamiento"
+          ]
+        },
+        {
+          "id": "G1T28",
+          "number": 28,
+          "folder": "tema28",
+          "title": "Conceptos básicos de estadística",
+          "subtopics": [
+            "Población",
+            "Muestra"
+          ]
+        },
+        {
+          "id": "G1T29",
+          "number": 29,
+          "folder": "tema29",
+          "title": "Variables estadísticas",
+          "subtopics": [
+            "Variables cuantitativas discretas",
+            "Variables cualitativas"
+          ]
+        },
+        {
+          "id": "G1T30",
+          "number": 30,
+          "folder": "tema30",
+          "title": "Recolección de datos",
+          "subtopics": [
+            "Diseño de cuestionario simple",
+            "Diseño de preguntas cerradas (Sí/No, opción múltiple)",
+            "Selección de muestra aleatoria simple"
+          ]
+        },
+        {
+          "id": "G1T31",
+          "number": 31,
+          "folder": "tema31",
+          "title": "Organización y presentación de datos",
+          "subtopics": [
+            "Tablas de frecuencias para datos no agrupados",
+            "Gráficos estadísticos para datos cualitativos"
+          ]
+        },
+        {
+          "id": "G1T32",
+          "number": 32,
+          "folder": "tema32",
+          "title": "Medidas estadísticas",
+          "subtopics": [
+            "Medidas de tendencia central: media y moda para datos no agrupados"
+          ]
+        },
+        {
+          "id": "G1T33",
+          "number": 33,
+          "folder": "tema33",
+          "title": "Sucesos",
+          "subtopics": [
+            "Sucesos aleatorios y deterministas",
+            "Tipos de sucesos. Sucesos seguros, probables e imposibles. Escala cualitativa y cuantitativa de la probabilidad"
+          ]
+        },
+        {
+          "id": "G1T34",
+          "number": 34,
+          "folder": "tema34",
+          "title": "Eventos probabilísticos",
+          "subtopics": [
+            "Espacio muestral y sucesos. Probabilidad de sucesos (Regla de Laplace)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "title": "Matemáticas - Grado 2",
+      "folder": "grado2",
+      "total_topics": 24,
+      "topics": [
+        {
+          "id": "G2T1",
+          "number": 1,
+          "folder": "tema01",
+          "title": "Números enteros y sus operaciones",
+          "subtopics": [
+            "Representación de los números enteros en la recta numérica",
+            "Valor absoluto de un número entero",
+            "Relación de orden y comparación entre números enteros"
+          ]
+        },
+        {
+          "id": "G2T2",
+          "number": 2,
+          "folder": "tema02",
+          "title": "Operaciones con números enteros",
+          "subtopics": [
+            "Adición de números enteros en la recta numérica",
+            "Sustracción de números enteros en la recta numérica",
+            "Multiplicación de números enteros",
+            "División de números enteros"
+          ]
+        },
+        {
+          "id": "G2T3",
+          "number": 3,
+          "folder": "tema03",
+          "title": "Fracciones heterogéneas",
+          "subtopics": [
+            "Concepto de fracción heterogénea",
+            "Homogeneización de fracciones heterogéneas",
+            "Relación de orden y comparación entre fracciones"
+          ]
+        },
+        {
+          "id": "G2T4",
+          "number": 4,
+          "folder": "tema04",
+          "title": "Operaciones con fracciones heterogéneas",
+          "subtopics": [
+            "Adición y sustracción de fracciones heterogéneas",
+            "Propiedades de la adición",
+            "Multiplicación de fracciones heterogéneas",
+            "División de fracciones heterogéneas"
+          ]
+        },
+        {
+          "id": "G2T5",
+          "number": 5,
+          "folder": "tema05",
+          "title": "Operaciones con decimales",
+          "subtopics": [
+            "Adición y sustracción con decimales hasta la milésima",
+            "Multiplicación y división con decimales hasta la milésima"
+          ]
+        },
+        {
+          "id": "G2T6",
+          "number": 6,
+          "folder": "tema06",
+          "title": "Descuentos y aumentos porcentuales sucesivos",
+          "subtopics": [
+            "Descuentos porcentuales sucesivos",
+            "Aumentos porcentuales sucesivos"
+          ]
+        },
+        {
+          "id": "G2T7",
+          "number": 7,
+          "folder": "tema07",
+          "title": "Impuesto general a las ventas (IGV) y variación porcentual",
+          "subtopics": [
+            "Impuesto general a las ventas (IGV)",
+            "Variación porcentual"
+          ]
+        },
+        {
+          "id": "G2T8",
+          "number": 8,
+          "folder": "tema08",
+          "title": "Patrones",
+          "subtopics": [
+            "Patrones gráficos"
+          ]
+        },
+        {
+          "id": "G2T9",
+          "number": 9,
+          "folder": "tema09",
+          "title": "Progresión aritmética",
+          "subtopics": [
+            "Regla de formación de una progresión aritmética",
+            "Término n-ésimo de una progresión aritmética (an)",
+            "Suma de términos de una progresión aritmética",
+            "Interpolación de términos en una progresión aritmética"
+          ]
+        },
+        {
+          "id": "G2T10",
+          "number": 10,
+          "folder": "tema10",
+          "title": "Ecuaciones lineales de la forma ax + b = 0; a, b ∈ ℚ, a ≠ 0",
+          "subtopics": [
+            "Definición de la ecuación",
+            "Propiedades de las ecuaciones lineales"
+          ]
+        },
+        {
+          "id": "G2T11",
+          "number": 11,
+          "folder": "tema11",
+          "title": "Inecuaciones lineales de las formas ax ± b < 0, ax ± b > 0, ax ± b ≤ 0, ax ± b ≥ 0, ∀ a ∈ ℚ, a ≠ 0",
+          "subtopics": [
+            "Definición y propiedades"
+          ]
+        },
+        {
+          "id": "G2T12",
+          "number": 12,
+          "folder": "tema12",
+          "title": "Magnitudes proporcionales",
+          "subtopics": [
+            "Magnitudes directamente proporcionales",
+            "Magnitudes inversamente proporcionales"
+          ]
+        },
+        {
+          "id": "G2T13",
+          "number": 13,
+          "folder": "tema13",
+          "title": "Función lineal",
+          "subtopics": [
+            "Función lineal y su representación",
+            "Pendiente de la gráfica de una función lineal",
+            "Función lineal afín y su representación"
+          ]
+        },
+        {
+          "id": "G2T14",
+          "number": 14,
+          "folder": "tema14",
+          "title": "Escala",
+          "subtopics": [
+            "Representación e identificación en mapas y planos"
+          ]
+        },
+        {
+          "id": "G2T15",
+          "number": 15,
+          "folder": "tema15",
+          "title": "Formas bidimensionales",
+          "subtopics": [
+            "Triángulos y su clasificación",
+            "Propiedades de los triángulos",
+            "Congruencia de triángulos",
+            "Cuadriláteros y su clasificación",
+            "Propiedades de los cuadriláteros"
+          ]
+        },
+        {
+          "id": "G2T16",
+          "number": 16,
+          "folder": "tema16",
+          "title": "Medidas de formas bidimensionales",
+          "subtopics": [
+            "Perímetro y área de triángulos",
+            "Perímetro y área de formas regulares compuestas (triángulos y cuadriláteros)"
+          ]
+        },
+        {
+          "id": "G2T17",
+          "number": 17,
+          "folder": "tema17",
+          "title": "Formas tridimensionales",
+          "subtopics": [
+            "Prismas. Clasificación",
+            "Desarrollo plano de prismas",
+            "Pirámides. Clasificación",
+            "Vistas ortogonales"
+          ]
+        },
+        {
+          "id": "G2T18",
+          "number": 18,
+          "folder": "tema18",
+          "title": "Medidas de formas tridimensionales",
+          "subtopics": [
+            "Área lateral y total de un prisma",
+            "Volumen de un prisma",
+            "Área lateral y total de una pirámide",
+            "Volumen de una pirámide",
+            "Área lateral y total de un cilindro",
+            "Volumen de un cilindro"
+          ]
+        },
+        {
+          "id": "G2T19",
+          "number": 19,
+          "folder": "tema19",
+          "title": "Transformaciones geométricas",
+          "subtopics": [
+            "Ampliación y reducción de figuras en el plano cartesiano",
+            "Traslación",
+            "Rotación",
+            "Simetría axial (reflexión)",
+            "Composición de transformaciones"
+          ]
+        },
+        {
+          "id": "G2T20",
+          "number": 20,
+          "folder": "tema20",
+          "title": "Conceptos básicos de estadística",
+          "subtopics": [
+            "Población y muestra",
+            "Variables estadísticas y recolección de datos"
+          ]
+        },
+        {
+          "id": "G2T21",
+          "number": 21,
+          "folder": "tema21",
+          "title": "Organización y presentación de datos",
+          "subtopics": [
+            "Tablas de distribución de frecuencias para datos no agrupados",
+            "Gráficos estadísticos para datos no agrupados",
+            "Tablas de distribución de frecuencias para datos agrupados",
+            "Gráficos estadísticos para datos agrupados"
+          ]
+        },
+        {
+          "id": "G2T22",
+          "number": 22,
+          "folder": "tema22",
+          "title": "Medidas estadísticas",
+          "subtopics": [
+            "Medidas de tendencia central: moda para datos no agrupados",
+            "Medidas de tendencia central: mediana para datos no agrupados",
+            "Medidas de tendencia central: media aritmética para datos no agrupados"
+          ]
+        },
+        {
+          "id": "G2T23",
+          "number": 23,
+          "folder": "tema23",
+          "title": "Sucesos",
+          "subtopics": [
+            "Experimentos determinísticos y aleatorios",
+            "Tipos de sucesos"
+          ]
+        },
+        {
+          "id": "G2T24",
+          "number": 24,
+          "folder": "tema24",
+          "title": "Eventos probabilísticos",
+          "subtopics": [
+            "Espacio muestral y suceso",
+            "Probabilidad frecuencial",
+            "Regla de Laplace (expresión decimal y porcentual)"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "title": "Matemáticas - Grado 3",
+      "folder": "grado3",
+      "total_topics": 25,
+      "topics": [
+        {
+          "id": "G3T1",
+          "number": 1,
+          "folder": "tema01",
+          "title": "Números racionales (ℚ)",
+          "subtopics": [
+            "Expresión decimal de un número racional",
+            "Fracción generatriz de una expresión decimal",
+            "Representación en la recta numérica de los números racionales",
+            "Relación de orden de los números racionales",
+            "Densidad de los números racionales"
+          ]
+        },
+        {
+          "id": "G3T2",
+          "number": 2,
+          "folder": "tema02",
+          "title": "Operaciones con números racionales y propiedades",
+          "subtopics": [
+            "Adición y sustracción de números racionales",
+            "Multiplicación de números racionales",
+            "División de números racionales",
+            "Potenciación de números racionales con exponente positivo",
+            "Propiedades de la potenciación de números racionales"
+          ]
+        },
+        {
+          "id": "G3T3",
+          "number": 3,
+          "folder": "tema03",
+          "title": "Notación exponencial y científica",
+          "subtopics": [
+            "Notación científica"
+          ]
+        },
+        {
+          "id": "G3T4",
+          "number": 4,
+          "folder": "tema04",
+          "title": "Sistema Internacional de Unidades",
+          "subtopics": [
+            "Conversión de unidades de masa",
+            "Conversión de unidades de temperatura"
+          ]
+        },
+        {
+          "id": "G3T5",
+          "number": 5,
+          "folder": "tema05",
+          "title": "Progresión geométrica (P. G.)",
+          "subtopics": [
+            "Regla de formación y término general (an)",
+            "Suma de los n primeros términos de una P. G. (Sn)"
+          ]
+        },
+        {
+          "id": "G3T6",
+          "number": 6,
+          "folder": "tema06",
+          "title": "Ecuaciones lineales de las formas ax + b = 0; a, b ∈ ℕ y a ≠ 0",
+          "subtopics": [
+            "Ecuaciones con infinitas soluciones y sin solución"
+          ]
+        },
+        {
+          "id": "G3T7",
+          "number": 7,
+          "folder": "tema07",
+          "title": "Sistema de ecuaciones lineales",
+          "subtopics": [
+            "Sistema de ecuaciones lineales con dos incógnitas",
+            "Resolución con el método gráfico",
+            "Resolución con el método de sustitución"
+          ]
+        },
+        {
+          "id": "G3T8",
+          "number": 8,
+          "folder": "tema08",
+          "title": "Ecuaciones cuadráticas",
+          "subtopics": [
+            "Ecuación cuadrática",
+            "Ecuaciones cuadráticas incompletas de las formas ax² + c = 0 y ax² + bx = 0"
+          ]
+        },
+        {
+          "id": "G3T9",
+          "number": 9,
+          "folder": "tema09",
+          "title": "Inecuaciones lineales",
+          "subtopics": [
+            "Inecuaciones lineales con una incógnita de las formas ax ± b < 0; ax ± b > 0; ax ± b ≤ 0; ax ± b ≥ 0; a ∈ ℕ y a ≠ 0",
+            "Propiedades de las inecuaciones"
+          ]
+        },
+        {
+          "id": "G3T10",
+          "number": 10,
+          "folder": "tema10",
+          "title": "Magnitudes proporcionales",
+          "subtopics": [
+            "Magnitudes directamente proporcionales",
+            "Magnitudes inversamente proporcionales",
+            "Magnitudes proporcionales compuestas",
+            "Magnitudes proporcionales y regla de tres"
+          ]
+        },
+        {
+          "id": "G3T11",
+          "number": 11,
+          "folder": "tema11",
+          "title": "Interés simple",
+          "subtopics": [
+            "Concepto de interés simple",
+            "Equivalencias entre tasas de interés"
+          ]
+        },
+        {
+          "id": "G3T12",
+          "number": 12,
+          "folder": "tema12",
+          "title": "Función lineal y lineal afín",
+          "subtopics": [
+            "Función lineal",
+            "Función lineal afín",
+            "Función lineal y lineal afín con pendiente negativa"
+          ]
+        },
+        {
+          "id": "G3T13",
+          "number": 13,
+          "folder": "tema13",
+          "title": "Función cuadrática",
+          "subtopics": [
+            "Concepto de función cuadrática",
+            "Función cuadrática de la forma f(x) = ax²",
+            "Función cuadrática de la forma f(x) = ax² + c",
+            "Función cuadrática de la forma f(x) = ax² + bx"
+          ]
+        },
+        {
+          "id": "G3T14",
+          "number": 14,
+          "folder": "tema14",
+          "title": "Escala",
+          "subtopics": [
+            "Factores de escala en figuras y cuerpos geométricos",
+            "Mapas: curvas de nivel"
+          ]
+        },
+        {
+          "id": "G3T15",
+          "number": 15,
+          "folder": "tema15",
+          "title": "Formas bidimensionales",
+          "subtopics": [
+            "Clasificación de triángulos",
+            "Clasificación de cuadriláteros",
+            "Rectas y puntos notables en el triángulo",
+            "Triángulos congruentes",
+            "Criterios de congruencia",
+            "Triángulos semejantes",
+            "Criterios de semejanza"
+          ]
+        },
+        {
+          "id": "G3T16",
+          "number": 16,
+          "folder": "tema16",
+          "title": "Medidas de formas bidimensionales",
+          "subtopics": [
+            "Perímetro de formas bidimensionales compuestas",
+            "Áreas de formas bidimensionales compuestas",
+            "Razones trigonométricas en triángulos rectángulos",
+            "Triángulos rectángulos notables",
+            "Razones trigonométricas en triángulos rectángulos notables"
+          ]
+        },
+        {
+          "id": "G3T17",
+          "number": 17,
+          "folder": "tema17",
+          "title": "Formas tridimensionales",
+          "subtopics": [
+            "Prismas rectos regulares e irregulares",
+            "Proyección ortogonal",
+            "Vistas ortogonales"
+          ]
+        },
+        {
+          "id": "G3T18",
+          "number": 18,
+          "folder": "tema18",
+          "title": "Medidas de formas tridimensionales",
+          "subtopics": [
+            "Prisma recto: área lateral y total",
+            "Pirámide regular: área lateral y total",
+            "Volumen del prisma recto y pirámide regular",
+            "Cilindro recto: área y volumen"
+          ]
+        },
+        {
+          "id": "G3T19",
+          "number": 19,
+          "folder": "tema19",
+          "title": "Transformaciones geométricas isométricas",
+          "subtopics": [
+            "Traslación",
+            "Rotación",
+            "Simetría axial y central",
+            "Composición de isometrías"
+          ]
+        },
+        {
+          "id": "G3T20",
+          "number": 20,
+          "folder": "tema20",
+          "title": "Transformaciones geométricas",
+          "subtopics": [
+            "Homotecias"
+          ]
+        },
+        {
+          "id": "G3T21",
+          "number": 21,
+          "folder": "tema21",
+          "title": "Conceptos básicos de estadística",
+          "subtopics": [
+            "Población, muestra y tipo de muestreo"
+          ]
+        },
+        {
+          "id": "G3T22",
+          "number": 22,
+          "folder": "tema22",
+          "title": "Recolección de datos",
+          "subtopics": [
+            "Encuesta y observación"
+          ]
+        },
+        {
+          "id": "G3T23",
+          "number": 23,
+          "folder": "tema23",
+          "title": "Organización y presentación de datos",
+          "subtopics": [
+            "Tabla de frecuencias para datos no agrupados",
+            "Gráficos estadísticos para datos no agrupados",
+            "Tabla de frecuencias para datos agrupados",
+            "Gráficos estadísticos para datos agrupados"
+          ]
+        },
+        {
+          "id": "G3T24",
+          "number": 24,
+          "folder": "tema24",
+          "title": "Medidas estadísticas",
+          "subtopics": [
+            "Medidas de tendencia central: media aritmética para datos agrupados",
+            "Medidas de tendencia central: mediana para datos agrupados",
+            "Medidas de tendencia central: moda para datos agrupados",
+            "Medidas de dispersión: rango para datos no agrupados",
+            "Medidas de dispersión: varianza y desviación estándar para datos no agrupados"
+          ]
+        },
+        {
+          "id": "G3T25",
+          "number": 25,
+          "folder": "tema25",
+          "title": "Eventos probabilísticos",
+          "subtopics": [
+            "Probabilidad de sucesos independientes",
+            "Probabilidad de sucesos dependientes"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "title": "Matemáticas - Grado 4",
+      "folder": "grado4",
+      "total_topics": 22,
+      "topics": [
+        {
+          "id": "G4T1",
+          "number": 1,
+          "folder": "tema01",
+          "title": "Número racional",
+          "subtopics": [
+            "Expresión decimal",
+            "Fracción generatriz"
+          ]
+        },
+        {
+          "id": "G4T2",
+          "number": 2,
+          "folder": "tema02",
+          "title": "Operaciones con números racionales y notación científica",
+          "subtopics": [
+            "Adición y sustracción con números racionales",
+            "Multiplicación y división con números racionales",
+            "Potenciación con números racionales",
+            "Notación científica"
+          ]
+        },
+        {
+          "id": "G4T3",
+          "number": 3,
+          "folder": "tema03",
+          "title": "Operaciones con números racionales",
+          "subtopics": [
+            "Intervalos con números racionales y su representación",
+            "Operaciones con intervalos: unión e intersección",
+            "Operaciones con intervalos: diferencia, diferencia simétrica y complemento"
+          ]
+        },
+        {
+          "id": "G4T4",
+          "number": 4,
+          "folder": "tema04",
+          "title": "Magnitudes derivadas",
+          "subtopics": [
+            "Velocidad y aceleración"
+          ]
+        },
+        {
+          "id": "G4T5",
+          "number": 5,
+          "folder": "tema05",
+          "title": "Variación porcentual, interés, amortización y términos financieros",
+          "subtopics": [
+            "Tasa de variación y variación porcentual, términos financieros",
+            "Interés simple y compuesto",
+            "Sistemas de amortización con cuota constante"
+          ]
+        },
+        {
+          "id": "G4T6",
+          "number": 6,
+          "folder": "tema06",
+          "title": "Progresión geométrica (P. G.)",
+          "subtopics": [
+            "Suma de términos de una P. G. (Sn)"
+          ]
+        },
+        {
+          "id": "G4T7",
+          "number": 7,
+          "folder": "tema07",
+          "title": "Ecuaciones cuadráticas",
+          "subtopics": [
+            "Ecuaciones cuadráticas de la forma ax² + bx + c = 0",
+            "Resolución con el método de factorización y completando cuadrados"
+          ]
+        },
+        {
+          "id": "G4T8",
+          "number": 8,
+          "folder": "tema08",
+          "title": "Sistemas de ecuaciones lineales",
+          "subtopics": [
+            "Sistemas de ecuaciones lineales con dos incógnitas",
+            "Métodos de resolución: sustitución, igualación, reducción y gráfico"
+          ]
+        },
+        {
+          "id": "G4T9",
+          "number": 9,
+          "folder": "tema09",
+          "title": "Sistema de inecuaciones y región factible",
+          "subtopics": [
+            "Sistema de inecuaciones de primer grado con dos incógnitas",
+            "Tipos de soluciones en sistemas de inecuaciones",
+            "Método de resolución y su representación gráfica",
+            "Método de optimización: la región factible"
+          ]
+        },
+        {
+          "id": "G4T10",
+          "number": 10,
+          "folder": "tema10",
+          "title": "Función cuadrática",
+          "subtopics": [
+            "Función cuadrática de la forma f(x) = ax² + bx + c: definición",
+            "Representación e identificación del dominio y rango de una función cuadrática",
+            "Función cuadrática de la forma f(x) = ax² + bx + c: tipos de problemas",
+            "Función cuadrática de la forma f(x) = ax² + bx + c: formas de representación",
+            "Función cuadrática de la forma f(x) = ax² + bx + c: transformaciones gráficas"
+          ]
+        },
+        {
+          "id": "G4T11",
+          "number": 11,
+          "folder": "tema11",
+          "title": "Función exponencial",
+          "subtopics": [
+            "Función exponencial f(x) = aˣ: representación tabular y gráfica, y propiedades"
+          ]
+        },
+        {
+          "id": "G4T12",
+          "number": 12,
+          "folder": "tema12",
+          "title": "Escala",
+          "subtopics": [
+            "Escala de reducción y ampliación",
+            "Mapas: curvas de nivel y distancias"
+          ]
+        },
+        {
+          "id": "G4T13",
+          "number": 13,
+          "folder": "tema13",
+          "title": "Formas bidimensionales",
+          "subtopics": [
+            "Triángulos y cuadriláteros",
+            "Triángulos: líneas y puntos notables",
+            "Circunferencia: propiedades",
+            "Cuadriláteros inscritos y circunscritos en una circunferencia"
+          ]
+        },
+        {
+          "id": "G4T14",
+          "number": 14,
+          "folder": "tema14",
+          "title": "Medidas de formas bidimensionales",
+          "subtopics": [
+            "Razones trigonométricas de ángulos agudos y notables",
+            "Identidades trigonométricas",
+            "Ángulos de elevación y de depresión",
+            "Polígonos irregulares: área y perímetro",
+            "Sólidos compuestos: área y volumen"
+          ]
+        },
+        {
+          "id": "G4T15",
+          "number": 15,
+          "folder": "tema15",
+          "title": "Formas tridimensionales",
+          "subtopics": [
+            "Pirámides de base regular: propiedades",
+            "Tronco de prisma recto y pirámide: propiedades",
+            "Cono de revolución: propiedades",
+            "Esfera: propiedades",
+            "Tronco de cono: propiedades",
+            "Construcción de figuras a partir de proyecciones ortogonales"
+          ]
+        },
+        {
+          "id": "G4T16",
+          "number": 16,
+          "folder": "tema16",
+          "title": "Medidas de formas tridimensionales",
+          "subtopics": [
+            "Prismas de base regular: área lateral, total y volumen",
+            "Cilindro de revolución: área y volumen",
+            "Sólidos compuestos: área y volumen"
+          ]
+        },
+        {
+          "id": "G4T17",
+          "number": 17,
+          "folder": "tema17",
+          "title": "Transformaciones geométricas isométricas",
+          "subtopics": [
+            "Simetría axial y central",
+            "Traslaciones y rotaciones"
+          ]
+        },
+        {
+          "id": "G4T18",
+          "number": 18,
+          "folder": "tema18",
+          "title": "Transformaciones geométricas",
+          "subtopics": [
+            "Homotecia directa",
+            "Homotecia inversa",
+            "Combinaciones de isometrías y homotecias"
+          ]
+        },
+        {
+          "id": "G4T19",
+          "number": 19,
+          "folder": "tema19",
+          "title": "Localización y movimiento en el plano y el espacio",
+          "subtopics": [
+            "Distancia entre dos puntos y punto medio de un segmento",
+            "Ecuación de la recta: forma punto-pendiente, ordinaria y general"
+          ]
+        },
+        {
+          "id": "G4T20",
+          "number": 20,
+          "folder": "tema20",
+          "title": "Organización y representación de datos",
+          "subtopics": [
+            "Tablas de frecuencias para datos agrupados y no agrupados",
+            "Gráficos estadísticos: histograma y polígono de frecuencias para datos agrupados"
+          ]
+        },
+        {
+          "id": "G4T21",
+          "number": 21,
+          "folder": "tema21",
+          "title": "Medidas estadísticas",
+          "subtopics": [
+            "Medidas de tendencia central: media aritmética, mediana y moda para datos agrupados",
+            "Medidas de tendencia central: análisis de sesgo en las medidas",
+            "Medidas de dispersión: rango, desviación media y estándar, coeficiente de variación",
+            "Medidas de localización: cuantiles",
+            "Medidas de correlación entre dos variables y diagrama de dispersión"
+          ]
+        },
+        {
+          "id": "G4T22",
+          "number": 22,
+          "folder": "tema22",
+          "title": "Eventos probabilísticos",
+          "subtopics": [
+            "Probabilidad de sucesos equiprobables: regla de Laplace, propiedades",
+            "Probabilidad de sucesos mutuamente excluyentes y no excluyentes: regla de la adición",
+            "Probabilidad de sucesos independientes y dependientes"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "title": "Matemáticas - Grado 5",
+      "folder": "grado5",
+      "total_topics": 21,
+      "topics": [
+        {
+          "id": "G5T1",
+          "number": 1,
+          "folder": "tema01",
+          "title": "Números reales",
+          "subtopics": [
+            "Números irracionales",
+            "Números reales en la recta numérica, operaciones"
+          ]
+        },
+        {
+          "id": "G5T2",
+          "number": 2,
+          "folder": "tema02",
+          "title": "Números reales y operaciones",
+          "subtopics": [
+            "Intervalos con números reales: representación simbólica, conjuntista y gráfica",
+            "Operaciones con intervalos: unión, intersección, diferencia, complemento, diferencia simétrica"
+          ]
+        },
+        {
+          "id": "G5T3",
+          "number": 3,
+          "folder": "tema03",
+          "title": "Magnitudes derivadas",
+          "subtopics": [
+            "Velocidad y aceleración"
+          ]
+        },
+        {
+          "id": "G5T4",
+          "number": 4,
+          "folder": "tema04",
+          "title": "Variación porcentual, intereses, amortización y términos financieros",
+          "subtopics": [
+            "Tasa de variación y variación porcentual",
+            "Interés simple y compuesto",
+            "Sistema de amortización con cuota constante"
+          ]
+        },
+        {
+          "id": "G5T5",
+          "number": 5,
+          "folder": "tema05",
+          "title": "Sucesiones",
+          "subtopics": [
+            "Definición de una sucesión",
+            "Sucesión convergente",
+            "Sucesión divergente",
+            "Sucesión oscilante"
+          ]
+        },
+        {
+          "id": "G5T6",
+          "number": 6,
+          "folder": "tema06",
+          "title": "Progresión geométrica (P. G.)",
+          "subtopics": [
+            "Regla de formación y término general (an)",
+            "Suma de términos de una P. G. (Sn)",
+            "Suma de una progresión geométrica infinita"
+          ]
+        },
+        {
+          "id": "G5T7",
+          "number": 7,
+          "folder": "tema07",
+          "title": "Sistema de ecuaciones lineales",
+          "subtopics": [
+            "Sistema de ecuaciones lineales con dos incógnitas",
+            "Resolución con el método de igualación",
+            "Resolución con el método de sustitución",
+            "Resolución con el método de eliminación o reducción"
+          ]
+        },
+        {
+          "id": "G5T8",
+          "number": 8,
+          "folder": "tema08",
+          "title": "Sistema de inecuaciones lineales",
+          "subtopics": [
+            "Sistema de inecuaciones lineales con dos incógnitas",
+            "Método de resolución y su representación gráfica",
+            "Método de optimización: la región factible"
+          ]
+        },
+        {
+          "id": "G5T9",
+          "number": 9,
+          "folder": "tema09",
+          "title": "Función cuadrática",
+          "subtopics": [
+            "Elementos y gráfica de una función cuadrática",
+            "Máximo y mínimo de una función cuadrática",
+            "Transformaciones gráficas: desplazamiento vertical",
+            "Transformaciones gráficas: desplazamiento horizontal",
+            "Transformaciones gráficas: simetría, alargamiento, contracción",
+            "Transformaciones gráficas: familia de parábolas"
+          ]
+        },
+        {
+          "id": "G5T10",
+          "number": 10,
+          "folder": "tema10",
+          "title": "Función exponencial",
+          "subtopics": [
+            "Función exponencial de la forma f(x) = bˣ: definición",
+            "Gráfica de una función exponencial",
+            "Transformaciones gráficas de una función exponencial"
+          ]
+        },
+        {
+          "id": "G5T11",
+          "number": 11,
+          "folder": "tema11",
+          "title": "Escala",
+          "subtopics": [
+            "Factores de escala en figuras y cuerpos geométricos",
+            "Mapa: escala topográfica",
+            "Mapa: curvas de nivel"
+          ]
+        },
+        {
+          "id": "G5T12",
+          "number": 12,
+          "folder": "tema12",
+          "title": "Formas tridimensionales",
+          "subtopics": [
+            "Proyección ortogonal",
+            "Vistas ortogonales"
+          ]
+        },
+        {
+          "id": "G5T13",
+          "number": 13,
+          "folder": "tema13",
+          "title": "Medidas de formas bidimensionales",
+          "subtopics": [
+            "Razones trigonométricas de ángulos agudos",
+            "Razones trigonométricas de ángulos agudos y notables",
+            "Razones trigonométricas de ángulos complementarios",
+            "Razones trigonométricas recíprocas de un ángulo",
+            "Ángulo de elevación y de depresión (aplicaciones en triángulos rectángulos)",
+            "Resolución de triángulos oblicuángulos: ley de senos, cosenos y tangentes",
+            "Identidades trigonométricas: pitagóricas, recíprocas, cociente"
+          ]
+        },
+        {
+          "id": "G5T14",
+          "number": 14,
+          "folder": "tema14",
+          "title": "Medidas de formas tridimensionales",
+          "subtopics": [
+            "Tronco de prisma recto triangular: área lateral, área total y volumen",
+            "Tronco de pirámide regular: área lateral, área total y volumen",
+            "Esfera: área y volumen",
+            "Cono de revolución: área lateral, área total y volumen",
+            "Tronco de cono de revolución: área lateral, área total y volumen",
+            "Cilindro de revolución: área lateral, área total y volumen",
+            "Tronco de cilindro de revolución: área lateral, área total y volumen"
+          ]
+        },
+        {
+          "id": "G5T15",
+          "number": 15,
+          "folder": "tema15",
+          "title": "Transformaciones geométricas isométricas",
+          "subtopics": [
+            "Composición de traslaciones",
+            "Composición de rotaciones",
+            "Composición de reflexiones o simetrías"
+          ]
+        },
+        {
+          "id": "G5T16",
+          "number": 16,
+          "folder": "tema16",
+          "title": "Localización y movimiento en el plano y espacio",
+          "subtopics": [
+            "Distancia entre dos puntos",
+            "Pendiente de una recta",
+            "Ecuación de la recta: forma punto-pendiente",
+            "Ecuación de la recta: que pasa por dos puntos",
+            "Ecuación de la circunferencia: forma canónica, ordinaria, general"
+          ]
+        },
+        {
+          "id": "G5T17",
+          "number": 17,
+          "folder": "tema17",
+          "title": "Conceptos básicos de estadística",
+          "subtopics": [
+            "Población, muestra y tipos de muestreo probabilístico",
+            "Tipos de muestreo no probabilístico"
+          ]
+        },
+        {
+          "id": "G5T18",
+          "number": 18,
+          "folder": "tema18",
+          "title": "Recolección de datos",
+          "subtopics": [
+            "Encuesta y observación"
+          ]
+        },
+        {
+          "id": "G5T19",
+          "number": 19,
+          "folder": "tema19",
+          "title": "Organización y presentación de datos",
+          "subtopics": [
+            "Tabla de frecuencias para datos no agrupados",
+            "Gráficos estadísticos para datos no agrupados",
+            "Tabla de frecuencias para datos agrupados",
+            "Gráficos estadísticos para datos agrupados: histograma",
+            "Gráficos estadísticos para datos agrupados: polígono de frecuencias"
+          ]
+        },
+        {
+          "id": "G5T20",
+          "number": 20,
+          "folder": "tema20",
+          "title": "Medidas estadísticas",
+          "subtopics": [
+            "Medidas de tendencia central: media aritmética para datos agrupados",
+            "Medidas de tendencia central: mediana para datos agrupados",
+            "Medidas de tendencia central: moda para datos agrupados",
+            "Medidas de localización: cuantiles",
+            "Medidas de correlación entre dos variables y diagrama de dispersión",
+            "Medidas de dispersión: rango, varianza, desviación media y estándar, y coeficiente de variación"
+          ]
+        },
+        {
+          "id": "G5T21",
+          "number": 21,
+          "folder": "tema21",
+          "title": "Eventos probabilísticos",
+          "subtopics": [
+            "Probabilidad de sucesos mutuamente excluyentes y no excluyentes: regla de la adición",
+            "Probabilidad de sucesos independientes",
+            "Probabilidad de sucesos dependientes"
+          ]
+        }
+      ]
+    }
+  ]
+}

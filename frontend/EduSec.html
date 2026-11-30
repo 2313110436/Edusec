@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSec — Clase Digital</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <!-- KaTeX for crisp LaTeX math rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <style>
+    .lesson-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 1.75rem;
+      padding: 1.75rem 0 3rem;
+      align-items: start;
+    }
+    @media (max-width: 920px) {
+      .lesson-layout {
+        grid-template-columns: 1fr;
+      }
+      .lesson-sidebar {
+        position: static !important;
+      }
+    }
+    .lesson-sidebar {
+      position: sticky;
+      top: 84px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .toc-list {
+      list-style: none;
+      margin: 0.6rem 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .toc-list a {
+      display: block;
+      padding: 0.35rem 0.55rem;
+      border-radius: 6px;
+      color: var(--ink-secondary);
+      font-size: 0.88rem;
+      text-decoration: none;
+    }
+    .toc-list a:hover {
+      background: var(--bg-linen);
+      color: var(--ink-primary);
+    }
+    .lesson-hero {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 1.85rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.35rem;
+    }
+    .lesson-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.8rem;
+    }
+    .lesson-hero h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.75rem, 3.8vw, 2.5rem);
+    }
+    .lesson-subtitle {
+      font-size: 1.08rem;
+      color: var(--ink-secondary);
+      margin: 0 0 0.7rem;
+      font-weight: 500;
+    }
+    .lesson-desc {
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+      margin: 0;
+    }
+    .action-panel {
+      background: linear-gradient(180deg, #FAF4E8 0%, #F1E7D5 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .action-panel-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 0.75rem;
+    }
+    .action-buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.7rem;
+    }
+    .article-paper {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.35rem, 3.5vw, 2.5rem);
+      box-shadow: var(--shadow-sm);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">∑</span>
+        <span class="brand-text">
+          <span class="brand-name">EduSec</span>
+          <span class="brand-tagline">Clase Digital</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link">← Catálogo</a>
+        <a href="/thinky.html" class="nav-link">Thinky</a>
+        <a href="/thinky_party.html" class="nav-link">Unirse a Sala</a>
+        <a href="/thinky_admin.html" class="nav-link nav-cta">Crear Sala</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="no-id-box" class="card hidden" style="margin:2rem auto;max-width:640px;text-align:center;">
+      <h2>Selecciona un tema de matemáticas</h2>
+      <p style="color:var(--ink-secondary);">Elige un tema del catálogo para abrir su clase digital, material PDF y práctica en Thinky.</p>
+      <a href="/" class="btn btn-primary">Ir al catálogo de temas</a>
+    </div>
+
+    <div id="lesson-wrapper" class="lesson-layout hidden">
+      <aside class="lesson-sidebar">
+        <div class="card">
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;color:var(--ink-muted);">
+            Índice de la clase
+          </div>
+          <ul id="toc-list" class="toc-list">
+            <li style="color:var(--ink-muted);font-size:0.86rem;">Cargando secciones...</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;color:var(--ink-muted);margin-bottom:0.5rem;">
+            Cambiar de tema
+          </div>
+          <a href="/" class="btn btn-outline btn-sm" style="width:100%;">← Volver al catálogo</a>
+        </div>
+      </aside>
+
+      <div>
+        <section class="lesson-hero">
+          <div class="lesson-meta-row" id="lesson-meta-row"></div>
+          <h1 id="lesson-title">Cargando tema...</h1>
+          <p id="lesson-subtitle" class="lesson-subtitle hidden"></p>
+          <p id="lesson-desc" class="lesson-desc hidden"></p>
+        </section>
+
+        <section class="action-panel">
+          <div class="action-panel-title">Recursos y Actividades del Tema</div>
+          <div class="action-buttons">
+            <a id="btn-material-pdf" class="btn btn-outline" href="#">
+              📄 Material de clase
+            </a>
+            <a id="btn-book-pdf" class="btn btn-outline" href="#">
+              📘 Libro completo del curso
+            </a>
+            <a id="btn-thinky-practice" class="btn btn-primary" href="#">
+              ✨ Practicar en Thinky
+            </a>
+            <a id="btn-party-join" class="btn btn-forest" href="/thinky_party.html">
+              🎓 Alumno - Unirse a sala de Thinky
+            </a>
+            <a id="btn-admin-create" class="btn btn-slate" href="#">
+              🏫 Profesor - Crear sala de Thinky
+            </a>
+          </div>
+        </section>
+
+        <article class="article-paper">
+          <div id="article-content" class="article-body">
+            <p style="color:var(--ink-muted);">Cargando contenido de la clase...</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      EduSec · Comprensión clara de las matemáticas de secundaria
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', async () => {
+      const rawId = EduSec.getQueryParam('id');
+      const parsed = EduSec.parseTopicGrade(rawId);
+
+      if (!parsed) {
+        document.getElementById('no-id-box').classList.remove('hidden');
+        return;
+      }
+
+      document.getElementById('lesson-wrapper').classList.remove('hidden');
+
+      const topicId = parsed.id;
+      const grade = parsed.grade;
+
+      // Wire the 5 required buttons
+      const btnMaterial = document.getElementById('btn-material-pdf');
+      const btnBook = document.getElementById('btn-book-pdf');
+      const btnThinky = document.getElementById('btn-thinky-practice');
+      const btnParty = document.getElementById('btn-party-join');
+      const btnAdmin = document.getElementById('btn-admin-create');
+
+      btnMaterial.href = `/api/topics/${encodeURIComponent(topicId)}/pdf`;
+      btnMaterial.setAttribute('download', `${topicId}.pdf`);
+
+      btnBook.href = `/api/books/${grade}`;
+      btnBook.setAttribute('download', `Matematicas_G${grade}.pdf`);
+
+      btnThinky.href = `/thinky.html?id=${encodeURIComponent(topicId)}`;
+      btnParty.href = `/thinky_party.html`;
+      btnAdmin.href = `/thinky_admin.html?id=${encodeURIComponent(topicId)}`;
+
+      // Load catalog metadata for fallback & availability
+      let topicMeta = null;
+      try {
+        const catalog = await EduSec.fetchTopicsCatalog();
+        const all = EduSec.flattenTopics(catalog);
+        topicMeta = all.find((t) => t.id.toUpperCase() === topicId);
+      } catch (_) {}
+
+      if (topicMeta) {
+        document.title = `${topicMeta.title} (${topicId}) — EduSec`;
+        document.getElementById('lesson-title').textContent = topicMeta.title;
+        if (!topicMeta.has_pdf) {
+          btnMaterial.classList.add('hidden');
+        }
+      }
+
+      // Simple YAML frontmatter parser
+      function parseFrontmatter(raw) {
+        const trimmed = raw.replace(/^\uFEFF/, '').trimStart();
+        if (!trimmed.startsWith('---')) {
+          return { meta: {}, body: raw };
+        }
+        const endIdx = trimmed.indexOf('\n---', 3);
+        if (endIdx === -1) {
+          return { meta: {}, body: raw };
+        }
+        const fmBlock = trimmed.slice(3, endIdx).trim();
+        const body = trimmed.slice(endIdx + 4).trim();
+        const meta = {};
+        const lines = fmBlock.split(/\r?\n/);
+        let currentKey = null;
+        let multiline = false;
+
+        for (const line of lines) {
+          if (multiline && (/^\s+/.test(line) || line.trim() === '')) {
+            meta[currentKey] = (meta[currentKey] ? meta[currentKey] + ' ' : '') + line.trim();
+            continue;
+          }
+          multiline = false;
+          const m = /^([a-zA-Z0-9_]+)\s*:\s*(.*)$/.exec(line);
+          if (m) {
+            currentKey = m[1];
+            let val = m[2].trim();
+            if (val === '>' || val === '|') {
+              meta[currentKey] = '';
+              multiline = true;
+            } else {
+              val = val.replace(/^["']|["']$/g, '');
+              meta[currentKey] = val;
+            }
+          }
+        }
+        return { meta, body };
+      }
+
+      // Protect $$...$$ and $...$ math expressions before Marked parses markdown
+      function renderMarkdownWithMath(mdText) {
+        const placeholders = [];
+        let protectedMd = mdText.replace(/\$\$[\s\S]*?\$\$/g, (match) => {
+          const idx = placeholders.length;
+          placeholders.push(match);
+          return `@@MATH_BLOCK_${idx}@@`;
+        });
+        protectedMd = protectedMd.replace(/(?<!\$)\$(?!\$)([^\n$]+?)\$(?!\$)/g, (match) => {
+          const idx = placeholders.length;
+          placeholders.push(match);
+          return `@@MATH_INLINE_${idx}@@`;
+        });
+
+        let html = window.marked
+          ? window.marked.parse(protectedMd, { gfm: true, breaks: false })
+          : `<pre>${EduSec.escapeHtml(mdText)}</pre>`;
+
+        html = html.replace(/@@MATH_(?:BLOCK|INLINE)_(\d+)@@/g, (_, idx) => placeholders[Number(idx)]);
+        return html;
+      }
+
+      const metaRow = document.getElementById('lesson-meta-row');
+      const articleEl = document.getElementById('article-content');
+      const tocList = document.getElementById('toc-list');
+
+      try {
+        const res = await fetch(`/api/topics/${encodeURIComponent(topicId)}/md`);
+        if (!res.ok) {
+          throw new Error('Clase digital en Markdown aún no disponible para este tema.');
+        }
+        const rawMd = await res.text();
+        const { meta, body } = parseFrontmatter(rawMd);
+
+        const title = meta.title || (topicMeta && topicMeta.title) || topicId;
+        document.title = `${title} (${topicId}) — EduSec`;
+        document.getElementById('lesson-title').textContent = title;
+
+        if (meta.subtitle) {
+          const subEl = document.getElementById('lesson-subtitle');
+          subEl.textContent = meta.subtitle;
+          subEl.classList.remove('hidden');
+        }
+        if (meta.description) {
+          const descEl = document.getElementById('lesson-desc');
+          descEl.textContent = meta.description;
+          descEl.classList.remove('hidden');
+        }
+
+        metaRow.innerHTML = `
+          <span class="badge badge-terracotta">${grade}° de Secundaria</span>
+          <span class="badge badge-slate mono">${EduSec.escapeHtml(topicId)}</span>
+          ${meta.difficulty ? `<span class="badge badge-ochre">Nivel: ${EduSec.escapeHtml(meta.difficulty)}</span>` : ''}
+          ${meta.estimated_time ? `<span class="badge badge-forest">⏱ ${EduSec.escapeHtml(meta.estimated_time)} min</span>` : ''}
+        `;
+
+        // Strip duplicate first H1 if it matches title
+        const cleanedBody = body.replace(/^#\s+[^\n]+\n+/, '');
+        articleEl.innerHTML = renderMarkdownWithMath(cleanedBody);
+
+        // Render KaTeX math
+        if (window.renderMathInElement) {
+          window.renderMathInElement(articleEl, {
+            delimiters: [
+              { left: '$$', right: '$$', display: true },
+              { left: '$', right: '$', display: false },
+            ],
+            throwOnError: false,
+          });
+        }
+
+        // Build Table of Contents from H2 headings
+        const headings = articleEl.querySelectorAll('h2');
+        if (headings.length > 0) {
+          tocList.innerHTML = '';
+          headings.forEach((h, i) => {
+            const slug = `sec-${i + 1}`;
+            h.id = slug;
+            const li = document.createElement('li');
+            li.innerHTML = `<a href="#${slug}">${EduSec.escapeHtml(h.textContent)}</a>`;
+            tocList.appendChild(li);
+          });
+        } else {
+          tocList.innerHTML = '<li style="color:var(--ink-muted);font-size:0.86rem;">Vista completa del tema</li>';
+        }
+      } catch (err) {
+        metaRow.innerHTML = `
+          <span class="badge badge-terracotta">${grade}° de Secundaria</span>
+          <span class="badge badge-slate mono">${EduSec.escapeHtml(topicId)}</span>
+        `;
+        const subtopicsHtml = topicMeta && topicMeta.subtopics && topicMeta.subtopics.length
+          ? `<h3>Subtemas incluidos</h3><ul>${topicMeta.subtopics.map((s) => `<li>${EduSec.escapeHtml(s)}</li>`).join('')}</ul>`
+          : '';
+
+        articleEl.innerHTML = `
+          <div class="alert alert-warning" style="margin-bottom:1.25rem;">
+            <div>
+              <strong>Clase digital en preparación</strong><br/>
+              Aún no se ha cargado el archivo <code>${EduSec.escapeHtml(topicId)}.md</code> para este tema.
+              Mientras tanto, puedes descargar el <strong>Material de clase (PDF)</strong> y el <strong>Libro completo del curso</strong> usando los botones de arriba.
+            </div>
+          </div>
+          ${subtopicsHtml}
+        `;
+        tocList.innerHTML = '<li style="color:var(--ink-muted);font-size:0.86rem;">Material PDF disponible</li>';
+      }
+    });
+  </script>
+</body>
+</html>

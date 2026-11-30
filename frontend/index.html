@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSec — Matemáticas de Secundaria &amp; Thinky</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .hero {
+      padding: 2.75rem 0 2rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+    .hero-copy {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .hero-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      color: var(--accent-terracotta);
+      margin-bottom: 0.6rem;
+    }
+    .hero-copy h1 {
+      font-size: clamp(2rem, 4.4vw, 3rem);
+      margin: 0 0 0.85rem;
+    }
+    .hero-copy p {
+      color: var(--ink-secondary);
+      font-size: 1.03rem;
+      margin: 0 0 1.35rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+    .duo-cards {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 1rem;
+    }
+    .pillar-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pillar-card.thinky-accent {
+      background: linear-gradient(135deg, #FCF8EE 0%, #F5E6D3 100%);
+      border-color: #D7BEA0;
+    }
+    .pillar-card h3 {
+      margin: 0.35rem 0 0.4rem;
+      font-size: 1.28rem;
+    }
+    .pillar-card p {
+      margin: 0 0 0.9rem;
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+    }
+    .pillar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .catalog-section {
+      padding: 1.25rem 0 2.5rem;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.15rem;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+    }
+    .search-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .search-row {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+    .search-wrap .input {
+      padding-left: 2.55rem;
+    }
+    .search-icon {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+    .grade-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+    .grade-tab {
+      padding: 0.45rem 0.92rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--ink-secondary);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .grade-tab:hover {
+      background: var(--bg-linen);
+      color: var(--ink-primary);
+    }
+    .grade-tab.active {
+      background: var(--ink-primary);
+      color: #FFF9F2;
+      border-color: var(--ink-primary);
+    }
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 1.1rem;
+    }
+    .topic-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      text-decoration: none !important;
+      color: inherit;
+    }
+    .topic-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-terracotta);
+    }
+    .topic-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .topic-title {
+      font-family: var(--font-serif);
+      font-size: 1.16rem;
+      font-weight: 700;
+      margin: 0.4rem 0 0.45rem;
+      color: var(--ink-primary);
+    }
+    .subtopics-list {
+      margin: 0;
+      padding-left: 1.1rem;
+      color: var(--ink-secondary);
+      font-size: 0.86rem;
+    }
+    .subtopics-list li {
+      margin-bottom: 0.2rem;
+    }
+    .topic-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.7rem;
+      border-top: 1px dashed var(--border-rule);
+      flex-wrap: wrap;
+    }
+    .avail-pills {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+    .books-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">∑</span>
+        <span class="brand-text">
+          <span class="brand-name">EduSec</span>
+          <span class="brand-tagline">Matemáticas · 1° a 5° Secundaria</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link active">Catálogo</a>
+        <a href="/EduSec.html?id=G1T5" class="nav-link">Clase Ejemplo</a>
+        <a href="/thinky.html" class="nav-link">Thinky Práctica</a>
+        <a href="/thinky_party.html" class="nav-link">Unirse a Sala</a>
+        <a href="/thinky_admin.html" class="nav-link nav-cta">Crear Sala</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div>
+            <div class="hero-kicker">Cuaderno Digital de Secundaria</div>
+            <h1>Comprende las matemáticas paso a paso y ponlas a prueba en vivo.</h1>
+            <p>
+              Explora clases completas explicadas con claridad desde <strong>1° hasta 5° de secundaria</strong>,
+              descarga las fichas de trabajo y libros del curso, y refuerza cada tema practicando en <strong>Thinky</strong>.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-primary btn-lg">Explorar temas</a>
+            <a href="/thinky.html" class="btn btn-outline btn-lg">Practicar en Thinky</a>
+            <a href="/thinky_party.html" class="btn btn-forest btn-lg">Unirme a una sala</a>
+          </div>
+        </div>
+
+        <div class="duo-cards">
+          <div class="pillar-card">
+            <div>
+              <span class="badge badge-terracotta">EduSec</span>
+              <h3>Clases digitales y material oficial</h3>
+              <p>
+                Cada tema reúne teoría estructurada con fórmulas matemáticas, ejemplos resueltos, descarga del PDF de clase y el libro completo del grado.
+              </p>
+            </div>
+            <div class="pillar-links">
+              <a href="/EduSec.html?id=G1T5" class="btn btn-outline btn-sm">Ver clase G1T5 →</a>
+            </div>
+          </div>
+
+          <div class="pillar-card thinky-accent">
+            <div>
+              <span class="badge badge-ochre">Thinky</span>
+              <h3>Práctica individual y retos en el aula</h3>
+              <p>
+                Evalúa tu comprensión del 00 al 20 por tu cuenta o compite con tu salón en salas en vivo con código de 4 dígitos y podio en tiempo real.
+              </p>
+            </div>
+            <div class="pillar-links">
+              <a href="/thinky.html" class="btn btn-primary btn-sm">Modo Individual</a>
+              <a href="/thinky_party.html" class="btn btn-forest btn-sm">Alumno: Sala</a>
+              <a href="/thinky_admin.html" class="btn btn-slate btn-sm">Profesor: Crear</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-bottom: 1.5rem;">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+        <div>
+          <span class="badge badge-slate">Biblioteca del Curso</span>
+          <h3 style="margin:0.35rem 0 0.15rem;font-size:1.2rem;">Libros completos de Matemáticas (PDF)</h3>
+        </div>
+        <div class="books-strip" style="margin-top:0;">
+          <a href="/api/books/1" class="btn btn-outline btn-sm">📘 1° Sec.</a>
+          <a href="/api/books/2" class="btn btn-outline btn-sm">📘 2° Sec.</a>
+          <a href="/api/books/3" class="btn btn-outline btn-sm">📘 3° Sec.</a>
+          <a href="/api/books/4" class="btn btn-outline btn-sm">📘 4° Sec.</a>
+          <a href="/api/books/5" class="btn btn-outline btn-sm">📘 5° Sec.</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalog-section">
+      <div class="section-head">
+        <div>
+          <h2>Catálogo de Temas</h2>
+          <p id="results-summary" style="margin:0.25rem 0 0;color:var(--ink-muted);font-size:0.93rem;">
+            Cargando temas de 1° a 5° de secundaria...
+          </p>
+        </div>
+      </div>
+
+      <div class="search-toolbar">
+        <div class="search-row">
+          <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input
+              type="search"
+              id="search-input"
+              class="input"
+              placeholder="Buscar por tema, subtema o código (ej. fracciones, G1T5, ecuaciones)..."
+              autocomplete="off"
+            />
+          </div>
+          <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.9rem;color:var(--ink-secondary);cursor:pointer;white-space:nowrap;">
+            <input type="checkbox" id="only-ready-toggle" />
+            Solo con clase digital / Thinky
+          </label>
+        </div>
+
+        <div class="grade-tabs" id="grade-tabs">
+          <button class="grade-tab active" data-grade="all">Todos los grados</button>
+          <button class="grade-tab" data-grade="1">1° Secundaria</button>
+          <button class="grade-tab" data-grade="2">2° Secundaria</button>
+          <button class="grade-tab" data-grade="3">3° Secundaria</button>
+          <button class="grade-tab" data-grade="4">4° Secundaria</button>
+          <button class="grade-tab" data-grade="5">5° Secundaria</button>
+        </div>
+      </div>
+
+      <div id="topics-grid" class="topics-grid"></div>
+      <div id="empty-state" class="card hidden" style="text-align:center;padding:2.5rem;">
+        <h3 style="margin:0 0 0.5rem;">No encontramos temas con ese criterio</h3>
+        <p style="color:var(--ink-secondary);margin:0;">Intenta con otra palabra clave o selecciona otro grado.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      EduSec &amp; Thinky · Proyecto educativo de Matemáticas para Secundaria (1° a 5° grado)
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script>
+    (async function () {
+      const grid = document.getElementById('topics-grid');
+      const emptyState = document.getElementById('empty-state');
+      const summary = document.getElementById('results-summary');
+      const searchInput = document.getElementById('search-input');
+      const onlyReadyToggle = document.getElementById('only-ready-toggle');
+      const gradeTabs = document.getElementById('grade-tabs');
+
+      let allTopics = [];
+      let selectedGrade = 'all';
+
+      function normalize(str) {
+        return (str || '')
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '');
+      }
+
+      function render() {
+        const q = normalize(searchInput.value.trim());
+        const onlyReady = onlyReadyToggle.checked;
+
+        const filtered = allTopics.filter((t) => {
+          if (selectedGrade !== 'all' && String(t.grade) !== selectedGrade) return false;
+          if (onlyReady && !t.has_md && !t.has_json) return false;
+          if (!q) return true;
+          const hay = normalize(`${t.id} ${t.title} ${(t.subtopics || []).join(' ')} grado ${t.grade}`);
+          return hay.includes(q);
+        });
+
+        summary.textContent = `Mostrando ${filtered.length} de ${allTopics.length} temas`;
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          emptyState.classList.remove('hidden');
+          return;
+        }
+        emptyState.classList.add('hidden');
+
+        grid.innerHTML = filtered
+          .map((t) => {
+            const subs = (t.subtopics || []).slice(0, 3)
+              .map((s) => `<li>${EduSec.escapeHtml(s)}</li>`)
+              .join('');
+            const extraSubs = (t.subtopics || []).length > 3
+              ? `<li style="color:var(--ink-muted);list-style:none;">+${t.subtopics.length - 3} subtemas más</li>`
+              : '';
+            return `
+              <a class="topic-card" href="/EduSec.html?id=${encodeURIComponent(t.id)}">
+                <div>
+                  <div class="topic-top">
+                    <span class="badge badge-terracotta">${t.grade}° Sec · Tema ${t.number}</span>
+                    <span class="mono" style="font-size:0.8rem;color:var(--ink-muted);font-weight:700;">${EduSec.escapeHtml(t.id)}</span>
+                  </div>
+                  <div class="topic-title">${EduSec.escapeHtml(t.title)}</div>
+                  ${subs ? `<ul class="subtopics-list">${subs}${extraSubs}</ul>` : ''}
+                </div>
+                <div class="topic-footer">
+                  <div class="avail-pills">
+                    ${t.has_md ? '<span class="badge badge-forest">Clase digital</span>' : ''}
+                    ${t.has_json ? '<span class="badge badge-ochre">Thinky</span>' : ''}
+                    ${t.has_pdf ? '<span class="badge badge-muted">PDF</span>' : ''}
+                  </div>
+                  <span style="font-weight:700;font-size:0.86rem;color:var(--accent-terracotta);">Abrir →</span>
+                </div>
+              </a>
+            `;
+          })
+          .join('');
+      }
+
+      gradeTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.grade-tab');
+        if (!btn) return;
+        gradeTabs.querySelectorAll('.grade-tab').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedGrade = btn.dataset.grade;
+        render();
+      });
+
+      searchInput.addEventListener('input', render);
+      onlyReadyToggle.addEventListener('change', render);
+
+      try {
+        const catalog = await EduSec.fetchTopicsCatalog();
+        allTopics = EduSec.flattenTopics(catalog);
+        render();
+      } catch (err) {
+        summary.textContent = 'Error cargando el catálogo de temas.';
+        grid.innerHTML = `<div class="alert alert-error">${EduSec.escapeHtml(err.message)}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

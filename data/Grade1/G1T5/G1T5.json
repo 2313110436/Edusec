@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "id": "G1T5",
+    "grade": 1,
+    "topic_number": 5,
+    "title": "Operaciones con fracciones",
+    "description": "Aprendizaje de la adición y sustracción de fracciones homogéneas y equivalentes, propiedades de la adición y multiplicación de números enteros por fracciones.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 4,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "¿Cuál es el resultado de 2/5 + 1/5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/10"
+        },
+        {
+          "id": "B",
+          "text": "3/5"
+        },
+        {
+          "id": "C",
+          "text": "2/5"
+        },
+        {
+          "id": "D",
+          "text": "1/5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sumamos los numeradores (2 + 1) y conservamos el denominador 5. El resultado es 3/5."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Las fracciones 1/2 y 2/4 son equivalentes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Ambas fracciones representan la misma cantidad. Si multiplicamos el numerador y el denominador de 1/2 por 2, obtenemos 2/4."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "¿Cuál es el resultado de 5/8 - 2/8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "7/8"
+        },
+        {
+          "id": "C",
+          "text": "3/16"
+        },
+        {
+          "id": "D",
+          "text": "2/8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Restamos los numeradores (5 - 2) y conservamos el denominador 8. El resultado es 3/8."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Para sumar dos fracciones homogéneas debemos sumar sus numeradores y también sus denominadores.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Solamente sumamos los numeradores y conservamos el mismo denominador."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué propiedad de la adición se representa en esta igualdad? 2/7 + 3/7 = 3/7 + 2/7",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad asociativa"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad del elemento neutro"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad conmutativa"
+        },
+        {
+          "id": "D",
+          "text": "Propiedad distributiva"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La propiedad conmutativa indica que podemos cambiar el orden de los sumandos sin alterar el resultado."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el resultado de 1/2 + 1/4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/6"
+        },
+        {
+          "id": "B",
+          "text": "2/4"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Convertimos 1/2 en una fracción equivalente: 2/4. Luego sumamos 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La propiedad asociativa de la adición permite cambiar la forma de agrupar los sumandos sin modificar el resultado.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La propiedad asociativa establece que (a + b) + c = a + (b + c). Esto también se cumple al sumar fracciones."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el resultado de 3 × 2/5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/5"
+        },
+        {
+          "id": "B",
+          "text": "6/5"
+        },
+        {
+          "id": "C",
+          "text": "3/5"
+        },
+        {
+          "id": "D",
+          "text": "6/15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos el número entero por el numerador: 3 × 2 = 6. Conservamos el denominador 5. El resultado es 6/5."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué propiedad de la multiplicación se utiliza en la siguiente igualdad? 2 × (1/4 + 2/4) = 2 × 1/4 + 2 × 2/4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad conmutativa"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad asociativa"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad del elemento neutro"
+        },
+        {
+          "id": "D",
+          "text": "Propiedad distributiva"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La propiedad distributiva permite multiplicar el número entero por cada uno de los sumandos dentro del paréntesis."
+    },
+    {
+      "id": "Q010",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Multiplicar 4 por la fracción 3/8 es equivalente a sumar cuatro veces la fracción 3/8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La multiplicación representa una suma repetida: 3/8 + 3/8 + 3/8 + 3/8 = 12/8."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

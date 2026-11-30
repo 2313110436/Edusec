@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thinky Admin — Sala del Profesor</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .admin-wrap {
+      padding: 1.75rem 0 3.5rem;
+    }
+    .lobby-code-card {
+      background: linear-gradient(135deg, #2A2018 0%, #3F2E22 100%);
+      color: #FFF9F2;
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 1.5rem;
+    }
+    .big-room-code {
+      font-family: var(--font-mono);
+      font-size: clamp(3.2rem, 10vw, 5.5rem);
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: #F4C46A;
+      line-height: 1.05;
+      margin: 0.45rem 0;
+    }
+    .join-url-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      color: #FFF4E2;
+      margin-top: 0.5rem;
+      word-break: break-all;
+    }
+    .players-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1rem;
+      min-height: 70px;
+    }
+    .player-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.95rem;
+      background: var(--bg-linen);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      animation: popIn 0.28s ease both;
+    }
+    .host-control-bar {
+      position: sticky;
+      top: 72px;
+      z-index: 40;
+      background: rgba(252, 249, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 0.8rem 1rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+    .host-btn-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .question-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.4rem, 3.5vw, 2.3rem);
+      box-shadow: var(--shadow-md);
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+    .question-text {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 3.2vw, 2.15rem);
+      margin: 0.75rem 0 0;
+    }
+    .full-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    .full-table th, .full-table td {
+      padding: 0.65rem 0.8rem;
+      border-bottom: 1px solid var(--border-rule);
+      text-align: left;
+    }
+    .full-table th {
+      background: var(--bg-linen);
+      font-weight: 700;
+    }
+    .picker-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+    .picker-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-rule);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">P</span>
+        <span class="brand-text">
+          <span class="brand-name">Thinky Admin</span>
+          <span class="brand-tagline">Panel del Profesor</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link">EduSec</a>
+        <a href="/thinky.html" class="nav-link">Thinky</a>
+        <a href="/thinky_party.html" class="nav-link">Vista Alumno</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container admin-wrap">
+    <!-- TOPIC SELECTOR (if no ?id= in URL) -->
+    <section id="view-select" class="hidden">
+      <div class="card">
+        <span class="badge badge-slate">Profesor · Crear Sala</span>
+        <h1 style="margin:0.45rem 0 0.35rem;">Elige un tema para crear una sala en vivo</h1>
+        <p style="color:var(--ink-secondary);margin:0 0 1rem;">
+          Los alumnos podrán unirse desde sus teléfonos en la misma red LAN ingresando el código de 4 dígitos.
+        </p>
+        <input
+          type="search"
+          id="admin-search"
+          class="input"
+          placeholder="Buscar tema (ej. G1T5, fracciones)..."
+          autocomplete="off"
+        />
+        <div id="admin-error" class="alert alert-error hidden" style="margin-top:0.85rem;"></div>
+        <div id="admin-picker-grid" class="picker-grid"></div>
+      </div>
+    </section>
+
+    <!-- LOBBY VIEW -->
+    <section id="view-lobby" class="hidden">
+      <div class="lobby-code-card anim-slide-up">
+        <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.15em;opacity:0.8;">
+          Código de Sala Thinky
+        </div>
+        <div id="lobby-code" class="big-room-code">----</div>
+        <div id="lobby-topic" style="font-family:var(--font-serif);font-size:1.3rem;margin-top:0.25rem;"></div>
+        <div id="lobby-join-url" class="join-url-pill"></div>
+        <div id="idle-countdown-box" style="margin-top:0.85rem;font-size:0.86rem;color:#F3D9A6;">
+          ⏱ La sala se cerrará automáticamente si nadie se une en <strong id="idle-timer">05:00</strong>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <h2 style="margin:0;">Participantes en vivo (<span id="lobby-player-count">0</span>)</h2>
+            <p style="margin:0.2rem 0 0;color:var(--ink-muted);font-size:0.9rem;">
+              Mínimo 1 participante para iniciar la partida.
+            </p>
+          </div>
+          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+            <button id="btn-start-game" class="btn btn-forest btn-lg" disabled>
+              ▶ Iniciar partida
+            </button>
+            <button id="btn-lobby-close" class="btn btn-danger">
+              Cerrar sala
+            </button>
+          </div>
+        </div>
+        <div id="lobby-error" class="alert alert-warning hidden" style="margin-top:0.85rem;"></div>
+        <div id="players-cloud" class="players-cloud">
+          <span style="color:var(--ink-muted);">Esperando a que los alumnos ingresen el código...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GAME VIEW -->
+    <section id="view-game" class="hidden">
+      <div class="host-control-bar">
+        <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+          <span class="badge badge-slate mono" id="ctrl-code">SALA ----</span>
+          <span id="ctrl-phase-label" class="badge badge-terracotta">En curso</span>
+          <span id="ctrl-answered" class="mono" style="font-weight:700;color:var(--ink-secondary);">0 / 0 respondieron</span>
+        </div>
+        <div class="host-btn-group">
+          <button id="btn-pause" class="btn btn-ochre btn-sm">⏸ Pausar</button>
+          <button id="btn-resume" class="btn btn-forest btn-sm hidden">▶ Continuar</button>
+          <button id="btn-skip-podium" class="btn btn-outline btn-sm hidden">⏭ Saltar podio</button>
+          <button id="btn-next-q" class="btn btn-primary btn-sm">Siguiente pregunta →</button>
+          <button id="btn-game-close" class="btn btn-danger btn-sm">Cerrar sala</button>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+        <span id="host-timer" class="timer-badge">--</span>
+        <div class="timer-track" style="flex:1;">
+          <div id="host-timer-fill" class="timer-fill" style="width:100%;"></div>
+        </div>
+      </div>
+
+      <!-- Question + Reveal Stage -->
+      <div id="host-question-stage">
+        <div class="question-box anim-slide-up">
+          <div style="display:flex;justify-content:center;gap:0.5rem;flex-wrap:wrap;">
+            <span id="h-q-num" class="badge badge-terracotta"></span>
+            <span id="h-q-type" class="badge badge-slate"></span>
+          </div>
+          <div id="h-q-text" class="question-text"></div>
+        </div>
+        <div id="h-options" class="options-grid"></div>
+      </div>
+
+      <!-- Top 5 Podium Stage -->
+      <div id="host-podium-stage" class="card anim-slide-up hidden">
+        <div style="text-align:center;margin-bottom:1.1rem;">
+          <span class="badge badge-ochre">Podio Parcial · Top 5</span>
+          <h2 style="margin:0.35rem 0 0;">Clasificación actual</h2>
+        </div>
+        <div id="host-top5-list" class="leaderboard-list" style="max-width:680px;margin:0 auto;"></div>
+      </div>
+    </section>
+
+    <!-- FINAL PODIUM VIEW -->
+    <section id="view-final" class="card anim-slide-up hidden" style="text-align:center;padding:2.2rem 1.5rem;">
+      <span class="badge badge-ochre">Resultados Finales</span>
+      <h1 id="final-title" style="margin:0.5rem 0 0.25rem;">Podio Final</h1>
+      <p id="final-subtitle" style="color:var(--ink-secondary);margin:0 0 1rem;"></p>
+
+      <div id="final-podium-stage" class="podium-stage"></div>
+      <div id="final-top5-list" class="leaderboard-list" style="text-align:left;max-width:640px;margin:0 auto 1.75rem;"></div>
+
+      <div style="display:flex;justify-content:center;gap:0.75rem;flex-wrap:wrap;">
+        <button id="btn-full-podium" class="btn btn-outline btn-lg">📋 Ver podio completo</button>
+        <a id="btn-download-excel" href="#" class="btn btn-forest btn-lg">📊 Descargar Excel</a>
+        <button id="btn-final-close" class="btn btn-danger btn-lg">Cerrar sala</button>
+      </div>
+    </section>
+
+    <!-- CLOSED VIEW -->
+    <section id="view-closed" class="card hidden" style="max-width:520px;margin:2rem auto;text-align:center;padding:2rem;">
+      <span class="badge badge-muted">Sala cerrada</span>
+      <h2 style="margin:0.65rem 0 0.4rem;">La sala ha sido cerrada</h2>
+      <p id="admin-closed-reason" style="color:var(--ink-secondary);margin:0 0 1.35rem;"></p>
+      <div style="display:flex;justify-content:center;gap:0.65rem;flex-wrap:wrap;">
+        <a href="/thinky_admin.html" class="btn btn-primary">Crear nueva sala</a>
+        <a href="/" class="btn btn-outline">Volver a EduSec</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FULL PODIUM MODAL -->
+  <div id="full-podium-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;">
+        <div>
+          <span class="badge badge-ochre">Podio Completo</span>
+          <h2 style="margin:0.3rem 0 0;">Todos los participantes</h2>
+        </div>
+        <button id="btn-close-modal" class="btn btn-outline btn-sm">✕ Cerrar</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="full-table">
+          <thead>
+            <tr>
+              <th>Puesto</th>
+              <th>Participante</th>
+              <th>Correctas</th>
+              <th>Precisión</th>
+              <th>Puntaje</th>
+            </tr>
+          </thead>
+          <tbody id="full-podium-tbody"></tbody>
+        </table>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;justify-content:flex-end;gap:0.65rem;">
+        <a id="modal-excel-link" href="#" class="btn btn-forest">📊 Descargar Excel</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script>
+    (async function () {
+      const viewSelect = document.getElementById('view-select');
+      const viewLobby = document.getElementById('view-lobby');
+      const viewGame = document.getElementById('view-game');
+      const viewFinal = document.getElementById('view-final');
+      const viewClosed = document.getElementById('view-closed');
+
+      const adminSearch = document.getElementById('admin-search');
+      const adminPickerGrid = document.getElementById('admin-picker-grid');
+      const adminError = document.getElementById('admin-error');
+
+      const lobbyCodeEl = document.getElementById('lobby-code');
+      const lobbyTopicEl = document.getElementById('lobby-topic');
+      const lobbyJoinUrlEl = document.getElementById('lobby-join-url');
+      const idleCountdownBox = document.getElementById('idle-countdown-box');
+      const idleTimerEl = document.getElementById('idle-timer');
+      const lobbyPlayerCount = document.getElementById('lobby-player-count');
+      const playersCloud = document.getElementById('players-cloud');
+      const lobbyError = document.getElementById('lobby-error');
+      const btnStartGame = document.getElementById('btn-start-game');
+      const btnLobbyClose = document.getElementById('btn-lobby-close');
+
+      const ctrlCode = document.getElementById('ctrl-code');
+      const ctrlPhaseLabel = document.getElementById('ctrl-phase-label');
+      const ctrlAnswered = document.getElementById('ctrl-answered');
+      const btnPause = document.getElementById('btn-pause');
+      const btnResume = document.getElementById('btn-resume');
+      const btnSkipPodium = document.getElementById('btn-skip-podium');
+      const btnNextQ = document.getElementById('btn-next-q');
+      const btnGameClose = document.getElementById('btn-game-close');
+
+      const hostTimer = document.getElementById('host-timer');
+      const hostTimerFill = document.getElementById('host-timer-fill');
+      const hostQuestionStage = document.getElementById('host-question-stage');
+      const hostPodiumStage = document.getElementById('host-podium-stage');
+      const hQNum = document.getElementById('h-q-num');
+      const hQType = document.getElementById('h-q-type');
+      const hQText = document.getElementById('h-q-text');
+      const hOptions = document.getElementById('h-options');
+      const hostTop5List = document.getElementById('host-top5-list');
+
+      const finalTitle = document.getElementById('final-title');
+      const finalSubtitle = document.getElementById('final-subtitle');
+      const finalPodiumStage = document.getElementById('final-podium-stage');
+      const finalTop5List = document.getElementById('final-top5-list');
+      const btnFullPodium = document.getElementById('btn-full-podium');
+      const btnDownloadExcel = document.getElementById('btn-download-excel');
+      const btnFinalClose = document.getElementById('btn-final-close');
+      const adminClosedReason = document.getElementById('admin-closed-reason');
+
+      const fullPodiumModal = document.getElementById('full-podium-modal');
+      const btnCloseModal = document.getElementById('btn-close-modal');
+      const fullPodiumTbody = document.getElementById('full-podium-tbody');
+      const modalExcelLink = document.getElementById('modal-excel-link');
+
+      let allTopics = [];
+      let ws = null;
+      let roomCode = null;
+      let hostToken = null;
+      let fullPodiumData = [];
+      let idleSeconds = 300;
+      let idleInterval = null;
+
+      let timerInterval = null;
+      let timerDurationMs = 1000;
+      let timerEndAt = 0;
+      let timerPausedRem = 0;
+      let isPaused = false;
+      let currentPhase = 'lobby';
+
+      function showOnly(section) {
+        [viewSelect, viewLobby, viewGame, viewFinal, viewClosed].forEach((s) =>
+          s.classList.add('hidden')
+        );
+        section.classList.remove('hidden');
+      }
+
+      function stopIdleTimer() {
+        if (idleInterval) {
+          clearInterval(idleInterval);
+          idleInterval = null;
+        }
+      }
+
+      function startIdleTimer(seconds) {
+        stopIdleTimer();
+        idleSeconds = seconds;
+        const render = () => {
+          const m = String(Math.floor(idleSeconds / 60)).padStart(2, '0');
+          const s = String(idleSeconds % 60).padStart(2, '0');
+          idleTimerEl.textContent = `${m}:${s}`;
+        };
+        render();
+        idleInterval = setInterval(() => {
+          if (idleSeconds > 0) {
+            idleSeconds--;
+            render();
+          }
+        }, 1000);
+      }
+
+      function stopPhaseTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+      }
+
+      function startPhaseTimer(durationMs, remainingMs, paused) {
+        stopPhaseTimer();
+        timerDurationMs = Math.max(durationMs || 1000, 100);
+        isPaused = !!paused;
+        timerPausedRem = remainingMs;
+        timerEndAt = Date.now() + remainingMs;
+        btnPause.classList.toggle('hidden', isPaused);
+        btnResume.classList.toggle('hidden', !isPaused);
+
+        const tick = () => {
+          const rem = isPaused ? timerPausedRem : Math.max(0, timerEndAt - Date.now());
+          const sec = Math.ceil(rem / 1000);
+          hostTimer.textContent = sec;
+          const pct = Math.max(0, Math.min(100, (rem / timerDurationMs) * 100));
+          hostTimerFill.style.width = `${pct}%`;
+          const urgent = currentPhase === 'question' && rem <= 5000 && rem > 0;
+          hostTimer.classList.toggle('urgent', urgent);
+          hostTimerFill.classList.toggle('urgent', urgent);
+        };
+        tick();
+        if (!isPaused) {
+          timerInterval = setInterval(tick, 100);
+        }
+      }
+
+      function renderLeaderboardRows(entries, targetEl) {
+        targetEl.innerHTML = entries
+          .map(
+            (e, idx) => `
+            <div class="leaderboard-row ${idx === 0 ? 'top-1' : ''}" style="animation-delay:${idx * 0.06}s;">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <span class="rank-pill">${e.rank}</span>
+                <div>
+                  <div style="font-weight:700;font-size:1.02rem;">${EduSec.escapeHtml(e.name)}</div>
+                  <div style="font-size:0.82rem;color:var(--ink-muted);">${e.correct_count} / ${e.total_questions} correctas</div>
+                </div>
+              </div>
+              <div style="text-align:right;">
+                <div class="mono" style="font-weight:700;font-size:1.05rem;">${e.score} pts</div>
+                ${e.last_points > 0 ? `<div style="font-size:0.78rem;color:var(--accent-forest);font-weight:700;">+${e.last_points} pts</div>` : ''}
+              </div>
+            </div>
+          `
+          )
+          .join('');
+      }
+
+      function renderPlayers(players, everHadPlayer) {
+        const connected = (players || []).filter((p) => p.connected);
+        lobbyPlayerCount.textContent = connected.length;
+        btnStartGame.disabled = connected.length < 1;
+
+        if (everHadPlayer || connected.length > 0) {
+          idleCountdownBox.classList.add('hidden');
+          stopIdleTimer();
+        }
+
+        if (connected.length === 0) {
+          playersCloud.innerHTML =
+            '<span style="color:var(--ink-muted);">Esperando a que los alumnos ingresen el código...</span>';
+          return;
+        }
+        playersCloud.innerHTML = connected
+          .map((p) => `<span class="player-chip">🎓 ${EduSec.escapeHtml(p.name)}</span>`)
+          .join('');
+      }
+
+      async function createRoomForTopic(topicId) {
+        adminError.classList.add('hidden');
+        try {
+          const res = await fetch('/api/rooms', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ topic_id: topicId }),
+          });
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || 'No se pudo crear la sala.');
+
+          roomCode = data.code;
+          hostToken = data.host_token;
+          lobbyCodeEl.textContent = roomCode;
+          ctrlCode.textContent = `SALA ${roomCode}`;
+          lobbyTopicEl.textContent = `${data.topic_id} · ${data.topic_title} (${data.total_questions} preguntas)`;
+
+          // Show LAN join URL for phones
+          let joinHost = window.location.host;
+          try {
+            const infoRes = await fetch('/api/server-info');
+            if (infoRes.ok) {
+              const info = await infoRes.json();
+              if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+                joinHost = `${info.lan_ip}:${info.port}`;
+              }
+            }
+          } catch (_) {}
+          lobbyJoinUrlEl.textContent = `Unirse en: ${window.location.protocol}//${joinHost}/thinky_party.html`;
+
+          showOnly(viewLobby);
+          startIdleTimer(data.idle_timeout_seconds || 300);
+          connectHostWs();
+        } catch (err) {
+          showOnly(viewSelect);
+          adminError.textContent = err.message;
+          adminError.classList.remove('hidden');
+        }
+      }
+
+      function connectHostWs() {
+        ws = new WebSocket(
+          `${EduSec.wsBaseUrl()}/ws/host/${encodeURIComponent(roomCode)}?token=${encodeURIComponent(hostToken)}`
+        );
+
+        ws.addEventListener('message', (ev) => {
+          const msg = JSON.parse(ev.data);
+          handleHostMessage(msg);
+        });
+      }
+
+      function sendHostCmd(type) {
+        if (ws && ws.readyState === WebSocket.OPEN) {
+          ws.send(JSON.stringify({ type }));
+        }
+      }
+
+      function handleHostMessage(msg) {
+        switch (msg.type) {
+          case 'host_connected':
+          case 'lobby_update':
+            renderPlayers(msg.players, msg.ever_had_player);
+            break;
+
+          case 'error':
+            lobbyError.textContent = msg.message;
+            lobbyError.classList.remove('hidden');
+            break;
+
+          case 'question': {
+            stopIdleTimer();
+            currentPhase = 'question';
+            showOnly(viewGame);
+            hostQuestionStage.classList.remove('hidden');
+            hostPodiumStage.classList.add('hidden');
+            btnSkipPodium.classList.add('hidden');
+            ctrlPhaseLabel.textContent = 'Pregunta en curso';
+            ctrlAnswered.textContent = `0 / ${msg.total_players || 0} respondieron`;
+
+            const q = msg.question;
+            hQNum.textContent = `Pregunta ${msg.question_index + 1} de ${msg.total_questions}`;
+            hQType.textContent = q.type === 'true_false' ? 'Verdadero o Falso' : 'Opción Múltiple';
+            hQText.textContent = q.question;
+
+            hOptions.className = `options-grid ${q.type === 'true_false' ? 'true-false' : ''}`;
+            hOptions.innerHTML = q.options
+              .map((opt, idx) => {
+                const colorCls = EduSec.optionColorClass(idx, q.type, opt.id);
+                const shape = EduSec.optionShape(idx, q.type, opt.id);
+                return `
+                  <div class="option-tile locked ${colorCls}" data-opt="${EduSec.escapeHtml(opt.id)}">
+                    <span class="option-shape">${shape}</span>
+                    <span class="option-text">${EduSec.escapeHtml(opt.text)}</span>
+                    <span class="option-count-pill hidden" data-count-for="${EduSec.escapeHtml(opt.id)}">0</span>
+                  </div>
+                `;
+              })
+              .join('');
+
+            startPhaseTimer(msg.duration_ms, msg.remaining_ms, msg.paused);
+            break;
+          }
+
+          case 'answer_progress':
+            ctrlAnswered.textContent = `${msg.answered_count} / ${msg.total_players} respondieron`;
+            break;
+
+          case 'reveal': {
+            currentPhase = 'reveal';
+            ctrlPhaseLabel.textContent = 'Revelando respuesta';
+            btnSkipPodium.classList.remove('hidden');
+
+            const counts = msg.option_counts || {};
+            hOptions.querySelectorAll('.option-tile').forEach((tile) => {
+              const id = tile.dataset.opt;
+              if (id === msg.correct_answer) {
+                tile.classList.add('reveal-correct');
+              } else {
+                tile.classList.add('reveal-wrong');
+              }
+              const pill = tile.querySelector('[data-count-for]');
+              if (pill) {
+                pill.textContent = counts[id] || 0;
+                pill.classList.remove('hidden');
+              }
+            });
+
+            startPhaseTimer(msg.duration_ms, msg.remaining_ms, msg.paused);
+            break;
+          }
+
+          case 'podium':
+            currentPhase = 'podium';
+            ctrlPhaseLabel.textContent = 'Podio Top 5';
+            btnSkipPodium.classList.remove('hidden');
+            hostQuestionStage.classList.add('hidden');
+            hostPodiumStage.classList.remove('hidden');
+            renderLeaderboardRows(msg.top5 || [], hostTop5List);
+            startPhaseTimer(msg.duration_ms, msg.remaining_ms, msg.paused);
+            break;
+
+          case 'pause_state':
+            ctrlPhaseLabel.textContent = msg.paused ? '⏸ En pausa' : 'En curso';
+            startPhaseTimer(msg.duration_ms, msg.remaining_ms, msg.paused);
+            break;
+
+          case 'final_podium': {
+            stopPhaseTimer();
+            currentPhase = 'final_podium';
+            showOnly(viewFinal);
+            fullPodiumData = msg.full_podium || [];
+            finalTitle.textContent = `Podio Final · ${msg.topic_title}`;
+            finalSubtitle.textContent = `Sala ${roomCode} · ${fullPodiumData.length} participante(s) · ${msg.total_questions} preguntas`;
+
+            const top3 = fullPodiumData.slice(0, 3);
+            finalPodiumStage.innerHTML = top3
+              .map(
+                (p) => `
+                <div class="podium-col rank-${p.rank}">
+                  <div class="podium-name">${EduSec.escapeHtml(p.name)}</div>
+                  <div class="podium-pts">${p.score} pts</div>
+                  <div class="podium-bar">${p.rank}°</div>
+                </div>
+              `
+              )
+              .join('');
+
+            renderLeaderboardRows(msg.top5 || [], finalTop5List);
+
+            const exportUrl = `/api/rooms/${encodeURIComponent(roomCode)}/export`;
+            btnDownloadExcel.href = exportUrl;
+            modalExcelLink.href = exportUrl;
+
+            EduSec.launchConfetti();
+            break;
+          }
+
+          case 'room_closed':
+            stopIdleTimer();
+            stopPhaseTimer();
+            adminClosedReason.textContent = msg.reason || 'La sala fue cerrada correctamente.';
+            showOnly(viewClosed);
+            break;
+        }
+      }
+
+      // Wire Host Buttons
+      btnStartGame.addEventListener('click', () => sendHostCmd('start_game'));
+      btnPause.addEventListener('click', () => sendHostCmd('pause'));
+      btnResume.addEventListener('click', () => sendHostCmd('resume'));
+      btnNextQ.addEventListener('click', () => sendHostCmd('next_question'));
+      btnSkipPodium.addEventListener('click', () => sendHostCmd('skip_podium'));
+
+      const closeHandler = () => sendHostCmd('close_room');
+      btnLobbyClose.addEventListener('click', closeHandler);
+      btnGameClose.addEventListener('click', closeHandler);
+      btnFinalClose.addEventListener('click', closeHandler);
+
+      btnFullPodium.addEventListener('click', () => {
+        fullPodiumTbody.innerHTML = fullPodiumData
+          .map((p) => {
+            const pct = p.total_questions > 0
+              ? ((p.correct_count / p.total_questions) * 100).toFixed(1)
+              : '0.0';
+            return `
+              <tr>
+                <td class="mono"><strong>#${p.rank}</strong></td>
+                <td><strong>${EduSec.escapeHtml(p.name)}</strong></td>
+                <td class="mono">${p.correct_count} / ${p.total_questions}</td>
+                <td class="mono">${pct}%</td>
+                <td class="mono"><strong>${p.score}</strong></td>
+              </tr>
+            `;
+          })
+          .join('');
+        fullPodiumModal.classList.remove('hidden');
+      });
+
+      btnCloseModal.addEventListener('click', () => fullPodiumModal.classList.add('hidden'));
+      fullPodiumModal.addEventListener('click', (e) => {
+        if (e.target === fullPodiumModal) fullPodiumModal.classList.add('hidden');
+      });
+
+      // Topic Selector for when no ?id= is given
+      function normalize(s) {
+        return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      }
+
+      function renderSelector() {
+        const q = normalize(adminSearch.value.trim());
+        const filtered = allTopics.filter((t) => {
+          if (!q) return true;
+          return normalize(`${t.id} ${t.title} grado ${t.grade}`).includes(q);
+        });
+        filtered.sort((a, b) => Number(b.has_json) - Number(a.has_json));
+
+        adminPickerGrid.innerHTML = filtered
+          .slice(0, 48)
+          .map(
+            (t) => `
+            <div class="picker-card">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.35rem;">
+                  <span class="badge badge-terracotta">${t.grade}° Sec</span>
+                  <span class="mono" style="font-size:0.8rem;color:var(--ink-muted);">${EduSec.escapeHtml(t.id)}</span>
+                </div>
+                <div style="font-family:var(--font-serif);font-weight:700;font-size:1.05rem;">${EduSec.escapeHtml(t.title)}</div>
+              </div>
+              <button
+                type="button"
+                class="btn ${t.has_json ? 'btn-primary' : 'btn-outline'} btn-sm"
+                data-create-id="${EduSec.escapeHtml(t.id)}"
+                ${t.has_json ? '' : 'disabled'}
+              >
+                ${t.has_json ? 'Crear sala →' : 'Sin cuestionario aún'}
+              </button>
+            </div>
+          `
+          )
+          .join('');
+      }
+
+      adminPickerGrid.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-create-id]');
+        if (!btn) return;
+        createRoomForTopic(btn.dataset.createId);
+      });
+
+      adminSearch.addEventListener('input', renderSelector);
+
+      // Load catalog & auto-create if ?id=G1T5 is present
+      const urlId = EduSec.getQueryParam('id');
+      if (urlId) {
+        await createRoomForTopic(urlId);
+      } else {
+        showOnly(viewSelect);
+        try {
+          const catalog = await EduSec.fetchTopicsCatalog();
+          allTopics = EduSec.flattenTopics(catalog);
+          renderSelector();
+        } catch (err) {
+          adminError.textContent = err.message;
+          adminError.classList.remove('hidden');
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

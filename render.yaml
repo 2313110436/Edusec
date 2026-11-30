@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: edusec-thinky
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATA_DIR
+        value: /app/data
+      - key: BOOKS_DIR
+        value: /app/books
+      - key: FRONTEND_DIR
+        value: /app/frontend
