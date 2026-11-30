@@ -1,4 +1,3 @@
-
 # EduSec & Thinky
 
 EduSec es una plataforma educativa diseñada para mejorar la comprensión de las matemáticas en estudiantes de 1.º a 5.º de secundaria.
