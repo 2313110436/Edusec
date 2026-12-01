@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T9",
+    "grade": 5,
+    "topic_number": 9,
+    "title": "Función cuadrática",
+    "description": "Cuestionario sobre elementos, gráfica, valores extremos, transformaciones gráficas y familias de parábolas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la concavidad y el intercepto con el eje Y de la función f(x) = -3x² + 6x + 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hacia arriba y (0; 5)"
+        },
+        {
+          "id": "B",
+          "text": "Hacia abajo y (0; 5)"
+        },
+        {
+          "id": "C",
+          "text": "Hacia abajo y (5; 0)"
+        },
+        {
+          "id": "D",
+          "text": "Hacia arriba y (0; -3)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como el coeficiente principal es a = -3 < 0, la parábola se abre hacia abajo. Al evaluar x = 0 se obtiene f(0) = 5, por lo que el intercepto con el eje Y es (0; 5)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Si el discriminante Δ = b² - 4ac de una función cuadrática es igual a 0, la parábola es tangente al eje X en su vértice.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando Δ = 0, la ecuación ax² + bx + c = 0 tiene una raíz real doble (x₁ = x₂ = h), por lo que la parábola toca al eje X en un único punto que coincide con su vértice (h; 0)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué traslaciones transforman la gráfica base f(x) = x² en g(x) = (x + 2)² - 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 unidades a la derecha y 5 hacia abajo"
+        },
+        {
+          "id": "B",
+          "text": "2 unidades a la izquierda y 5 hacia arriba"
+        },
+        {
+          "id": "C",
+          "text": "2 unidades a la izquierda y 5 hacia abajo"
+        },
+        {
+          "id": "D",
+          "text": "5 unidades a la derecha y 2 hacia arriba"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En la forma canónica a(x - h)² + k, la expresión (x + 2)² equivale a (x - (-2))², por lo que h = -2 (2 unidades a la izquierda) y k = -5 (5 unidades hacia abajo)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Para la función cuadrática f(x) = 2x² - 8x + 3, ¿cuáles son su vértice V(h; k) y su rango?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V(2; -5) y Ran(f) = [-5; +∞)"
+        },
+        {
+          "id": "B",
+          "text": "V(-2; 27) y Ran(f) = [27; +∞)"
+        },
+        {
+          "id": "C",
+          "text": "V(2; -5) y Ran(f) = (-∞; -5]"
+        },
+        {
+          "id": "D",
+          "text": "V(4; 3) y Ran(f) = [3; +∞)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos h = -(-8)/(2·2) = 2 y k = f(2) = 2(2)² - 8(2) + 3 = -5. Como a = 2 > 0, la parábola abre hacia arriba y su rango es [-5; +∞)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La parábola y = -4x² es más ancha que la parábola y = 0,5x² porque el coeficiente -4 es menor que 0,5.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La abertura depende del valor absoluto |a|, no del signo de a. Como |-4| = 4 > 0,5, la parábola y = -4x² es más estrecha que y = 0,5x²; el signo negativo solo indica que se abre hacia abajo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Calcula el discriminante Δ de g(x) = 2x² - 4x + 5 e indica cuántos puntos de intersección tiene su gráfica con el eje X.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Δ = 56; 2 puntos de intersección"
+        },
+        {
+          "id": "B",
+          "text": "Δ = 0; 1 punto de intersección"
+        },
+        {
+          "id": "C",
+          "text": "Δ = -24; 1 punto de intersección"
+        },
+        {
+          "id": "D",
+          "text": "Δ = -24; 0 puntos de intersección"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "El discriminante es Δ = (-4)² - 4(2)(5) = 16 - 40 = -24. Como Δ < 0, no existen raíces reales y la parábola no corta al eje X (0 puntos de intersección)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Al expresar f(x) = 2x² + 12x + 23 en su forma canónica completando cuadrados, ¿qué expresión y valor mínimo se obtienen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = 2(x + 3)² + 5; mínimo = 5"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = 2(x + 3)² + 14; mínimo = 14"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = 2(x - 3)² + 5; mínimo = 5"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 2(x + 3)² + 5; mínimo = -3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Factorizamos 2: f(x) = 2(x² + 6x) + 23 = 2[(x + 3)² - 9] + 23 = 2(x + 3)² - 18 + 23 = 2(x + 3)² + 5. Como a = 2 > 0, el valor mínimo absoluto es k = 5."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al reflejar la función f(x) = (x - 3)² + 4 respecto al eje X, la función resultante es g(x) = -(x - 3)² + 4.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La reflexión respecto al eje X es g(x) = -f(x), lo que cambia el signo de toda la expresión: g(x) = -(x - 3)² - 4, trasladando también el vértice de (3; 4) a (3; -4)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una cafetería vende 100 vasos de café al día a S/ 8 cada uno. Por cada aumento de S/ 1 en el precio, vende 10 vasos menos. ¿Qué precio maximiza el ingreso diario y cuál es ese ingreso máximo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Precio: S/ 1; ingreso máximo: S/ 810"
+        },
+        {
+          "id": "B",
+          "text": "Precio: S/ 10; ingreso máximo: S/ 800"
+        },
+        {
+          "id": "C",
+          "text": "Precio: S/ 11; ingreso máximo: S/ 770"
+        },
+        {
+          "id": "D",
+          "text": "Precio: S/ 9; ingreso máximo: S/ 810"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sea x el número de aumentos de S/ 1. El ingreso es I(x) = (8 + x)(100 - 10x) = -10x² + 20x + 800. El vértice tiene h = -20/(2·(-10)) = 1, así que el precio óptimo es 8 + 1 = S/ 9 y el ingreso máximo es I(1) = 9 · 90 = S/ 810."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Determina la función cuadrática perteneciente a la familia de parábolas que cortan al eje X en (-2; 0) y (4; 0), sabiendo que también pasa por el punto (1; 18).",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = 2x² - 4x - 16"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = -2x² + 4x + 16"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = -2x² - 4x + 16"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = -x² + 2x + 8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos la familia f(x) = a(x + 2)(x - 4). Sustituyendo el punto (1; 18) obtenemos 18 = a(3)(-3) = -9a, de donde a = -2. Al desarrollar resulta f(x) = -2(x² - 2x - 8) = -2x² + 4x + 16."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

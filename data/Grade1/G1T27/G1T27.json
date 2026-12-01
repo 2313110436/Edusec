@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T27",
+    "grade": 1,
+    "topic_number": 27,
+    "title": "Transformaciones geométricas isométricas",
+    "description": "Aprendizaje de transformaciones isométricas, traslación de triángulos y cuadriláteros congruentes, y escalamiento de figuras semejantes.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué conserva una transformación geométrica isométrica respecto a la figura original?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo el área, pero cambia los ángulos internos"
+        },
+        {
+          "id": "B",
+          "text": "Las longitudes de los lados y las medidas de los ángulos"
+        },
+        {
+          "id": "C",
+          "text": "La posición exacta en el plano cartesiano"
+        },
+        {
+          "id": "D",
+          "text": "El tamaño únicamente cuando se aplica un escalamiento con k > 1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una transformación isométrica conserva exactamente las longitudes de los lados y las medidas de los ángulos de la figura original."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La traslación, la reflexión y la rotación son transformaciones isométricas porque producen figuras congruentes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Las tres isometrías básicas (traslación, reflexión y rotación) conservan la forma y el tamaño, por lo que la figura original y su imagen son congruentes."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si el punto A(4, -2) se traslada mediante el vector v = (-3, 5), ¿cuáles son las coordenadas de su imagen A'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A'(7, 3)"
+        },
+        {
+          "id": "B",
+          "text": "A'(1, -7)"
+        },
+        {
+          "id": "C",
+          "text": "A'(1, 3)"
+        },
+        {
+          "id": "D",
+          "text": "A'(-1, 3)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicamos la regla P(x, y) → P'(x + a, y + b): x' = 4 + (-3) = 1 y y' = -2 + 5 = 3. Por lo tanto, A'(1, 3)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Qué desplazamiento indica el vector de traslación v = (-4, 2) en el plano cartesiano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 unidades hacia abajo y 2 unidades a la derecha"
+        },
+        {
+          "id": "B",
+          "text": "4 unidades a la derecha y 2 unidades hacia abajo"
+        },
+        {
+          "id": "C",
+          "text": "4 unidades a la izquierda y 2 unidades hacia arriba"
+        },
+        {
+          "id": "D",
+          "text": "2 unidades a la izquierda y 4 unidades hacia arriba"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el vector v = (a, b), a = -4 indica 4 unidades a la izquierda en el eje X y b = 2 indica 2 unidades hacia arriba en el eje Y."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si duplicamos los lados de un rectángulo mediante un escalamiento con factor k = 2, su área también se duplica.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Cuando se escala una figura por un factor k, el área se multiplica por k². Con k = 2, el área se multiplica por 2² = 4, es decir, se cuadruplica."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "El triángulo ΔDEF tiene vértices D(1, 1), E(4, 1) y F(1, 3). Si se aplica un escalamiento respecto al origen con factor k = 2, ¿cuáles son las coordenadas de E' y F'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E'(6, 3) y F'(3, 5)"
+        },
+        {
+          "id": "B",
+          "text": "E'(8, 2) y F'(2, 6)"
+        },
+        {
+          "id": "C",
+          "text": "E'(2, 0,5) y F'(0,5, 1,5)"
+        },
+        {
+          "id": "D",
+          "text": "E'(8, 1) y F'(1, 6)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos cada coordenada por k = 2: E'(2 × 4, 2 × 1) = E'(8, 2) y F'(2 × 1, 2 × 3) = F'(2, 6)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El triángulo ΔPQR de vértices P(-2, 1), Q(2, 1) y R(-2, 4) se traslada hasta ΔP'Q'R' de vértices P'(3, 5), Q'(7, 5) y R'(3, 8). ¿Cuál es el vector de traslación v = (a, b)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "v = (1, 6)"
+        },
+        {
+          "id": "B",
+          "text": "v = (-5, -4)"
+        },
+        {
+          "id": "C",
+          "text": "v = (5, 4)"
+        },
+        {
+          "id": "D",
+          "text": "v = (5, 6)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Restamos las coordenadas originales de P(-2, 1) a P'(3, 5): a = 3 - (-2) = 5 y b = 5 - 1 = 4. Se verifica también en Q y R, así que v = (5, 4)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un escalamiento con factor k = 1/3 produce una reducción en la que la figura imagen conserva los mismos ángulos internos, pero no es congruente con la original.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al tener 0 < k < 1 se produce una reducción: la figura conserva su forma y ángulos internos, pero sus lados cambian proporcionalmente, por lo que son figuras semejantes y no congruentes."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un triángulo tiene perímetro P = 24 cm y área A = 24 cm². Si se amplía con un factor de escala k = 2,5, ¿cuáles serán su nuevo perímetro P' y su nueva área A'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P' = 60 cm y A' = 60 cm²"
+        },
+        {
+          "id": "B",
+          "text": "P' = 150 cm y A' = 60 cm²"
+        },
+        {
+          "id": "C",
+          "text": "P' = 60 cm y A' = 150 cm²"
+        },
+        {
+          "id": "D",
+          "text": "P' = 48 cm y A' = 96 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El perímetro se multiplica por k: P' = 2,5 × 24 = 60 cm. El área se multiplica por k²: A' = (2,5)² × 24 = 6,25 × 24 = 150 cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un terreno rectangular tiene vértices P(0, 0), Q(5, 0), R(5, 3) y S(0, 3). Primero se amplía con factor k = 3 respecto al origen y luego se traslada con el vector v = (2, -1). ¿Cuáles son las coordenadas finales de R'' y el área resultante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R''(17, 8) y área = 45 u²"
+        },
+        {
+          "id": "B",
+          "text": "R''(17, 8) y área = 135 u²"
+        },
+        {
+          "id": "C",
+          "text": "R''(21, 6) y área = 135 u²"
+        },
+        {
+          "id": "D",
+          "text": "R''(15, 9) y área = 90 u²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al ampliar R(5, 3) por k = 3 obtenemos R'(15, 9); al trasladar por v = (2, -1) resulta R''(17, 8). El área inicial es 5 × 3 = 15 u², al ampliar por k = 3 pasa a 3² × 15 = 135 u² y la traslación conserva esa área."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

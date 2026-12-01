@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T5",
+    "grade": 3,
+    "topic_number": 5,
+    "title": "Progresión geométrica (P. G.)",
+    "description": "Identificación de una progresión geométrica, regla de formación, término general, clasificación, interpolación de medios geométricos y suma de los n primeros términos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la progresión geométrica 3; 12; 48; 192; ..., ¿cuál es el valor de la razón r?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En una P. G., la razón r se obtiene dividiendo cada término entre el anterior: 12/3 = 4, 48/12 = 4 y 192/48 = 4."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al graficar una progresión geométrica en el plano cartesiano, los puntos (n, aₙ) se deben unir con una línea continua porque n toma cualquier valor real.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. La gráfica de una P. G. consta de puntos discretos (n, aₙ) que no se unen con una línea continua, porque la posición n solo toma valores naturales (1, 2, 3, ...)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si una progresión geométrica tiene primer término positivo (a₁ > 0) y su razón cumple 0 < r < 1, ¿cómo se clasifica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Creciente"
+        },
+        {
+          "id": "B",
+          "text": "Constante"
+        },
+        {
+          "id": "C",
+          "text": "Decreciente"
+        },
+        {
+          "id": "D",
+          "text": "Alternante"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando a₁ > 0 y 0 < r < 1, cada término positivo es menor que el anterior, por lo que la P. G. es decreciente."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un cultivo inicia con 50 bacterias y se triplica cada hora (r = 3). ¿Cuántas bacterias habrá en la quinta hora (a₅)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1350"
+        },
+        {
+          "id": "B",
+          "text": "4050"
+        },
+        {
+          "id": "C",
+          "text": "12 150"
+        },
+        {
+          "id": "D",
+          "text": "62"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula del término general: a₅ = a₁ × r⁴ = 50 × 3⁴ = 50 × 81 = 4050 bacterias."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para calcular a₄ en la P. G. con a₁ = 2 y r = 3, es correcto multiplicar primero 2 × 3 = 6 y luego elevar 6³ = 216.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. Por jerarquía de operaciones, en a₄ = 2 × 3³ primero se calcula la potencia 3³ = 27 y después se multiplica por a₁: 2 × 27 = 54."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una progresión geométrica decreciente, el primer término es a₁ = 243 y la razón es r = 2/3. ¿Cuál es el valor del quinto término (a₅)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "108"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sustituimos en a₅ = a₁ × r⁴: a₅ = 243 × (2/3)⁴ = 243 × (16/81) = 3 × 16 = 48."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Si interpolamos 3 medios geométricos positivos entre 5 y 405, ¿cuáles son esos tres términos intermedios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15; 45; 135"
+        },
+        {
+          "id": "B",
+          "text": "105; 205; 305"
+        },
+        {
+          "id": "C",
+          "text": "25; 75; 225"
+        },
+        {
+          "id": "D",
+          "text": "15; 75; 225"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Con p = 3 medios interpolados, la progresión tiene 5 términos. Calculamos r = ⁴√(405/5) = ⁴√81 = 3. Multiplicando por 3 obtenemos 15, 45 y 135."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En una progresión geométrica con razón r = 1, la suma de los n primeros términos es Sₙ = n × a₁ porque la fórmula general no permite dividir entre r - 1 = 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Es verdadero. Si r = 1, todos los términos son iguales a a₁ y el denominador (r - 1) sería cero, por lo que Sₙ = n × a₁."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Halla la suma de los 5 primeros términos (S₅) de la progresión geométrica 81; 27; 9; ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "117"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "121"
+        },
+        {
+          "id": "D",
+          "text": "124"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aquí a₁ = 81, r = 27/81 = 1/3 y n = 5. Con S₅ = 81(1 - (1/3)⁵) / (1 - 1/3) = 81(242/243) / (2/3) = 121."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En una P. G. de términos positivos, el segundo término es a₂ = 6 y el cuarto término es a₄ = 54. ¿Cuál es la suma de los 4 primeros términos (S₄)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "78"
+        },
+        {
+          "id": "B",
+          "text": "80"
+        },
+        {
+          "id": "C",
+          "text": "160"
+        },
+        {
+          "id": "D",
+          "text": "242"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dividimos a₄/a₂ = 54/6 = 9, así r² = 9 y r = 3 (términos positivos). Luego a₁ = 6/3 = 2 y S₄ = 2(3⁴ - 1)/(3 - 1) = 80."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

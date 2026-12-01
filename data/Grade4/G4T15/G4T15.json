@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "id": "G4T15",
+    "grade": 4,
+    "topic_number": 15,
+    "title": "Formas tridimensionales",
+    "description": "Propiedades, áreas y volúmenes de pirámides, troncos, conos, esferas y reconstrucción de sólidos mediante proyecciones ortogonales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En toda pirámide regular, la apotema de la pirámide (Ap) es siempre mayor que la altura (h), pero menor que la arista lateral (aL).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por las relaciones pitagóricas Ap² = h² + a_b² y aL² = Ap² + (l/2)², la apotema de la pirámide inclinada sobre la cara lateral siempre cumple h < Ap < aL."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un cono de revolución tiene radio r = 5 cm y altura h = 12 cm. ¿Cuánto mide su generatriz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17 cm"
+        },
+        {
+          "id": "B",
+          "text": "13 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "7 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el triángulo rectángulo generador se cumple g² = r² + h². Entonces g = √(5² + 12²) = √(25 + 144) = √169 = 13 cm."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un tronco de cono recto de radios R y r, altura h y generatriz g, se cumple siempre la relación g² = h² + r².",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "A diferencia del cono completo, en el tronco de cono recto el cateto horizontal mide (R - r), por lo que la relación correcta es g² = h² + (R - r)²."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una esfera tiene un área superficial de 100π cm². Si se corta con un plano situado a 3 cm de su centro, ¿cuánto mide el radio de la sección circular formada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 cm"
+        },
+        {
+          "id": "B",
+          "text": "3 cm"
+        },
+        {
+          "id": "C",
+          "text": "4 cm"
+        },
+        {
+          "id": "D",
+          "text": "5 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "De A = 4πR² = 100π obtenemos R² = 25, es decir, R = 5 cm. Luego, usando r² + d² = R², resulta r = √(5² - 3²) = √16 = 4 cm."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una pirámide cuadrangular regular tiene arista básica de 16 cm y altura de 15 cm. ¿Cuál es su área lateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "480 cm²"
+        },
+        {
+          "id": "B",
+          "text": "544 cm²"
+        },
+        {
+          "id": "C",
+          "text": "800 cm²"
+        },
+        {
+          "id": "D",
+          "text": "1088 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La apotema de la base cuadrada es a_b = 16/2 = 8 cm. Por Pitágoras, Ap = √(15² + 8²) = √289 = 17 cm. Como P_b = 4 × 16 = 64 cm, el área lateral es A_L = (64 × 17)/2 = 544 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un tronco de prisma triangular recto tiene por base un triángulo rectángulo de catetos 5 cm y 12 cm. Si sus aristas laterales miden 6 cm, 9 cm y 12 cm, ¿cuál es su volumen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 cm³"
+        },
+        {
+          "id": "B",
+          "text": "270 cm³"
+        },
+        {
+          "id": "C",
+          "text": "540 cm³"
+        },
+        {
+          "id": "D",
+          "text": "810 cm³"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área de la base es B = (5 × 12)/2 = 30 cm² y el promedio de las aristas laterales es (6 + 9 + 12)/3 = 9 cm. Por tanto, V = 30 × 9 = 270 cm³."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "El desarrollo de la superficie lateral de un cono de revolución es un sector circular de 120° y radio 15 cm. ¿Cuánto mide el radio de la base del cono?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 cm"
+        },
+        {
+          "id": "B",
+          "text": "5 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "45 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El radio del sector circular es la generatriz g = 15 cm. Aplicando θ = (360° × r)/g, tenemos 120° = (360° × r)/15, de donde r = 5 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un tronco de pirámide cuadrangular regular tiene bases paralelas de lados 14 cm y 6 cm, y una altura de 3 cm. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "200 cm²"
+        },
+        {
+          "id": "B",
+          "text": "352 cm²"
+        },
+        {
+          "id": "C",
+          "text": "392 cm²"
+        },
+        {
+          "id": "D",
+          "text": "432 cm²"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Las apotemas de las bases son 7 cm y 3 cm, así que Ap = √(3² + (7 - 3)²) = 5 cm. Con P₁ = 56 cm y P₂ = 24 cm, A_L = ((56 + 24)/2) × 5 = 200 cm². Sumando las bases (14² = 196 cm² y 6² = 36 cm²), A_T = 200 + 196 + 36 = 432 cm²."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Un recipiente abierto en su parte superior tiene forma de tronco de cono recto con radios R = 14 cm, r = 8 cm y altura h = 8 cm. ¿Cuál es el área superficial necesaria para fabricarlo (en términos de π)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "220π cm²"
+        },
+        {
+          "id": "B",
+          "text": "284π cm²"
+        },
+        {
+          "id": "C",
+          "text": "416π cm²"
+        },
+        {
+          "id": "D",
+          "text": "480π cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos g = √(8² + (14 - 8)²) = √(64 + 36) = 10 cm. Como no tiene tapa superior, sumamos el área lateral y la base menor: A = π(14 + 8)(10) + π(8²) = 220π + 64π = 284π cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un sólido de cubos de 2 cm de arista ocupa las 4 celdas de una base 2 × 2. La vista frontal muestra alturas 3 (izquierda) y 2 (derecha); la vista lateral derecha muestra 3 (fila trasera) y 1 (fila delantera). Si el único bloque de altura 3 está en la esquina trasera izquierda, ¿cuál es su área superficial total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "56 cm²"
+        },
+        {
+          "id": "B",
+          "text": "104 cm²"
+        },
+        {
+          "id": "C",
+          "text": "112 cm²"
+        },
+        {
+          "id": "D",
+          "text": "168 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como la fila delantera tiene altura máxima 1 y todas las celdas están ocupadas, sus dos celdas miden 1; en la fila trasera, la esquina izquierda mide 3 y la derecha debe medir 2 para cumplir el máximo frontal de la columna derecha. Al contar las caras expuestas (8 arriba/abajo, 10 frente/atrás y 8 izquierda/derecha), hay 26 caras de 4 cm² cada una: A_T = 26 × 4 = 104 cm²."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

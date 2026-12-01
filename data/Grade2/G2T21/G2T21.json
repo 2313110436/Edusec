@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T21",
+    "grade": 2,
+    "topic_number": 21,
+    "title": "Organización y presentación de datos",
+    "description": "Organización de datos no agrupados y agrupados en tablas de frecuencias y su representación mediante diagramas de barras, gráficos circulares, histogramas y polígonos de frecuencias.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de distribución de frecuencias, ¿qué representa la frecuencia absoluta (fᵢ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El porcentaje que representa un dato respecto al total"
+        },
+        {
+          "id": "B",
+          "text": "La cantidad de veces que aparece un valor o categoría"
+        },
+        {
+          "id": "C",
+          "text": "El cociente entre la frecuencia y el número total de datos"
+        },
+        {
+          "id": "D",
+          "text": "El punto medio de un intervalo de clase"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La frecuencia absoluta (fᵢ) es el número de veces que se repite un valor o categoría en el conjunto de datos."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un histograma, las barras rectangulares se dibujan separadas entre sí porque representan intervalos continuos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un histograma las barras van contiguas (pegadas sin separación) para mostrar la continuidad de los intervalos; las barras separadas corresponden al diagrama de barras."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En una encuesta aplicada a 25 estudiantes sobre sus horas diarias de estudio, 9 estudiantes indicaron estudiar 2 horas. ¿Cuál es su frecuencia relativa (hᵢ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,09"
+        },
+        {
+          "id": "B",
+          "text": "0,25"
+        },
+        {
+          "id": "C",
+          "text": "0,36"
+        },
+        {
+          "id": "D",
+          "text": "0,45"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La frecuencia relativa se calcula dividiendo la frecuencia absoluta entre el total de datos: hᵢ = 9 / 25 = 0,36."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de datos agrupados, el número 20 pertenece al intervalo [15; 20[.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El intervalo [15; 20[ es semiabierto por la derecha: incluye datos mayores o iguales a 15 y estrictamente menores que 20. El 20 pertenece al intervalo siguiente [20; 25[."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una encuesta a 40 estudiantes sobre su fruta favorita, 16 eligieron plátano. ¿Qué ángulo central corresponde a este sector en un gráfico circular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40°"
+        },
+        {
+          "id": "B",
+          "text": "72°"
+        },
+        {
+          "id": "C",
+          "text": "108°"
+        },
+        {
+          "id": "D",
+          "text": "144°"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "El ángulo central se calcula como (fᵢ / n) × 360° = (16 / 40) × 360° = 0,4 × 360° = 144°."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "¿Cuál es la marca de clase (Xᵢ) del intervalo [15; 25[?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La marca de clase es el punto medio del intervalo: Xᵢ = (15 + 25) / 2 = 40 / 2 = 20."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un conjunto de 36 datos numéricos tiene como valor mínimo 12 y como valor máximo 54. Si se usa la regla k = √n, ¿cuál es la amplitud (A) de cada intervalo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El número de intervalos es k = √36 = 6 y el rango es R = 54 - 12 = 42. Luego, la amplitud es A = R / k = 42 / 6 = 7."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para construir un polígono de frecuencias se unen los puntos (Xᵢ; fᵢ) y se cierra la línea poligonal en ambos extremos agregando un intervalo ficticio anterior y otro posterior con frecuencia 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El polígono de frecuencias une las marcas de clase con sus frecuencias y se cierra sobre el eje X usando marcas de clase ficticias (X₁ - A y Xₖ + A) con frecuencia 0."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un histograma sobre el gasto semanal de 50 familias, las frecuencias son: [100; 150[ con 10, [150; 200[ con 18, [200; 250[ con 14 y [250; 300] con 8 familias. ¿Qué porcentaje de familias gasta S/ 200 o más?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28%"
+        },
+        {
+          "id": "B",
+          "text": "36%"
+        },
+        {
+          "id": "C",
+          "text": "44%"
+        },
+        {
+          "id": "D",
+          "text": "56%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las familias que gastan S/ 200 o más están en [200; 250[ y [250; 300], sumando 14 + 8 = 22 familias. El porcentaje es (22 / 50) × 100% = 44%."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En una tabla de frecuencias agrupadas de 4 intervalos para 40 estudiantes, el segundo intervalo es [150; 160[. Si f₁ = 6, F₂ = 20 y f₃ = 14, calcula f₂ + f₄ + X₂.",
+      "options": [
+        {
+          "id": "A",
+          "text": "165"
+        },
+        {
+          "id": "B",
+          "text": "175"
+        },
+        {
+          "id": "C",
+          "text": "181"
+        },
+        {
+          "id": "D",
+          "text": "195"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como F₁ = f₁ = 6 y F₂ = 20, tenemos f₂ = 20 - 6 = 14. Luego F₃ = 20 + 14 = 34, así que f₄ = 40 - 34 = 6. Además X₂ = (150 + 160) / 2 = 155. Por lo tanto, f₂ + f₄ + X₂ = 14 + 6 + 155 = 175."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

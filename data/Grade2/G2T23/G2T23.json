@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T23",
+    "grade": 2,
+    "topic_number": 23,
+    "title": "Sucesos",
+    "description": "Diferenciación entre experimentos determinísticos y aleatorios, determinación del espacio muestral y clasificación de los tipos de sucesos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes situaciones corresponde a un experimento determinístico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lanzar un dado común y observar el número obtenido"
+        },
+        {
+          "id": "B",
+          "text": "Sacar una bola de una caja que solo tiene 5 bolas rojas"
+        },
+        {
+          "id": "C",
+          "text": "Girar una ruleta de colores en una feria escolar"
+        },
+        {
+          "id": "D",
+          "text": "Pronosticar el clima de mañana en una ciudad"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como la caja contiene únicamente 5 bolas rojas, el único resultado posible al extraer una bola es que sea roja; no interviene el azar."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un experimento aleatorio no se puede predecir con exactitud el resultado antes de realizarlo, pero sí conocemos de antemano el conjunto de todos los resultados posibles.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En todo experimento aleatorio el resultado depende del azar, pero podemos listar todos sus resultados posibles en el espacio muestral (Ω)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si se lanzan dos monedas al mismo tiempo, ¿cuántos resultados posibles tiene su espacio muestral n(Ω)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El espacio muestral es Ω = {(C, C), (C, S), (S, C), (S, S)}, por lo que tiene n(Ω) = 4 resultados posibles."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al lanzar un dado común (Ω = {1, 2, 3, 4, 5, 6}), ¿cuál de los siguientes es un suceso elemental?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtener un número par"
+        },
+        {
+          "id": "B",
+          "text": "Obtener el número 5"
+        },
+        {
+          "id": "C",
+          "text": "Obtener un número menor que 7"
+        },
+        {
+          "id": "D",
+          "text": "Obtener un número primo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un suceso elemental tiene un único resultado del espacio muestral: n(A) = 1. En este caso, A = {5}."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Un suceso seguro y un experimento determinístico son exactamente lo mismo porque en ambos siempre sabemos qué va a pasar.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El experimento determinístico tiene un único resultado posible, mientras que el suceso seguro pertenece a un experimento aleatorio donde hay varios resultados posibles, pero todos cumplen la condición."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al girar una ruleta numerada del 1 al 8 (Ω = {1, 2, 3, 4, 5, 6, 7, 8}), ¿cómo se clasifica y representa el suceso D: 'obtener un número mayor que 8'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suceso elemental, D = {0}"
+        },
+        {
+          "id": "B",
+          "text": "Suceso seguro, D = Ω"
+        },
+        {
+          "id": "C",
+          "text": "Suceso imposible, D = ∅"
+        },
+        {
+          "id": "D",
+          "text": "Suceso compuesto, D = {8}"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Ningún número de la ruleta es mayor que 8. Por lo tanto, D es un suceso imposible y se representa con el conjunto vacío (∅), nunca como {0}."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Lucía tiene en su monedero una moneda de S/ 1, una de S/ 2 y una de S/ 5. Si extrae dos monedas al azar al mismo tiempo, ¿cuánto vale n(Ω)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al extraer dos monedas a la vez no importa el orden: Ω = {(1, 2), (1, 5), (2, 5)}, por lo que n(Ω) = 3."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Al lanzar un dado común (Ω = {1, 2, 3, 4, 5, 6}), sean A: 'obtener un número par' y C: 'obtener un múltiplo de 3'. ¿Qué relación tienen A y C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Son mutuamente excluyentes, porque A ∩ C = ∅"
+        },
+        {
+          "id": "B",
+          "text": "Son compatibles, porque comparten el resultado 6"
+        },
+        {
+          "id": "C",
+          "text": "Son sucesos contrarios, porque no son iguales"
+        },
+        {
+          "id": "D",
+          "text": "Son sucesos imposibles, porque tienen intersección"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A = {2, 4, 6} y C = {3, 6}. Su intersección es A ∩ C = {6} ≠ ∅; al tener un elemento en común, son sucesos compatibles."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "Si dos sucesos de un mismo experimento aleatorio son mutuamente excluyentes, entonces siempre son sucesos contrarios (complementarios) entre sí.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Todo par de sucesos contrarios son excluyentes, pero dos sucesos excluyentes no siempre cubren todo Ω. Por ejemplo, {1, 2} y {5, 6} al lanzar un dado son excluyentes, pero no contrarios."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un sorteo con boletos numerados del 1 al 12, sea A el suceso 'el boleto ganador es múltiplo de 3'. ¿Cuál es su suceso contrario A' y cuánto vale n(A')?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A' = {1, 2, 4, 5, 7, 8, 10, 11} y n(A') = 8"
+        },
+        {
+          "id": "B",
+          "text": "A' = {3, 6, 9, 12} y n(A') = 4"
+        },
+        {
+          "id": "C",
+          "text": "A' = {1, 2, 4, 5, 7, 8, 9, 10, 11} y n(A') = 9"
+        },
+        {
+          "id": "D",
+          "text": "A' = {2, 4, 6, 8, 10, 12} y n(A') = 6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Como Ω = {1, 2, ..., 12} y A = {3, 6, 9, 12} tiene 4 elementos, el suceso contrario A' reúne los 8 boletos que no son múltiplos de 3: n(A') = 12 - 4 = 8."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

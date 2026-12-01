@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T6",
+    "grade": 3,
+    "topic_number": 6,
+    "title": "Ecuaciones lineales de las formas ax + b = 0; a, b ∈ ℕ y a ≠ 0",
+    "description": "Resolución y análisis de ecuaciones lineales con solución única, infinitas soluciones o sin solución mediante ejemplos y contraejemplos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la ecuación lineal de forma estándar ax + b = 0 (con a ≠ 0), ¿qué nombre recibe b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coeficiente del término lineal"
+        },
+        {
+          "id": "B",
+          "text": "Incógnita"
+        },
+        {
+          "id": "C",
+          "text": "Término independiente"
+        },
+        {
+          "id": "D",
+          "text": "Conjunto solución"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En la forma estándar ax + b = 0, x es la incógnita, a es el coeficiente del término lineal y b es el término independiente."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el valor de x en la ecuación 4x - 20 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 4"
+        },
+        {
+          "id": "B",
+          "text": "x = 5"
+        },
+        {
+          "id": "C",
+          "text": "x = 16"
+        },
+        {
+          "id": "D",
+          "text": "x = -5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sumamos 20 en ambos miembros para obtener 4x = 20 y luego dividimos entre 4: x = 20/4 = 5."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si al despejar una ecuación lineal se obtiene x = 0, entonces la ecuación no tiene solución y su conjunto solución es ∅.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Cuando se obtiene x = 0 (por ejemplo, en 4x = 0), sí existe una solución única y su conjunto solución es {0}. Una ecuación no tiene solución solo cuando aparece una contradicción como 0x = 5."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al llevar una ecuación lineal a la forma mx + n = px + q, ¿cuándo tiene solución única (compatible determinada)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando m ≠ p"
+        },
+        {
+          "id": "B",
+          "text": "Cuando m = p y n = q"
+        },
+        {
+          "id": "C",
+          "text": "Cuando m = p y n ≠ q"
+        },
+        {
+          "id": "D",
+          "text": "Cuando n = 0 y q = 0"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Una ecuación lineal tiene solución única cuando los coeficientes de la incógnita x en ambos miembros son distintos (m ≠ p), lo que permite despejar un único valor para x."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Resuelve la ecuación 5x + 3 = 8x - 12. ¿Cuál es su conjunto solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{3}"
+        },
+        {
+          "id": "B",
+          "text": "{5}"
+        },
+        {
+          "id": "C",
+          "text": "{9}"
+        },
+        {
+          "id": "D",
+          "text": "∅"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Agrupamos términos semejantes: 3 + 12 = 8x - 5x, lo que da 15 = 3x y x = 5. Por lo tanto, C.S. = {5}."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si al simplificar una ecuación lineal se llega a 0x = 0, es correcto cancelar el 0 en ambos miembros para concluir que la única solución es x = 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "No es válido cancelar ni dividir entre 0. La igualdad 0x = 0 es una identidad que se cumple para todo número real x, por lo que la ecuación tiene infinitas soluciones (C.S. = ℝ)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Clasifica la ecuación 2(3x + 4) - x = 5x + 8 según sus soluciones:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compatible determinada (solución única: x = 0)"
+        },
+        {
+          "id": "B",
+          "text": "Incompatible (sin solución: C.S. = ∅)"
+        },
+        {
+          "id": "C",
+          "text": "Compatible indeterminada (infinitas soluciones: C.S. = ℝ)"
+        },
+        {
+          "id": "D",
+          "text": "Compatible determinada (solución única: x = 8)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicando la propiedad distributiva y reduciendo términos semejantes obtenemos 5x + 8 = 5x + 8, equivalente a 0x = 0. Es una identidad con infinitas soluciones (compatible indeterminada, C.S. = ℝ)."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Determina el conjunto solución de la ecuación: 3(x + 2) + x = 4(x - 1) + 5",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {1}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {6}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = ℝ"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = ∅"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Al desarrollar los paréntesis y reducir términos resulta 4x + 6 = 4x + 1. Al restar 4x en ambos miembros queda 6 = 1, una contradicción. Por ello, la ecuación no tiene solución (C.S. = ∅)."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "En la ecuación (4x + 6)/2 = 2x + 3, un estudiante afirma que x = 2 es la única solución. Su afirmación es falsa porque al simplificar se obtiene una identidad y x = 5 sirve como contraejemplo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al multiplicar ambos miembros por 2 se obtiene 4x + 6 = 4x + 6, que es una identidad con infinitas soluciones (C.S. = ℝ). Al reemplazar x = 5 resulta 13 = 13, lo que demuestra con un contraejemplo que x = 2 no es la única solución."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "¿Qué valor debe tomar el parámetro k para que la ecuación kx + 15 = 3(2x + 4) + 3 tenga infinitas soluciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k = 3"
+        },
+        {
+          "id": "B",
+          "text": "k = 6"
+        },
+        {
+          "id": "C",
+          "text": "k = 12"
+        },
+        {
+          "id": "D",
+          "text": "k = 15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Desarrollando el segundo miembro tenemos kx + 15 = 6x + 12 + 3, es decir, kx + 15 = 6x + 15. Como los términos independientes ya son iguales (15 = 15), para que haya infinitas soluciones los coeficientes de x deben ser iguales: k = 6."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

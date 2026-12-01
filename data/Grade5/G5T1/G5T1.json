@@ -1,0 +1,345 @@
+{
+  "metadata": {
+    "id": "G5T1",
+    "grade": 5,
+    "topic_number": 1,
+    "title": "Números reales",
+    "description": "Identificación de números irracionales, aproximación decimal, ubicación en la recta real, intervalos, valor absoluto y operaciones con radicales en ℝ.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de los siguientes números pertenece al conjunto de los números irracionales (𝕀)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√25"
+        },
+        {
+          "id": "B",
+          "text": "-2,4333..."
+        },
+        {
+          "id": "C",
+          "text": "√10"
+        },
+        {
+          "id": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "√10 ≈ 3,162277... es una raíz cuadrada inexacta con expresión decimal infinita no periódica, por lo tanto es irracional. En cambio, √25 = 5, -2,4333... es periódico mixto y 3/4 es fracción; todos ellos son racionales."
+    },
+
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un mismo número puede ser racional (ℚ) e irracional (𝕀) al mismo tiempo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Los conjuntos ℚ e 𝕀 son disjuntos (ℚ ∩ 𝕀 = ∅), porque ningún número puede tener simultáneamente una expresión decimal finita o periódica y una infinita no periódica."
+    },
+
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Dado el número irracional √5 ≈ 2,2360679..., ¿cuál es su aproximación al centésimo por truncamiento y por redondeo, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,24 y 2,23"
+        },
+        {
+          "id": "B",
+          "text": "2,23 y 2,24"
+        },
+        {
+          "id": "C",
+          "text": "2,23 y 2,23"
+        },
+        {
+          "id": "D",
+          "text": "2,24 y 2,24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por truncamiento al centésimo se eliminan las cifras desde los milésimos en adelante, obteniendo 2,23. Por redondeo, como la cifra de los milésimos es 6 (≥ 5), la cifra de los centésimos aumenta en 1 y resulta 2,24."
+    },
+
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Simplifica y reduce la siguiente expresión con radicales: 2√18 + √50 - 3√8",
+      "options": [
+        {
+          "id": "A",
+          "text": "3√2"
+        },
+        {
+          "id": "B",
+          "text": "5√2"
+        },
+        {
+          "id": "C",
+          "text": "11√2"
+        },
+        {
+          "id": "D",
+          "text": "5√6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Extraemos factores: √18 = 3√2, √50 = 5√2 y √8 = 2√2. Al sustituir obtenemos 2(3√2) + 5√2 - 3(2√2) = 6√2 + 5√2 - 6√2 = 5√2."
+    },
+
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El producto de dos números irracionales siempre da como resultado otro número irracional.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El conjunto de los números irracionales (𝕀) no cumple la propiedad de clausura en la multiplicación. Por ejemplo, √2 × √8 = √16 = 4, que es un número racional."
+    },
+
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para ubicar exactamente √5 en la recta numérica aplicando el teorema de Pitágoras desde el origen, ¿qué medidas deben tener los catetos del triángulo rectángulo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 unidad y 1 unidad"
+        },
+        {
+          "id": "B",
+          "text": "2 unidades y 1 unidad"
+        },
+        {
+          "id": "C",
+          "text": "2 unidades y 2 unidades"
+        },
+        {
+          "id": "D",
+          "text": "5 unidades y 1 unidad"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con catetos de 2 unidades y 1 unidad, la hipotenusa mide √(2² + 1²) = √(4 + 1) = √5. Al trasladar esa longitud con el compás desde 0, se ubica exactamente √5."
+    },
+
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Qué desigualdad representa correctamente al intervalo semiabierto [-3; 5)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-3 < x < 5"
+        },
+        {
+          "id": "B",
+          "text": "-3 < x ≤ 5"
+        },
+        {
+          "id": "C",
+          "text": "-3 ≤ x < 5"
+        },
+        {
+          "id": "D",
+          "text": "-3 ≤ x ≤ 5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El corchete '[' en -3 indica que el extremo izquierdo sí está incluido (≤) y el paréntesis ')' en 5 indica que el extremo derecho no está incluido (<). Por lo tanto, equivale a -3 ≤ x < 5."
+    },
+
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "Racionaliza y simplifica la expresión: 6/√3 + √27 - 2√12",
+      "options": [
+        {
+          "id": "A",
+          "text": "√3"
+        },
+        {
+          "id": "B",
+          "text": "2√3"
+        },
+        {
+          "id": "C",
+          "text": "3√3"
+        },
+        {
+          "id": "D",
+          "text": "5√3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Racionalizando, 6/√3 = (6√3)/3 = 2√3. Además, √27 = 3√3 y 2√12 = 2(2√3) = 4√3. Luego, 2√3 + 3√3 - 4√3 = √3."
+    },
+
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La expresión √(-9) no pertenece al conjunto de los números reales (ℝ).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Las raíces de índice par de números negativos no existen en ℝ, porque ningún número real elevado a una potencia par da un resultado negativo."
+    },
+
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Calcula el valor exacto de: |2 - √5| + |√5 - 3| + (-3/2)² - 5/4",
+      "options": [
+        {
+          "id": "A",
+          "text": "-2"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 2 < √5 < 3, se tiene 2 - √5 < 0 y √5 - 3 < 0, así que |2 - √5| = √5 - 2 y |√5 - 3| = 3 - √5, cuya suma es 1. Además, (-3/2)² = 9/4. Finalmente, 1 + 9/4 - 5/4 = 1 + 4/4 = 2."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

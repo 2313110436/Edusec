@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T34",
+    "grade": 1,
+    "topic_number": 34,
+    "title": "Eventos probabilísticos",
+    "description": "Determinación del espacio muestral con conjuntos y diagramas de árbol, clasificación de sucesos y cálculo de probabilidades con la regla de Laplace.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué representa el espacio muestral (Ω) de un experimento aleatorio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un único resultado elegido al azar"
+        },
+        {
+          "id": "B",
+          "text": "El conjunto de todos los resultados posibles del experimento"
+        },
+        {
+          "id": "C",
+          "text": "El número de casos favorables de un suceso"
+        },
+        {
+          "id": "D",
+          "text": "Un suceso que nunca puede ocurrir"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El espacio muestral (Ω) es el conjunto formado por todos los resultados posibles de un experimento aleatorio, sin omitir ninguno ni repetirlos."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La regla de Laplace P(A) = n(A) / n(Ω) se puede aplicar directamente incluso cuando los sectores de una ruleta tienen distinto tamaño.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La regla de Laplace solo se utiliza cuando todos los resultados del experimento son equiprobables, es decir, cuando tienen exactamente la misma posibilidad de ocurrir (sectores de igual tamaño)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al lanzar un dado común de seis caras, ¿cómo se clasifica el suceso «obtener el número 8»?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suceso seguro"
+        },
+        {
+          "id": "B",
+          "text": "Suceso probable"
+        },
+        {
+          "id": "C",
+          "text": "Suceso equiprobable"
+        },
+        {
+          "id": "D",
+          "text": "Suceso imposible"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "En un dado común Ω = {1; 2; 3; 4; 5; 6}. Como el número 8 no pertenece al espacio muestral, el suceso es el conjunto vacío (∅) y nunca puede ocurrir, por lo que es un suceso imposible."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En una cafetería escolar hay 2 entradas (causa o papa a la huancaína) y 3 bebidas (chicha morada, limonada o maracuyá). Si se elige una entrada y una bebida al azar, ¿cuál es la cardinalidad del espacio muestral n(Ω)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mediante un diagrama de árbol, desde cada una de las 2 entradas salen 3 ramas para las bebidas. En total hay 2 × 3 = 6 combinaciones posibles."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al lanzar una moneda equilibrada dos veces seguidas, los resultados (C, S) y (S, C) son dos elementos distintos del espacio muestral.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En los experimentos compuestos por pasos sucesivos el orden importa: (C, S) es cara y luego sello, mientras que (S, C) es sello y luego cara. Por eso Ω = {(C, C); (C, S); (S, C); (S, S)} tiene 4 elementos."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Se lanza un dado común de seis caras. ¿Cuál es la probabilidad irreducible de obtener un número primo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El espacio muestral tiene n(Ω) = 6 resultados. Los números primos del 1 al 6 son 2, 3 y 5 (el 1 no es primo), así que n(A) = 3. Por la regla de Laplace: P(A) = 3/6 = 1/2."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una ruleta está dividida en 10 sectores iguales: 4 amarillos, 3 celestes, 2 verdes y 1 rojo. Si la giras una vez, ¿cuál es la probabilidad de que NO caiga en color amarillo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/5"
+        },
+        {
+          "id": "B",
+          "text": "3/10"
+        },
+        {
+          "id": "C",
+          "text": "3/5"
+        },
+        {
+          "id": "D",
+          "text": "7/10"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La probabilidad de caer en amarillo es 4/10. Aplicando el suceso contrario: P(no amarillo) = 1 - 4/10 = 6/10, que simplificado es 3/5 (o 60%)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si al calcular la probabilidad de un suceso se obtiene 5/4 o 120%, el resultado es válido cuando el evento ocurre casi siempre.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Toda probabilidad cumple el rango 0 ≤ P(A) ≤ 1 (es decir, entre 0% y 100%). Un valor mayor que 1 o mayor que 100% indica un error al contar n(A), n(Ω) o al dividir."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Se lanza una moneda equilibrada y un dado común de seis caras al mismo tiempo. ¿Cuál es la probabilidad de obtener cara (C) en la moneda y un número mayor que 4 en el dado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/12"
+        },
+        {
+          "id": "B",
+          "text": "1/6"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El total de casos posibles es n(Ω) = 2 × 6 = 12. Los casos favorables con cara y número mayor que 4 son (C, 5) y (C, 6), es decir, n(E) = 2. Por la regla de Laplace: P(E) = 2/12 = 1/6."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En un sorteo escolar hay dos cajas: la Caja 1 tiene 24 tarjetas iguales con 6 premios, y la Caja 2 tiene 20 tarjetas iguales con 7 premios. ¿En qué caja conviene participar para tener mayor probabilidad de ganar, y cuál es la probabilidad de NO ganar en esa caja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Caja 1, con 75% de probabilidad de no ganar"
+        },
+        {
+          "id": "B",
+          "text": "Caja 2, con 35% de probabilidad de no ganar"
+        },
+        {
+          "id": "C",
+          "text": "Caja 1, con 25% de probabilidad de no ganar"
+        },
+        {
+          "id": "D",
+          "text": "Caja 2, con 65% de probabilidad de no ganar"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "En la Caja 1 la probabilidad de ganar es 6/24 = 1/4 = 25%, y en la Caja 2 es 7/20 = 35%. Conviene la Caja 2, donde la probabilidad de no ganar es 1 - 7/20 = 13/20 = 65%."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

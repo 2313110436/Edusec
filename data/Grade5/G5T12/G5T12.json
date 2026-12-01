@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T12",
+    "grade": 5,
+    "topic_number": 12,
+    "title": "Formas tridimensionales",
+    "description": "Proyecciones ortogonales de puntos, segmentos y regiones planas, diferenciación con la reflexión y reconstrucción de sólidos mediante sus vistas principales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo inciden las rectas proyectantes sobre el plano de proyección en una proyección ortogonal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De forma paralela al plano"
+        },
+        {
+          "id": "B",
+          "text": "De forma perpendicular (90°) al plano"
+        },
+        {
+          "id": "C",
+          "text": "Formando un ángulo de 45° con el plano"
+        },
+        {
+          "id": "D",
+          "text": "Formando un ángulo de 60° con el plano"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La proyección ortogonal sobre un plano P asigna a cada punto el pie de la recta perpendicular (90°) trazada desde dicho punto hacia el plano."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La longitud de la proyección ortogonal de un segmento sobre un plano nunca puede ser mayor que la longitud del segmento original.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Siempre se cumple que 0 ≤ A'B' ≤ AB, porque A'B' = AB × cos θ y 0 ≤ cos θ ≤ 1 para 0° ≤ θ ≤ 90°."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué dos dimensiones del sólido permite apreciar la vista superior (vista horizontal o planta)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ancho y altura"
+        },
+        {
+          "id": "B",
+          "text": "Profundidad y altura"
+        },
+        {
+          "id": "C",
+          "text": "Ancho y profundidad"
+        },
+        {
+          "id": "D",
+          "text": "Altura y espesor lateral"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al observar el sólido exactamente desde arriba sobre el plano horizontal, la vista superior muestra su ancho y su profundidad."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un segmento AB mide 13 cm y las distancias de sus extremos A y B (al mismo lado de un plano P) miden 4 cm y 9 cm, respectivamente. ¿Cuánto mide su proyección ortogonal sobre P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "12 cm"
+        },
+        {
+          "id": "D",
+          "text": "13 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como ambos extremos están al mismo lado del plano, el cateto vertical mide |9 - 4| = 5 cm. Aplicando Pitágoras: A'B' = √(13² - 5²) = √(169 - 25) = √144 = 12 cm."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si un punto M está a 7 cm por encima de un plano P, la distancia entre su proyección ortogonal M' y su reflexión M'' respecto al plano P es 14 cm.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La proyección M' está sobre el plano P (distancia 0) y la reflexión M'' está al otro lado a 7 cm de P, por lo que M'M'' = 7 cm. La distancia que mide 14 cm es MM'' (entre el punto original y su reflejo)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un segmento PQ de 10 cm interseca a un plano H. Si P está a 3 cm por encima de H y Q a 3 cm por debajo de H, ¿cuál es la longitud de su proyección ortogonal sobre H?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "10 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al estar en lados opuestos del plano, la diferencia vertical total es 3 + 3 = 6 cm. Aplicando Pitágoras: P'Q' = √(10² - 6²) = √(100 - 36) = √64 = 8 cm."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una placa metálica triangular tiene una base de 8 m y una altura de 5 m. Si forma un ángulo diedro de 30° con un plano horizontal P, ¿cuál es el área de su proyección ortogonal sobre P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 m²"
+        },
+        {
+          "id": "B",
+          "text": "10√3 m²"
+        },
+        {
+          "id": "C",
+          "text": "20√3 m²"
+        },
+        {
+          "id": "D",
+          "text": "40 m²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área real del triángulo es S = (8 × 5)/2 = 20 m². El área proyectada es S' = S × cos 30° = 20 × (√3/2) = 10√3 m²."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Una sola vista ortogonal (como la vista frontal) es suficiente para determinar de forma única la forma tridimensional y la cantidad de cubos de un sólido.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Una sola vista oculta la tercera dimensión (por ejemplo, la profundidad). Sólidos con distinta cantidad de cubos pueden compartir la misma vista, por lo que se requiere combinar al menos las tres vistas principales."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un sólido de cubos unitarios tiene una vista superior en forma de L con 3 casilleros ocupados: delantero izquierdo, delantero derecho y trasero izquierdo (el trasero derecho está vacío). Si la vista frontal muestra altura 3 en la columna izquierda y 2 en la derecha, y la vista lateral muestra altura 3 en la fila delantera y 1 en la trasera, ¿cuántos cubos forman el sólido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cubos"
+        },
+        {
+          "id": "B",
+          "text": "6 cubos"
+        },
+        {
+          "id": "C",
+          "text": "7 cubos"
+        },
+        {
+          "id": "D",
+          "text": "8 cubos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como el casillero trasero derecho está vacío, el delantero derecho debe medir 2 (máximo de columna derecha) y el trasero izquierdo debe medir 1 (máximo de fila trasera). Para alcanzar altura 3 en la fila delantera y columna izquierda, el delantero izquierdo mide 3. En total hay 3 + 2 + 1 = 6 cubos."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Se construye una rampa recta de 10 m de longitud y 3 m de ancho que sube desde el piso hasta una plataforma de 6 m de altura. Si se cubre su proyección ortogonal horizontal sobre el piso con un recubrimiento que cuesta S/ 50 por m², ¿cuál será el costo total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 900"
+        },
+        {
+          "id": "B",
+          "text": "S/ 1200"
+        },
+        {
+          "id": "C",
+          "text": "S/ 1500"
+        },
+        {
+          "id": "D",
+          "text": "S/ 1000"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por Pitágoras, la longitud horizontal proyectada es √(10² - 6²) = √(100 - 36) = √64 = 8 m. El área proyectada mide 8 × 3 = 24 m², por lo que el costo total es 24 × 50 = S/ 1200."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

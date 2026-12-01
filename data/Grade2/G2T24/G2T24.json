@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T24",
+    "grade": 2,
+    "topic_number": 24,
+    "title": "Eventos probabilísticos",
+    "description": "Evaluación sobre experimentos aleatorios y deterministas, espacio muestral, clasificación de sucesos, probabilidad frecuencial y regla de Laplace.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes situaciones corresponde a un experimento aleatorio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sumar 5 + 3 para obtener el resultado"
+        },
+        {
+          "id": "B",
+          "text": "Hervir agua pura a nivel del mar al llegar a 100 °C"
+        },
+        {
+          "id": "C",
+          "text": "Extraer sin mirar una bolilla numerada de una urna"
+        },
+        {
+          "id": "D",
+          "text": "Calcular el perímetro de un cuadrado de 7 cm de lado"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un experimento aleatorio depende del azar y su resultado no se puede predecir con exactitud antes de realizarlo. Las demás situaciones son experimentos deterministas porque tienen un único resultado seguro."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al lanzar dos monedas al mismo tiempo, los resultados (C, S) y (S, C) se cuentan como uno solo, por lo que el espacio muestral tiene n(Ω) = 3 elementos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En dos lanzamientos en orden, (C, S) y (S, C) son resultados distintos. El espacio muestral es Ω = {(C, C), (C, S), (S, C), (S, S)}, por lo que n(Ω) = 4."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al lanzar un dado común de seis caras (Ω = {1, 2, 3, 4, 5, 6}), ¿cómo se clasifica el suceso B: \"obtener un múltiplo de 5\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suceso elemental"
+        },
+        {
+          "id": "B",
+          "text": "Suceso compuesto"
+        },
+        {
+          "id": "C",
+          "text": "Suceso seguro"
+        },
+        {
+          "id": "D",
+          "text": "Suceso imposible"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El único múltiplo de 5 en el dado es 5, por lo que B = {5} y n(B) = 1. Todo suceso formado por un solo punto muestral es un suceso elemental."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si se lanzan simultáneamente un dado de 6 caras y una moneda, ¿cuál es el número total de resultados posibles n(Ω)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El dado tiene 6 resultados posibles y por cada uno de ellos la moneda tiene 2 resultados (cara o sello), por lo que n(Ω) = 6 × 2 = 12."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La regla de Laplace P(A) = n(A)/n(Ω) se puede aplicar directamente incluso cuando los resultados no son equiprobables, como en una ruleta con sectores de distinto tamaño.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La regla de Laplace solo se puede aplicar en experimentos equiprobables, donde todos los resultados del espacio muestral tienen exactamente la misma posibilidad de ocurrir."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Durante un ensayo en clase, Valeria lanzó un dado 50 veces y obtuvo el número 6 en 8 ocasiones. ¿Cuál es la probabilidad frecuencial de obtener 6 en ese experimento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/25 o 16 %"
+        },
+        {
+          "id": "B",
+          "text": "1/6 o 16,7 %"
+        },
+        {
+          "id": "C",
+          "text": "8/50 o 8 %"
+        },
+        {
+          "id": "D",
+          "text": "4/25 o 0,16 %"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La probabilidad frecuencial es f(A)/N = 8/50 = 4/25. Al dividir 4 ÷ 25 se obtiene 0,16, que equivale a 0,16 × 100 % = 16 %."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una urna hay 5 fichas rojas, 3 fichas verdes y 4 fichas amarillas del mismo tamaño y peso. Si se extrae una ficha al azar, ¿cuál es la probabilidad de que sea verde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3 o 33,3 %"
+        },
+        {
+          "id": "B",
+          "text": "1/4 o 25 %"
+        },
+        {
+          "id": "C",
+          "text": "3/9 o 30 %"
+        },
+        {
+          "id": "D",
+          "text": "1/5 o 20 %"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El total de fichas es n(Ω) = 5 + 3 + 4 = 12 y hay 3 fichas verdes. Aplicando la regla de Laplace: P(verde) = 3/12 = 1/4 = 0,25 = 25 %."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Según la ley de los grandes números, al aumentar el número de lanzamientos de una moneda equilibrada, la probabilidad frecuencial de obtener cara se acerca cada vez más a la probabilidad teórica de 0,5 (50 %).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La ley de los grandes números indica que a medida que aumenta el número de repeticiones (N) de un experimento aleatorio, la probabilidad frecuencial se estabiliza y se aproxima a la probabilidad teórica."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Para un sorteo en el aniversario del distrito se venden 160 boletos numerados del 1 al 160. Si Rosa compra 4 boletos, ¿cuál es la probabilidad de que gane el premio único?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/40 = 0,025 = 2,5 %"
+        },
+        {
+          "id": "B",
+          "text": "1/40 = 0,25 = 25 %"
+        },
+        {
+          "id": "C",
+          "text": "1/160 = 0,00625 = 0,625 %"
+        },
+        {
+          "id": "D",
+          "text": "4/160 = 0,04 = 4 %"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Hay n(Ω) = 160 casos posibles y Rosa tiene n(A) = 4 casos favorables. Por la regla de Laplace: P(A) = 4/160 = 1/40 = 0,025, que al multiplicar por 100 % resulta 2,5 %."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Se lanzan dos dados comunes y se suman los puntos obtenidos. ¿Cuál es la probabilidad de que la suma NO sea igual a 7? (Usa el suceso contrario: P(A') = 1 - P(A)).",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/6 (aprox. 83,3 %)"
+        },
+        {
+          "id": "B",
+          "text": "1/6 (aprox. 16,7 %)"
+        },
+        {
+          "id": "C",
+          "text": "29/36 (aprox. 80,6 %)"
+        },
+        {
+          "id": "D",
+          "text": "11/12 (aprox. 91,7 %)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Al lanzar dos dados hay n(Ω) = 6 × 6 = 36 casos posibles. Los 6 pares que suman 7 son (1,6), (2,5), (3,4), (4,3), (5,2) y (6,1), así que P(suma 7) = 6/36 = 1/6. Por el suceso contrario: P(no suma 7) = 1 - 1/6 = 5/6 ≈ 83,3 %."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

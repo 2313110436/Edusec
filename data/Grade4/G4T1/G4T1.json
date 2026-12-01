@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T1",
+    "grade": 4,
+    "topic_number": 1,
+    "title": "Número racional",
+    "description": "Comprensión de los números racionales, clasificación de sus expresiones decimales y cálculo de la fracción generatriz para operar con exactitud.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de los siguientes números NO pertenece al conjunto de los números racionales (ℚ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-5"
+        },
+        {
+          "id": "B",
+          "text": "0,375"
+        },
+        {
+          "id": "C",
+          "text": "√2"
+        },
+        {
+          "id": "D",
+          "text": "7/22"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "√2 ≈ 1,4142… tiene infinitas cifras decimales sin patrón repetitivo, por lo que es un número irracional y no puede escribirse como fracción de dos enteros."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Todo número entero es un número racional porque cualquier entero n puede escribirse como n/1.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El conjunto de los números enteros (ℤ) está contenido en el de los racionales (ℚ), ya que todo entero n se expresa como el cociente n/1 con denominador distinto de cero."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes fracciones genera una expresión decimal exacta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10/3"
+        },
+        {
+          "id": "B",
+          "text": "5/8"
+        },
+        {
+          "id": "C",
+          "text": "4/11"
+        },
+        {
+          "id": "D",
+          "text": "7/22"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al dividir 5 ÷ 8 se obtiene 0,625, que tiene una cantidad finita de cifras decimales; además, su denominador 8 solo tiene el factor primo 2."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un número decimal que tiene más cifras después de la coma que otro siempre representa una cantidad mayor.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al comparar decimales no importa la cantidad de cifras, sino el valor posicional de cada cifra de izquierda a derecha."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al dividir 17 ÷ 12 se obtiene 1,41666… (con anteperíodo 41 y período 6). ¿Cómo se clasifica esta expresión decimal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decimal exacto"
+        },
+        {
+          "id": "B",
+          "text": "Decimal periódico puro"
+        },
+        {
+          "id": "C",
+          "text": "Decimal periódico mixto"
+        },
+        {
+          "id": "D",
+          "text": "Número irracional"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Es un decimal periódico mixto porque su parte decimal presenta un anteperíodo que no se repite (41) seguido de un período infinito (6)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En una prueba física, Lucía recorrió 7/12 de la pista y Mateo recorrió 0,58 de la misma pista. ¿Quién recorrió mayor distancia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mateo, porque 0,58 es un decimal exacto"
+        },
+        {
+          "id": "B",
+          "text": "Lucía, porque 7/12 = 0,58333… y en los milésimos 3 > 0"
+        },
+        {
+          "id": "C",
+          "text": "Ambos recorrieron exactamente la misma distancia"
+        },
+        {
+          "id": "D",
+          "text": "Mateo, porque 0,58 es mayor que 0,58333…"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al dividir 7 ÷ 12 se obtiene 0,58333…. Comparando cifra a cifra con 0,580, en los décimos y centésimos coinciden (5 y 8), pero en los milésimos 3 > 0."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es la fracción generatriz irreducible del decimal exacto 2,45?",
+      "options": [
+        {
+          "id": "A",
+          "text": "245/99"
+        },
+        {
+          "id": "B",
+          "text": "49/20"
+        },
+        {
+          "id": "C",
+          "text": "24/5"
+        },
+        {
+          "id": "D",
+          "text": "49/50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 2,45 tiene 2 cifras decimales, se escribe 245/100 y al simplificar entre 5 se obtiene la fracción irreducible 49/20."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para hallar la fracción generatriz del decimal periódico puro 0,363636… (período 36), se coloca 36 en el numerador y 100 en el denominador.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un decimal periódico puro el denominador lleva tantos nueves como cifras tenga el período, nunca potencias de 10. Por ello, 0,363636… = 36/99 = 4/11."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Determina la fracción generatriz irreducible de 1,2666… (parte entera 1, anteperíodo 2 y período 6).",
+      "options": [
+        {
+          "id": "A",
+          "text": "19/15"
+        },
+        {
+          "id": "B",
+          "text": "14/11"
+        },
+        {
+          "id": "C",
+          "text": "124/99"
+        },
+        {
+          "id": "D",
+          "text": "63/50"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Separamos la parte entera: 1 + (26 - 2)/90 = 1 + 24/90 = 1 + 4/15 = 19/15."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Calcula el valor exacto de E = (0,666… + 0,1666…) ÷ 0,444… convirtiendo cada decimal periódico a su fracción generatriz.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15/8"
+        },
+        {
+          "id": "B",
+          "text": "8/15"
+        },
+        {
+          "id": "C",
+          "text": "10/27"
+        },
+        {
+          "id": "D",
+          "text": "5/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "0,666… = 2/3, 0,1666… = 15/90 = 1/6 y 0,444… = 4/9. Sumando: 2/3 + 1/6 = 5/6. Luego, (5/6) ÷ (4/9) = (5/6) × (9/4) = 45/24 = 15/8."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

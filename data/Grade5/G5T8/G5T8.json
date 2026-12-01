@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T8",
+    "grade": 5,
+    "topic_number": 8,
+    "title": "Sistema de inecuaciones lineales",
+    "description": "Resolución gráfica y algebraica de sistemas de inecuaciones lineales con dos incógnitas, vértices de la región factible y optimización lineal.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué representa geométricamente la solución de un sistema de inecuaciones lineales con dos incógnitas en el plano cartesiano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un único punto donde se cortan todas las rectas"
+        },
+        {
+          "id": "B",
+          "text": "La intersección de todos los semiplanos determinados por cada inecuación"
+        },
+        {
+          "id": "C",
+          "text": "La unión de las rectas frontera sin incluir las regiones"
+        },
+        {
+          "id": "D",
+          "text": "Siempre un triángulo ubicado en el primer cuadrante"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cada inecuación lineal define un semiplano, y la solución del sistema (región factible) es la intersección de todos esos semiplanos, es decir, los puntos que cumplen todas las desigualdades a la vez."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para graficar la inecuación 2x + 3y < 12 en el plano cartesiano, la recta frontera 2x + 3y = 12 se debe trazar con línea continua.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Como la desigualdad es estricta (<), los puntos sobre la recta frontera no pertenecen a la solución y la recta debe trazarse con línea discontinua (punteada)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué restricciones garantizan que la región solución de un problema real se ubique únicamente en el primer cuadrante (incluidos sus semiejes positivos)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x > 1, y > 1"
+        },
+        {
+          "id": "B",
+          "text": "x + y ≥ 0"
+        },
+        {
+          "id": "C",
+          "text": "x ≥ 0, y ≥ 0"
+        },
+        {
+          "id": "D",
+          "text": "x ≤ 0, y ≤ 0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las condiciones de no negatividad x ≥ 0 e y ≥ 0 restringen las variables a valores no negativos, limitando la región solución al primer cuadrante del plano cartesiano."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la recta frontera de una inecuación lineal pasa por el origen (0; 0), como en 2x - y ≥ 0, el punto (0; 0) no sirve como punto de prueba para decidir qué semiplano sombrear.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. Cuando c = 0 la recta pasa por (0; 0), por lo que el origen está sobre la frontera y no permite distinguir los semiplanos. Se debe elegir un punto fuera de la recta, como (1; 0) o (0; 1)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál de los siguientes pares ordenados pertenece a la región solución del sistema: 3x + 2y ≥ 12 y x - y < 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1; 4)"
+        },
+        {
+          "id": "B",
+          "text": "(4; 0)"
+        },
+        {
+          "id": "C",
+          "text": "(5; 0)"
+        },
+        {
+          "id": "D",
+          "text": "(2; 3)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Al evaluar (2; 3): 3(2) + 2(3) = 12 ≥ 12 (cumple) y 2 - 3 = -1 < 4 (cumple). En cambio, (1; 4) da 11 < 12, mientras que (4; 0) y (5; 0) no cumplen x - y < 4."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una pastelería escolar vende alfajores (x) a S/ 4 y porciones de torta (y) a S/ 9. Necesita recaudar al menos S/ 180, pero solo dispone de envases para un máximo de 30 postres en total. ¿Qué sistema modela la situación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4x + 9y ≤ 180; x + y ≥ 30; x ≥ 0, y ≥ 0"
+        },
+        {
+          "id": "B",
+          "text": "4x + 9y ≥ 180; x + y ≤ 30; x ≥ 0, y ≥ 0"
+        },
+        {
+          "id": "C",
+          "text": "4x + 9y > 180; x + y < 30; x ≥ 0, y ≥ 0"
+        },
+        {
+          "id": "D",
+          "text": "9x + 4y ≥ 180; x + y ≤ 30; x ≥ 0, y ≥ 0"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Recaudar 'al menos S/ 180' corresponde a 4x + 9y ≥ 180, y producir 'un máximo de 30 postres' corresponde a x + y ≤ 30, junto con las condiciones de no negatividad x ≥ 0, y ≥ 0."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cómo se clasifica la región solución del sistema formado por 2x + y ≤ 4 y 2x + y ≥ 8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Región acotada"
+        },
+        {
+          "id": "B",
+          "text": "Región no acotada"
+        },
+        {
+          "id": "C",
+          "text": "Región vacía (sistema incompatible)"
+        },
+        {
+          "id": "D",
+          "text": "Región con infinitas soluciones óptimas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las rectas frontera 2x + y = 4 y 2x + y = 8 son paralelas y los semiplanos apuntan en sentidos opuestos sin intersecarse. Ningún punto puede cumplir a la vez 2x + y ≤ 4 y ≥ 8, por lo que la región solución es vacía."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En el sistema formado por x + y < 4 y 2x - y ≥ 2, el punto de intersección (2; 2) de sus rectas frontera pertenece a la región solución.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Aunque (2; 2) cumple 2(2) - 2 = 2 ≥ 2, pertenece a la recta frontera discontinua x + y = 4 y no satisface la desigualdad estricta 2 + 2 < 4; por lo tanto, queda excluido de la región solución."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "¿Cuáles son los cuatro vértices de la región factible definida por: x + 2y ≤ 10, 2x + y ≤ 14, x ≥ 0, y ≥ 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0; 0), (10; 0), (6; 2) y (0; 14)"
+        },
+        {
+          "id": "B",
+          "text": "(0; 0), (7; 0), (6; 2) y (0; 5)"
+        },
+        {
+          "id": "C",
+          "text": "(0; 0), (7; 0), (2; 6) y (0; 5)"
+        },
+        {
+          "id": "D",
+          "text": "(0; 0), (10; 0), (4; 3) y (0; 5)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sobre el eje X (y = 0) el límite válido es x ≤ 7, dando (7; 0); sobre el eje Y (x = 0) el límite válido es y ≤ 5, dando (0; 5). Al resolver x + 2y = 10 y 2x + y = 14 se obtiene x = 6 e y = 2, formando el vértice (6; 2) junto con el origen (0; 0)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un taller elabora mochilas (x) y cartucheras (y). Cada mochila usa 2 m² de lona y 3 h de costura; cada cartuchera usa 1 m² de lona y 1 h de costura. Se dispone de 18 m² de lona y 24 h de costura. Si la ganancia es S/ 50 por mochila y S/ 20 por cartuchera, ¿cuál es la ganancia máxima?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 360"
+        },
+        {
+          "id": "B",
+          "text": "S/ 400"
+        },
+        {
+          "id": "C",
+          "text": "S/ 420"
+        },
+        {
+          "id": "D",
+          "text": "S/ 450"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las restricciones son 2x + y ≤ 18, 3x + y ≤ 24, x ≥ 0, y ≥ 0, con vértices (0; 0), (8; 0), (6; 6) y (0; 18). Evaluando G(x; y) = 50x + 20y, el máximo se alcanza en (6; 6): 50(6) + 20(6) = S/ 420."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

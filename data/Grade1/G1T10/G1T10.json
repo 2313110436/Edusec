@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T10",
+    "grade": 1,
+    "topic_number": 10,
+    "title": "Aumento y descuento porcentual",
+    "description": "Cálculo de aumentos y descuentos porcentuales paso a paso y con el método directo en precios y situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿A qué número decimal equivale un porcentaje del 5%?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5"
+        },
+        {
+          "id": "B",
+          "text": "0,05"
+        },
+        {
+          "id": "C",
+          "text": "5,0"
+        },
+        {
+          "id": "D",
+          "text": "0,005"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un porcentaje p% representa p/100. Por lo tanto, 5% = 5/100 = 0,05 (mientras que 0,5 equivale al 50%)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un aumento del 100% sobre una cantidad inicial equivale a duplicar dicha cantidad.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La cantidad inicial representa el 100%. Con un aumento del 100%, el porcentaje final es 200%, cuyo factor decimal es 2, es decir, duplica la cantidad original."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Una entrada al cine cuesta S/ 20. Si el fin de semana su precio aumenta en 15%, ¿cuánto costará la entrada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 35"
+        },
+        {
+          "id": "B",
+          "text": "S/ 23"
+        },
+        {
+          "id": "C",
+          "text": "S/ 25"
+        },
+        {
+          "id": "D",
+          "text": "S/ 17"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos el 15% de S/ 20: (15/100) × 20 = S/ 3. Sumamos el aumento al precio inicial: 20 + 3 = S/ 23."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si un producto tiene un descuento del 30%, ¿qué porcentaje de su precio original se paga finalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30%"
+        },
+        {
+          "id": "B",
+          "text": "130%"
+        },
+        {
+          "id": "C",
+          "text": "70%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como la cantidad inicial representa el 100%, al descontar un 30% se paga el (100 - 30)% = 70% del valor inicial."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si el precio de un artículo aumenta en 20% y luego disminuye en 20%, siempre regresa exactamente al valor original.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El segundo porcentaje se calcula sobre una base diferente (el nuevo valor) y no sobre el valor inicial, por lo que +20% y -20% no se cancelan entre sí."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una impresora tiene un precio base de S/ 500. Si se le agrega el 18% de IGV, ¿cuál es su precio total con impuesto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 518"
+        },
+        {
+          "id": "B",
+          "text": "S/ 580"
+        },
+        {
+          "id": "C",
+          "text": "S/ 590"
+        },
+        {
+          "id": "D",
+          "text": "S/ 680"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al sumar 18% de IGV, el porcentaje final es 118%. Aplicando el método directo: 1,18 × 500 = S/ 590."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una casaca cuesta S/ 150 y tiene un descuento del 20%. ¿Cuánto se pagará por la casaca?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 30"
+        },
+        {
+          "id": "B",
+          "text": "S/ 120"
+        },
+        {
+          "id": "C",
+          "text": "S/ 130"
+        },
+        {
+          "id": "D",
+          "text": "S/ 180"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El descuento es el 20% de S/ 150 = S/ 30. Al restarlo del precio inicial: 150 - 30 = S/ 120 (o 0,80 × 150 = S/ 120)."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un pantalón costaba S/ 120 y se vendió en oferta a S/ 96. ¿Qué porcentaje de descuento se aplicó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "24%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El monto rebajado es 120 - 96 = S/ 24. Dividimos entre el precio inicial y multiplicamos por 100%: (24 / 120) × 100% = 20%."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Un parlante cuesta S/ 200. Si primero aumenta en 10% y luego recibe un descuento del 10% sobre el nuevo precio, su precio final será S/ 198.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Luego del aumento del 10%, cuesta 1,10 × 200 = S/ 220. Al aplicar el descuento del 10% sobre S/ 220, se paga 0,90 × 220 = S/ 198."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Diego quiere comprar una bicicleta. En la tienda A cuesta S/ 450 con 20% de descuento y en la tienda B cuesta S/ 400 con 15% de descuento. ¿En qué tienda le conviene comprar y cuánto pagará?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tienda A, S/ 360"
+        },
+        {
+          "id": "B",
+          "text": "Tienda B, S/ 340"
+        },
+        {
+          "id": "C",
+          "text": "Tienda A, S/ 340"
+        },
+        {
+          "id": "D",
+          "text": "Tienda B, S/ 385"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la tienda A paga el 80% de S/ 450: 0,80 × 450 = S/ 360. En la tienda B paga el 85% de S/ 400: 0,85 × 400 = S/ 340. Conviene la tienda B."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

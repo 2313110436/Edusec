@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T11",
+    "grade": 5,
+    "topic_number": 11,
+    "title": "Escala",
+    "description": "Factores de escala en longitudes, áreas y volúmenes de figuras y sólidos semejantes, mapas topográficos y curvas de nivel.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si ampliamos un triángulo aplicando un factor de escala k = 3, ¿qué ocurre con las medidas de sus ángulos interiores y con su perímetro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sus ángulos se triplican y su perímetro también se triplica"
+        },
+        {
+          "id": "B",
+          "text": "Sus ángulos permanecen iguales y su perímetro se triplica"
+        },
+        {
+          "id": "C",
+          "text": "Sus ángulos permanecen iguales y su perímetro aumenta 9 veces"
+        },
+        {
+          "id": "D",
+          "text": "Sus ángulos se dividen entre 3 y su perímetro se triplica"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al aplicar un factor de escala k = 3, todas las longitudes y el perímetro se multiplican por 3, mientras que las medidas de los ángulos interiores permanecen invariables."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un mapa topográfico a escala 1:25 000 tiene una escala más grande (y muestra mayor detalle) que un mapa a escala 1:100 000.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La escala es la fracción 1/E. Como 1/25 000 es mayor que 1/100 000, a menor denominador E corresponde una escala más grande y con mayor nivel de detalle."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En una carta topográfica a escala 1:50 000, la distancia en línea recta entre dos pueblos es de 6 cm. ¿Qué distancia horizontal real los separa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "300 m"
+        },
+        {
+          "id": "B",
+          "text": "3 km"
+        },
+        {
+          "id": "C",
+          "text": "30 km"
+        },
+        {
+          "id": "D",
+          "text": "0,3 km"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos D = 6 cm × 50 000 = 300 000 cm. Como 1 km = 100 000 cm, dividimos entre 100 000 y obtenemos 3 km."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si se amplía o reduce un mapa mediante una fotocopia, la escala numérica impresa sigue siendo válida para medir con regla, mientras que la escala gráfica deja de servir.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Ocurre lo contrario: la barra de la escala gráfica se amplía o reduce en la misma proporción que el mapa y conserva su validez, mientras que la escala numérica impresa deja de corresponder a la medida física de la hoja."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "El diseño a escala de un cartel publicitario tiene un área de 0,45 m². Si se fabrica el cartel real con un factor de escala k = 4 y el metro cuadrado de impresión cuesta S/ 40, ¿cuál será el costo total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 72"
+        },
+        {
+          "id": "B",
+          "text": "S/ 180"
+        },
+        {
+          "id": "C",
+          "text": "S/ 288"
+        },
+        {
+          "id": "D",
+          "text": "S/ 1152"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área cambia según k² = 4² = 16, por lo que el cartel real mide 16 × 0,45 = 7,2 m². Al multiplicar por S/ 40 por metro cuadrado, el costo total es 7,2 × 40 = S/ 288."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Dos botellas cilíndricas son geométricamente semejantes. La pequeña tiene 400 mL de capacidad y usa 320 cm² de lámina plástica; la grande tiene 3200 mL de capacidad. ¿Cuánta lámina plástica requiere la botella grande?",
+      "options": [
+        {
+          "id": "A",
+          "text": "640 cm²"
+        },
+        {
+          "id": "B",
+          "text": "1280 cm²"
+        },
+        {
+          "id": "C",
+          "text": "2560 cm²"
+        },
+        {
+          "id": "D",
+          "text": "960 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "De la razón de volúmenes k³ = 3200 / 400 = 8 se obtiene k = ∛8 = 2. Luego, el área superficial se multiplica por k² = 4: 4 × 320 = 1280 cm²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una carta topográfica se observan dos curvas maestras consecutivas de 4100 m y 4250 m, con 5 curvas intermedias entre ambas. ¿Cuál es la equidistancia del mapa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 m"
+        },
+        {
+          "id": "B",
+          "text": "25 m"
+        },
+        {
+          "id": "C",
+          "text": "50 m"
+        },
+        {
+          "id": "D",
+          "text": "15 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Si hay 5 curvas intermedias entre dos curvas maestras, estas dividen el desnivel en 5 + 1 = 6 intervalos iguales. La equidistancia es (4250 - 4100) / 6 = 150 / 6 = 25 m."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En un mapa topográfico, las curvas de nivel muy próximas entre sí indican una pendiente suave o terreno plano, mientras que las curvas en forma de 'V' que apuntan hacia cotas mayores representan un valle o quebrada.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Las curvas de nivel muy próximas entre sí indican una pendiente muy pronunciada o ladera escarpada, no una pendiente suave. Solo la segunda afirmación sobre los valles en 'V' es correcta."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un plano catastral a escala 1:20 000, una laguna ocupa un área aproximada de 12,5 cm². ¿Cuál es el área real de la laguna expresada en hectáreas (ha)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 ha"
+        },
+        {
+          "id": "B",
+          "text": "50 ha"
+        },
+        {
+          "id": "C",
+          "text": "250 ha"
+        },
+        {
+          "id": "D",
+          "text": "500 ha"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos E²: A_real = 12,5 × (20 000)² = 5 000 000 000 cm². Dividiendo entre 10 000 obtenemos 500 000 m², y como 1 ha = 10 000 m², el área real es 50 ha."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un mapa a escala 1:20 000, dos puntos M y N están separados por 6 cm y tienen cotas de 2850 m y 3750 m. ¿Cuáles son la distancia inclinada real y la pendiente porcentual del tramo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1500 m y 75 %"
+        },
+        {
+          "id": "B",
+          "text": "1200 m y 75 %"
+        },
+        {
+          "id": "C",
+          "text": "1500 m y 60 %"
+        },
+        {
+          "id": "D",
+          "text": "2100 m y 80 %"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La distancia horizontal es 6 × 20 000 = 120 000 cm = 1200 m y el desnivel es 3750 - 2850 = 900 m. Por Pitágoras, la distancia inclinada real es √(1200² + 900²) = 1500 m, y la pendiente es (900 / 1200) × 100 % = 75 %."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

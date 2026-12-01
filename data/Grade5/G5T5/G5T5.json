@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T5",
+    "grade": 5,
+    "topic_number": 5,
+    "title": "Sucesiones",
+    "description": "Definición de sucesión de números reales, término general, ley de recurrencia y clasificación en convergentes, divergentes u oscilantes.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es el dominio de toda sucesión de números reales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El conjunto de los números naturales ℕ"
+        },
+        {
+          "id": "B",
+          "text": "El conjunto de los números reales ℝ"
+        },
+        {
+          "id": "C",
+          "text": "El conjunto de los números negativos"
+        },
+        {
+          "id": "D",
+          "text": "Solo el intervalo abierto entre 0 y 1"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Formalmente, una sucesión de números reales es una función a: ℕ → ℝ, por lo que su dominio es el conjunto de los números naturales ℕ = {1; 2; 3; 4; ...}."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al graficar una sucesión en el plano cartesiano, los puntos (n, aₙ) siempre deben unirse mediante una línea continua.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El dominio de una sucesión es el conjunto de los números naturales ℕ, por lo que su gráfica está formada únicamente por puntos aislados (n, aₙ) que nunca se unen con una curva o línea continua."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Dada la sucesión con término general aₙ = (n² - 1) / (n + 1), ¿cuál es el valor del término a₂₀?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al reemplazar n = 20 se obtiene (20² - 1) / (20 + 1) = 399 / 21 = 19 (también se puede simplificar (n² - 1) / (n + 1) = n - 1 = 20 - 1 = 19)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En la sucesión de Fibonacci (F₁ = 1, F₂ = 1 y Fₙ = Fₙ₋₁ + Fₙ₋₂ para n ≥ 3), ¿cuál es el octavo término (F₈)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los primeros términos de Fibonacci son 1; 1; 2; 3; 5; 8; 13; 21... Sumando F₇ + F₆ = 13 + 8 se obtiene F₈ = 21."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Camila ahorra cada semana: S/ 20 la primera, S/ 27 la segunda, S/ 34 la tercera y S/ 41 la cuarta, manteniendo el mismo incremento. ¿Cuál es el término general aₙ que representa el depósito de la semana n?",
+      "options": [
+        {
+          "id": "A",
+          "text": "aₙ = 7n + 20"
+        },
+        {
+          "id": "B",
+          "text": "aₙ = 20n + 7"
+        },
+        {
+          "id": "C",
+          "text": "aₙ = 7n + 13"
+        },
+        {
+          "id": "D",
+          "text": "aₙ = 7n - 13"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como cada semana aumenta S/ 7 partiendo de a₁ = 20, el término general es aₙ = 20 + 7(n - 1) = 7n + 13."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "La sucesión aₙ = 1/n no converge a 0 porque ninguno de sus términos llega a valer exactamente 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Que una sucesión converja a L no exige que algún término sea igual a L; basta con que sus términos se acerquen progresivamente a 0 cuando n → ∞."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Calcula el límite cuando n → ∞ de la sucesión convergente aₙ = (6n + 5) / (2n - 1).",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dividiendo numerador y denominador entre n resulta (6 + 5/n) / (2 - 1/n). Cuando n → ∞, 5/n → 0 y 1/n → 0, por lo que el límite es 6/2 = 3."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Al analizar el comportamiento cuando n → ∞ de la sucesión bₙ = 3ⁿ / (n² + 1), ¿qué afirmación es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Converge a 0 porque el denominador n² + 1 crece sin límite"
+        },
+        {
+          "id": "B",
+          "text": "Converge a 3 porque la base de la potencia es 3"
+        },
+        {
+          "id": "C",
+          "text": "Diverge a +∞ porque la expresión exponencial 3ⁿ crece más rápido que el polinomio n² + 1"
+        },
+        {
+          "id": "D",
+          "text": "Es oscilante no convergente porque cambia de signo en cada término"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Según la jerarquía de crecimiento, toda función exponencial con base mayor que 1 (como 3ⁿ) crece mucho más rápido que cualquier polinomio (n² + 1), por lo que la sucesión diverge a +∞."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La sucesión cₙ = 2 + (-1)ⁿ · 3 es convergente porque sus términos solo repiten dos valores: -1 y 5.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Repetir los mismos valores no significa converger. Como sus términos saltan indefinidamente entre -1 y 5 sin acercarse a un único número fijo L, es una sucesión oscilante no convergente."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "¿Cuál de las siguientes sucesiones alternantes es convergente y tiene límite L = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "aₙ = (-1)ⁿ · n / (n + 1)"
+        },
+        {
+          "id": "B",
+          "text": "aₙ = (-1)ⁿ⁺¹ / (2n)"
+        },
+        {
+          "id": "C",
+          "text": "aₙ = (-2)ⁿ"
+        },
+        {
+          "id": "D",
+          "text": "aₙ = cos(nπ)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En aₙ = (-1)ⁿ⁺¹ / (2n), los signos alternan pero la magnitud |aₙ| = 1 / (2n) tiende a 0 cuando n → ∞, por lo que converge a L = 0. Las demás oscilan sin estabilizarse en un único límite."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

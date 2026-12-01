@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T18",
+    "grade": 3,
+    "topic_number": 18,
+    "title": "Medidas de formas tridimensionales",
+    "description": "Cálculo de área lateral, área total y volumen de prismas rectos, pirámides regulares y cilindros rectos con conversiones de unidades.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la fórmula para calcular el área lateral de un prisma recto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perímetro de la base × altura"
+        },
+        {
+          "id": "B",
+          "text": "Área de la base × altura"
+        },
+        {
+          "id": "C",
+          "text": "(Perímetro de la base × altura) / 2"
+        },
+        {
+          "id": "D",
+          "text": "Área de la base + 2 × altura"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Al desarrollar las caras laterales de un prisma recto se forma un rectángulo cuya base es el perímetro de la base y cuya altura es la del prisma."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para hallar el área total de una pirámide regular se suma el área lateral más el área de sus dos bases.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "A diferencia del prisma, una pirámide tiene una sola base, por lo que su área total es igual al área lateral más el área de una sola base."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un prisma recto triangular tiene una altura de 10 cm y su base es un triángulo de lados 5 cm, 6 cm y 7 cm. ¿Cuál es su área lateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 cm²"
+        },
+        {
+          "id": "B",
+          "text": "180 cm²"
+        },
+        {
+          "id": "C",
+          "text": "210 cm²"
+        },
+        {
+          "id": "D",
+          "text": "18 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro de la base es 5 + 6 + 7 = 18 cm. Al multiplicarlo por la altura de 10 cm se obtiene un área lateral de 180 cm²."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un cilindro circular recto, la generatriz tiene la misma longitud que la altura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En todo cilindro recto la generatriz es paralela al eje de giro y perpendicular a las bases, por lo que mide exactamente igual que la altura."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una caja cerrada en forma de ortoedro mide 18 cm de largo, 10 cm de ancho y 8 cm de alto. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "448 cm²"
+        },
+        {
+          "id": "B",
+          "text": "628 cm²"
+        },
+        {
+          "id": "C",
+          "text": "808 cm²"
+        },
+        {
+          "id": "D",
+          "text": "1440 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área lateral es 2 × (18 + 10) × 8 = 448 cm² y cada base mide 18 × 10 = 180 cm². Sumando las dos bases: 448 + 2 × 180 = 808 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Una pirámide cuadrangular regular tiene 16 cm de lado en la base y una altura de 6 cm. ¿Cuál es su área lateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "192 cm²"
+        },
+        {
+          "id": "B",
+          "text": "640 cm²"
+        },
+        {
+          "id": "C",
+          "text": "320 cm²"
+        },
+        {
+          "id": "D",
+          "text": "576 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La apotema de la base es 16 / 2 = 8 cm. Por Pitágoras, la apotema de la pirámide es √(6² + 8²) = 10 cm. Luego, el área lateral es (64 × 10) / 2 = 320 cm²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un depósito con forma de prisma recto rectangular mide 2.5 m de largo, 1.2 m de ancho y 1.5 m de altura. ¿Cuántos litros de agua puede almacenar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "450 L"
+        },
+        {
+          "id": "B",
+          "text": "4500 L"
+        },
+        {
+          "id": "C",
+          "text": "45 L"
+        },
+        {
+          "id": "D",
+          "text": "45 000 L"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El volumen es 2.5 × 1.2 × 1.5 = 4.5 m³. Como 1 m³ equivale a 1000 L, la capacidad del depósito es 4.5 × 1000 = 4500 L."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Una pirámide hexagonal regular con un área de base de 42 cm² y una altura de 15 cm tiene un volumen de 630 cm³.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El volumen de una pirámide es (42 × 15) / 3 = 210 cm³. El valor 630 cm³ corresponde a un prisma con la misma base y altura."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "El volumen de un cilindro recto es 450π cm³ y su altura mide 18 cm. ¿Cuánto mide su área total en función de π?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180π cm²"
+        },
+        {
+          "id": "B",
+          "text": "205π cm²"
+        },
+        {
+          "id": "C",
+          "text": "260π cm²"
+        },
+        {
+          "id": "D",
+          "text": "230π cm²"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "De 450π = π × r² × 18 se obtiene r² = 25, es decir, r = 5 cm. Entonces el área total es 2π × 5 × (18 + 5) = 230π cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un taller se fabrican 20 cajas cerradas en forma de ortoedro de 30 cm de largo, 20 cm de ancho y 10 cm de alto. Si el m² de cartón cuesta S/ 15, ¿cuánto costará el cartón necesario?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 48"
+        },
+        {
+          "id": "B",
+          "text": "S/ 66"
+        },
+        {
+          "id": "C",
+          "text": "S/ 660"
+        },
+        {
+          "id": "D",
+          "text": "S/ 33"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cada caja tiene área total de 2200 cm², por lo que 20 cajas requieren 44 000 cm² = 4.4 m². Al multiplicar por S/ 15 resulta S/ 66."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

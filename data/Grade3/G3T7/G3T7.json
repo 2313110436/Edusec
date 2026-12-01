@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T7",
+    "grade": 3,
+    "topic_number": 7,
+    "title": "Sistema de ecuaciones lineales",
+    "description": "Comprensión de sistemas de ecuaciones lineales 2×2, clasificación de soluciones y resolución mediante los métodos gráfico y de sustitución.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones es una ecuación lineal con dos incógnitas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2x² + y = 8"
+        },
+        {
+          "id": "B",
+          "text": "3x + 2y = 12"
+        },
+        {
+          "id": "C",
+          "text": "xy + 4 = 10"
+        },
+        {
+          "id": "D",
+          "text": "x + y³ = 5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una ecuación lineal con dos incógnitas tiene la forma ax + by = c, donde ambas variables tienen exponente 1 y no se multiplican entre sí."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un par ordenado (x, y) cumple la primera ecuación de un sistema 2 × 2, pero no la segunda, igual es solución del sistema.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para que un par ordenado (x, y) sea solución de un sistema debe satisfacer simultáneamente las dos ecuaciones."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En el método gráfico, ¿cómo se ven en el plano cartesiano las rectas de un sistema incompatible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rectas secantes que se cortan en un punto"
+        },
+        {
+          "id": "B",
+          "text": "Rectas coincidentes, una sobre la otra"
+        },
+        {
+          "id": "C",
+          "text": "Rectas paralelas que nunca se cortan"
+        },
+        {
+          "id": "D",
+          "text": "Rectas perpendiculares que forman 90°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un sistema incompatible no tiene solución (C.S. = ∅), lo que corresponde geométricamente a dos rectas paralelas que nunca se intersecan."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál de los siguientes pares ordenados es solución del sistema: 2x + y = 7 y 3x - 2y = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(2, 3)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 5)"
+        },
+        {
+          "id": "D",
+          "text": "(4, -1)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al reemplazar x = 2 e y = 3 en ambas ecuaciones se obtiene 2(2) + 3 = 7 y 3(2) - 2(3) = 0. Ambas igualdades se cumplen."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cómo se clasifica el sistema formado por las ecuaciones 2x - y = 4 y 4x - 2y = 10?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compatible determinado (una única solución)"
+        },
+        {
+          "id": "B",
+          "text": "Compatible indeterminado (infinitas soluciones)"
+        },
+        {
+          "id": "C",
+          "text": "Incompatible (no tiene solución)"
+        },
+        {
+          "id": "D",
+          "text": "Ecuación lineal con una incógnita"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al comparar las razones entre coeficientes: 2/4 = (-1)/(-2) = 1/2, mientras que 4/10 = 2/5. Como a₁/a₂ = b₁/b₂ ≠ c₁/c₂, el sistema es incompatible."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En el método de sustitución, si despejas x en la primera ecuación, debes reemplazar esa expresión en la misma primera ecuación.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Nunca se debe sustituir en la misma ecuación de donde se despejó, porque resulta una identidad como 0 = 0. Siempre se reemplaza en la otra ecuación."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un mercado, 4 kg de manzanas (x) y 3 kg de naranjas (y) cuestan S/ 33, mientras que 2 kg de manzanas y 5 kg de naranjas cuestan S/ 27. ¿Qué sistema representa esta situación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4x + 3y = 33 ; 2x + 5y = 27"
+        },
+        {
+          "id": "B",
+          "text": "4x + 2y = 33 ; 3x + 5y = 27"
+        },
+        {
+          "id": "C",
+          "text": "3x + 4y = 33 ; 5x + 2y = 27"
+        },
+        {
+          "id": "D",
+          "text": "4x - 3y = 33 ; 2x - 5y = 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Si x es el precio de 1 kg de manzanas e y el precio de 1 kg de naranjas, la primera condición es 4x + 3y = 33 y la segunda es 2x + 5y = 27."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Al resolver gráficamente el sistema x + y = 6 y x - y = 2, ¿en qué punto se intersecan ambas rectas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(3, 3)"
+        },
+        {
+          "id": "D",
+          "text": "(5, 1)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al despejar y se obtienen las rectas y = 6 - x e y = x - 2, las cuales se cruzan en (4, 2), pues 4 + 2 = 6 y 4 - 2 = 2."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "El sistema formado por x + y = 5 y 2x + 2y = 10 es compatible indeterminado porque tiene infinitas soluciones.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como 1/2 = 1/2 = 5/10, la segunda ecuación es un múltiplo de la primera y sus rectas son coincidentes, por lo que tiene infinitas soluciones."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Don Carlos compra 1 martillo y 2 cajas de clavos por S/ 41, y Doña Elena compra 2 martillos y 3 cajas de clavos del mismo precio por S/ 74. Usando sustitución, ¿cuál es el precio de cada artículo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Martillo S/ 20 y caja de clavos S/ 10"
+        },
+        {
+          "id": "B",
+          "text": "Martillo S/ 25 y caja de clavos S/ 8"
+        },
+        {
+          "id": "C",
+          "text": "Martillo S/ 23 y caja de clavos S/ 9"
+        },
+        {
+          "id": "D",
+          "text": "Martillo S/ 27 y caja de clavos S/ 7"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteando x + 2y = 41 y 2x + 3y = 74, despejamos x = 41 - 2y. Al sustituir: 2(41 - 2y) + 3y = 74, resulta 82 - y = 74, de modo que y = 8 y x = 25."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

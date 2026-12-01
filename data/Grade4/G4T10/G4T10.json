@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T10",
+    "grade": 4,
+    "topic_number": 10,
+    "title": "Función cuadrática",
+    "description": "Evaluación sobre la función cuadrática, sus elementos principales, dominio y rango, formas de representación, transformaciones gráficas y optimización.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones NO corresponde a una función cuadrática?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = -x² + 9"
+        },
+        {
+          "id": "B",
+          "text": "g(x) = 4x² + 7x"
+        },
+        {
+          "id": "C",
+          "text": "h(x) = 5x - 8"
+        },
+        {
+          "id": "D",
+          "text": "p(x) = 3x²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En h(x) = 5x - 8 el coeficiente cuadrático es a = 0, por lo que corresponde a una función lineal. Para que sea cuadrática es indispensable que a ≠ 0."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la función f(x) = -3x² + 6x - 1, la parábola abre hacia abajo y alcanza un punto máximo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como el coeficiente cuadrático es a = -3 < 0, la parábola abre hacia abajo y su vértice corresponde a un punto máximo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si el discriminante Δ = b² - 4ac de una función cuadrática es negativo (Δ < 0), ¿cuántos cortes tiene su gráfica con el eje x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ninguno (0 puntos reales)"
+        },
+        {
+          "id": "B",
+          "text": "1 único punto tangente"
+        },
+        {
+          "id": "C",
+          "text": "2 puntos distintos"
+        },
+        {
+          "id": "D",
+          "text": "Infinitos puntos"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cuando Δ < 0 no existen raíces reales, por lo que la parábola no corta al eje x y queda totalmente por encima o por debajo de dicho eje."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuáles son las coordenadas del vértice V(h, k) de la función f(x) = 3x² - 12x + 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V(-2, 45)"
+        },
+        {
+          "id": "B",
+          "text": "V(2, -3)"
+        },
+        {
+          "id": "C",
+          "text": "V(2, 3)"
+        },
+        {
+          "id": "D",
+          "text": "V(-2, -3)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con a = 3 y b = -12, calculamos h = -(-12) / (2 · 3) = 2 y k = f(2) = 3(2)² - 12(2) + 9 = 12 - 24 + 9 = -3. El vértice es V(2, -3)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La función cuadrática en forma canónica f(x) = 2(x + 3)² - 8 tiene su vértice en V(3, -8).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En la forma canónica a(x - h)² + k, la expresión (x + 3) equivale a (x - (-3)), por lo que h = -3 y el vértice es V(-3, -8), no (3, -8)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Determina el rango de la función f(x) = -2x² + 8x - 3 cuando su dominio es todo ℝ.",
+      "options": [
+        {
+          "id": "A",
+          "text": "[5, +∞)"
+        },
+        {
+          "id": "B",
+          "text": "(-∞, 2]"
+        },
+        {
+          "id": "C",
+          "text": "(-∞, 5]"
+        },
+        {
+          "id": "D",
+          "text": "[2, +∞)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos h = -8 / (2 · (-2)) = 2 y k = f(2) = -2(2)² + 8(2) - 3 = 5. Como a = -2 < 0, abre hacia abajo y su rango es (-∞, 5]."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "¿Qué transformaciones aplicadas a y = x² permiten obtener la gráfica de g(x) = -2(x - 3)² + 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 a la izquierda, dilatación factor 2, reflexión en el eje x y 5 hacia arriba"
+        },
+        {
+          "id": "B",
+          "text": "3 a la derecha, dilatación factor 2, reflexión en el eje x y 5 hacia arriba"
+        },
+        {
+          "id": "C",
+          "text": "3 a la derecha, compresión factor 1/2, reflexión en el eje x y 5 hacia abajo"
+        },
+        {
+          "id": "D",
+          "text": "5 a la derecha, dilatación factor 2 y 3 hacia arriba"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En a(x - h)² + k se tiene h = 3 (3 unidades a la derecha), |a| = 2 > 1 (dilatación vertical factor 2), a < 0 (reflexión en el eje x) y k = 5 (5 unidades hacia arriba)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si una función cuadrática tiene la forma factorizada f(x) = a(x - 1)(x - 5), su eje de simetría es la recta x = 3.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Las raíces son x₁ = 1 y x₂ = 5. Por simetría de la parábola, la abscisa del vértice es el punto medio h = (1 + 5) / 2 = 3, por lo que el eje de simetría es x = 3."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Halla el rango de la función h(x) = x² - 4x + 7 si su dominio está restringido al intervalo [1, 6].",
+      "options": [
+        {
+          "id": "A",
+          "text": "[4, 19]"
+        },
+        {
+          "id": "B",
+          "text": "[3, 19]"
+        },
+        {
+          "id": "C",
+          "text": "[2, 19]"
+        },
+        {
+          "id": "D",
+          "text": "[3, 4]"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El vértice tiene abscisa h = -(-4) / 2 = 2, que pertenece a [1, 6]. Evaluamos h(2) = 3 (mínimo), h(1) = 4 y h(6) = 19 (máximo). Por ello, Ran(h) = [3, 19]."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un agricultor tiene 80 m de malla para cercar un biohuerto rectangular aprovechando una pared recta como uno de los lados largos (solo cerca tres lados). ¿Cuál es el área máxima posible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "400 m²"
+        },
+        {
+          "id": "B",
+          "text": "600 m²"
+        },
+        {
+          "id": "C",
+          "text": "800 m²"
+        },
+        {
+          "id": "D",
+          "text": "1600 m²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si x es cada lado perpendicular a la pared, el lado paralelo mide 80 - 2x. El área es A(x) = x(80 - 2x) = -2x² + 80x, cuyo máximo ocurre en x = -80 / (2 · (-2)) = 20 m, dando A(20) = 20 × 40 = 800 m²."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

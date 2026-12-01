@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T23",
+    "grade": 3,
+    "topic_number": 23,
+    "title": "Organización y presentación de datos",
+    "description": "Tablas de frecuencias y gráficos estadísticos para datos no agrupados y agrupados en intervalos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes es una variable cuantitativa discreta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Estatura de los estudiantes en metros"
+        },
+        {
+          "id": "B",
+          "text": "Cantidad de libros leídos en un mes"
+        },
+        {
+          "id": "C",
+          "text": "Nivel de satisfacción (bajo, medio, alto)"
+        },
+        {
+          "id": "D",
+          "text": "Distrito de residencia"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una variable cuantitativa discreta toma valores numéricos enteros resultado de un conteo, como la cantidad de libros leídos."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Tiene sentido calcular frecuencias acumuladas (Fi, Hi y Hi%) para variables cualitativas nominales, como el deporte preferido.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Las frecuencias acumuladas solo tienen sentido en variables que admiten un orden de menor a mayor (cuantitativas o cualitativas ordinales), nunca en cualitativas nominales."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué gráfico estadístico es el más adecuado para analizar la evolución de las ventas mensuales (en S/) de una tienda durante el año?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gráfico de líneas"
+        },
+        {
+          "id": "B",
+          "text": "Gráfico circular"
+        },
+        {
+          "id": "C",
+          "text": "Histograma"
+        },
+        {
+          "id": "D",
+          "text": "Ojiva"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El gráfico de líneas conecta pares ordenados mediante segmentos consecutivos y es el indicado para mostrar series temporales o cambios a lo largo del tiempo."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una encuesta a 40 estudiantes sobre su taller artístico preferido, 12 eligieron Dibujo. ¿Cuál es la frecuencia relativa porcentual (hi%) de Dibujo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "30%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La frecuencia relativa es h₂ = 12/40 = 0,30. Al multiplicarla por 100% se obtiene 30%."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Se encuestó a 60 estudiantes sobre su género de película favorito y 18 eligieron Comedia. Si se construye un gráfico circular, ¿cuánto mide el ángulo central del sector Comedia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "72°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "108°"
+        },
+        {
+          "id": "D",
+          "text": "144°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El ángulo central se calcula como (fi / n) × 360°. Así, (18/60) × 360° = 0,30 × 360° = 108°."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al agrupar datos en los intervalos [10; 20[ y [20; 30[, el valor 20 pertenece al intervalo [20; 30[.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En el intervalo semiabierto [10; 20[, el corchete abierto en 20 indica que 20 no pertenece a esa clase, sino a [20; 30[ donde el límite está cerrado."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Los ingresos diarios de una librería oscilan entre S/ 120 y S/ 220. Si se organizan en 5 intervalos de igual amplitud, ¿cuál es la amplitud (A) de cada intervalo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El rango es R = 220 - 120 = 100. Luego, la amplitud es A = R / k = 100 / 5 = 20."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La ojiva se construye ubicando en el plano las marcas de clase (xi) junto con las frecuencias absolutas simples (fi).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El polígono de frecuencias usa las marcas de clase (xi) con las frecuencias simples (fi), mientras que la ojiva relaciona los límites superiores (Ls) con las frecuencias acumuladas (Fi, Hi o Hi%)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una encuesta a 50 hogares sobre la cantidad de dispositivos con internet: 8 hogares tienen 1 dispositivo, la frecuencia relativa para 2 dispositivos es h₂ = 0,36 y la frecuencia acumulada hasta 3 dispositivos es F₃ = 41. ¿Cuántos hogares tienen exactamente 3 dispositivos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero hallamos f₂ = 0,36 × 50 = 18. Luego F₂ = 8 + 18 = 26. Finalmente, f₃ = F₃ - F₂ = 41 - 26 = 15 hogares."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En un histograma de puntajes de 40 estudiantes, las frecuencias por intervalo son: [10; 20[ tiene 4; [20; 30[ tiene 8; [30; 40[ tiene 15; [40; 50[ tiene 9; y [50; 60] tiene 4. ¿Cuál es la marca de clase de la tercera clase y qué porcentaje obtuvo menos de 40 puntos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 y 67,5%"
+        },
+        {
+          "id": "B",
+          "text": "35 y 37,5%"
+        },
+        {
+          "id": "C",
+          "text": "40 y 67,5%"
+        },
+        {
+          "id": "D",
+          "text": "30 y 70%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La tercera clase es [30; 40[, cuya marca de clase es (30 + 40)/2 = 35. Quienes obtuvieron menos de 40 puntos suman F₃ = 4 + 8 + 15 = 27 estudiantes, lo que representa (27/40) × 100% = 67,5%."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T16",
+    "grade": 3,
+    "topic_number": 16,
+    "title": "Medidas de formas bidimensionales",
+    "description": "Cálculo de perímetros y áreas de figuras compuestas, razones trigonométricas en triángulos rectángulos y aplicación de triángulos notables.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué debes considerar al calcular el perímetro de una figura bidimensional compuesta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sumar los lados externos y las líneas divisorias internas"
+        },
+        {
+          "id": "B",
+          "text": "Sumar únicamente las longitudes de su contorno exterior"
+        },
+        {
+          "id": "C",
+          "text": "Multiplicar la base mayor por la altura total"
+        },
+        {
+          "id": "D",
+          "text": "Dividir la figura y sumar las áreas de cada parte"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro mide exclusivamente el borde exterior de la figura, por lo que nunca se deben sumar las líneas auxiliares internas."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La longitud de la parte curva externa de un semicírculo de radio r se calcula con la fórmula π × r, y no con 2π × r.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La circunferencia completa mide 2π × r, por lo que el arco semicircular corresponde a la mitad: π × r."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un terreno en forma de 'L' tiene base inferior de 12 m, altura izquierda de 8 m, tramo superior horizontal de 5 m y bajada vertical interior de 3 m. ¿Cuál es su perímetro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 m"
+        },
+        {
+          "id": "B",
+          "text": "40 m"
+        },
+        {
+          "id": "C",
+          "text": "28 m"
+        },
+        {
+          "id": "D",
+          "text": "44 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los dos lados faltantes miden 12 - 5 = 7 m y 8 - 3 = 5 m. Al sumar el contorno exterior: 12 + 8 + 5 + 3 + 7 + 5 = 40 m."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una ventana está formada por un rectángulo de 4 m de base por 3 m de altura, coronado arriba por un triángulo de 4 m de base y 1,5 m de altura. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 m²"
+        },
+        {
+          "id": "B",
+          "text": "15 m²"
+        },
+        {
+          "id": "C",
+          "text": "18 m²"
+        },
+        {
+          "id": "D",
+          "text": "14 m²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por adición: área del rectángulo = 4 × 3 = 12 m² y área del triángulo = (4 × 1,5) / 2 = 3 m². El área total es 12 + 3 = 15 m²."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un triángulo rectángulo, la hipotenusa cambia de lugar si se cambia el ángulo agudo que se toma como referencia.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La hipotenusa nunca cambia de lugar porque siempre está frente al ángulo recto de 90°. Los que intercambian sus nombres son el cateto opuesto y el cateto adyacente."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "En un triángulo rectángulo, respecto al ángulo agudo α, el cateto opuesto mide 5 cm y el cateto adyacente mide 12 cm. ¿Cuál es el valor de sen α?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/12"
+        },
+        {
+          "id": "B",
+          "text": "12/13"
+        },
+        {
+          "id": "C",
+          "text": "5/13"
+        },
+        {
+          "id": "D",
+          "text": "13/5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por el teorema de Pitágoras, H = √(5² + 12²) = √(25 + 144) = √169 = 13 cm. Luego, sen α = CO / H = 5/13."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes razones trigonométricas es recíproca de cos α, de modo que cos α · razón = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "sen α"
+        },
+        {
+          "id": "B",
+          "text": "csc α"
+        },
+        {
+          "id": "C",
+          "text": "cot α"
+        },
+        {
+          "id": "D",
+          "text": "sec α"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Como cos α = CA / H y sec α = H / CA, son razones recíprocas y cumplen cos α · sec α = 1."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un triángulo rectángulo notable de 30° y 60°, si el cateto opuesto a 30° mide 7 m, entonces la hipotenusa mide 14 m y el cateto opuesto a 60° mide 7√3 m.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En el triángulo notable de 30° y 60°, los lados están en proporción k (frente a 30°), k√3 (frente a 60°) y 2k (hipotenusa). Con k = 7 m, resultan 14 m y 7√3 m."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Calcula el valor exacto de la siguiente expresión: R = 6·sen 30° + 5·cos 37° + sec² 45°",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Reemplazamos los valores notables: sen 30° = 1/2, cos 37° = 4/5 y sec 45° = √2. Así, R = 6(1/2) + 5(4/5) + (√2)² = 3 + 4 + 2 = 9."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un terreno con forma de trapecio rectángulo tiene base menor de 8 m y altura vertical de 6 m. Si su lado inclinado forma un ángulo de 45° con la base mayor, ¿cuál es su área?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 m²"
+        },
+        {
+          "id": "B",
+          "text": "60 m²"
+        },
+        {
+          "id": "C",
+          "text": "66 m²"
+        },
+        {
+          "id": "D",
+          "text": "84 m²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al trazar la altura de 6 m se forma un triángulo notable de 45° y 45° con catetos iguales a 6 m. Así, la base mayor mide 8 + 6 = 14 m y el área del trapecio es ((14 + 8) × 6) / 2 = 66 m²."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

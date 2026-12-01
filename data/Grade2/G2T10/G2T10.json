@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T10",
+    "grade": 2,
+    "topic_number": 10,
+    "title": "Ecuaciones lineales de la forma ax + b = 0; a, b ∈ ℚ, a ≠ 0",
+    "description": "Reconocimiento de ecuaciones lineales con coeficientes racionales, aplicación de las propiedades aditiva y multiplicativa de la igualdad y resolución de problemas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones es una ecuación lineal de la forma ax + b = 0 con a, b ∈ ℚ y a ≠ 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2x² + 5 = 0"
+        },
+        {
+          "id": "B",
+          "text": "(3/4)x - 7 = 0"
+        },
+        {
+          "id": "C",
+          "text": "4/x + 1 = 0"
+        },
+        {
+          "id": "D",
+          "text": "√x - 3 = 0"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En una ecuación lineal de la forma ax + b = 0, la incógnita x tiene exponente 1 y no aparece en el denominador ni dentro de una raíz. En (3/4)x - 7 = 0, a = 3/4 ≠ 0 y b = -7 son números racionales."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La ecuación 7x = 0 es una ecuación lineal de la forma ax + b = 0 donde a = 7, b = 0 y su única solución es x = 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En la forma general ax + b = 0 se exige a ≠ 0, pero el término independiente b sí puede ser 0. En 7x = 0, tenemos a = 7 ≠ 0, b = 0 y su única solución es x = 0."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al transformar la ecuación 5x - 9 = 2x + 6 a la forma general ax + b = 0, ¿cuáles son los valores de a y b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 7, b = -3"
+        },
+        {
+          "id": "B",
+          "text": "a = 3, b = 15"
+        },
+        {
+          "id": "C",
+          "text": "a = 3, b = -15"
+        },
+        {
+          "id": "D",
+          "text": "a = -3, b = -15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Restamos 2x y 6 en ambos miembros para igualar a cero: 5x - 2x - 9 - 6 = 0, lo cual se reduce a 3x - 15 = 0. Por lo tanto, a = 3 y b = -15."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En la ecuación lineal 0,4x + 1,2 = 0, ¿cuál es el valor de x aplicando x = -b/a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 3"
+        },
+        {
+          "id": "B",
+          "text": "x = -3"
+        },
+        {
+          "id": "C",
+          "text": "x = -0,3"
+        },
+        {
+          "id": "D",
+          "text": "x = -0,8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Identificamos a = 0,4 y b = 1,2. Aplicando la solución general x = -b/a, obtenemos x = -1,2 / 0,4 = -12 / 4 = -3."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si en la expresión ax + b = 0 se cumple que a = 0 y b = 5, entonces la ecuación tiene infinitas soluciones en ℚ.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si a = 0 y b = 5, resulta 0x + 5 = 0, es decir, 5 = 0, igualdad que ningún valor de x satisface (no tiene solución o es incompatible). Solo tiene infinitas soluciones cuando a = 0 y b = 0."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Resuelve la ecuación -(3/5)x = 12 aplicando la propiedad multiplicativa de la igualdad.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 20"
+        },
+        {
+          "id": "B",
+          "text": "x = -36/5"
+        },
+        {
+          "id": "C",
+          "text": "x = -20"
+        },
+        {
+          "id": "D",
+          "text": "x = -15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Multiplicamos ambos miembros por el inverso multiplicativo de -3/5, que es -5/3: x = 12 × (-5/3) = -60/3 = -20."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Resuelve la ecuación (2/3)x - 1/4 = 5/6 multiplicando ambos miembros por el MCM de sus denominadores.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 7/8"
+        },
+        {
+          "id": "B",
+          "text": "x = 13/8"
+        },
+        {
+          "id": "C",
+          "text": "x = 8/13"
+        },
+        {
+          "id": "D",
+          "text": "x = 11/8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El MCM(3, 4, 6) es 12. Multiplicamos toda la ecuación por 12 para obtener 8x - 3 = 10. Sumando 3 en ambos miembros resulta 8x = 13, y dividiendo entre 8 obtenemos x = 13/8."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Las ecuaciones 2x + 4 = 10 y 2x = 6 son equivalentes porque tienen exactamente el mismo conjunto solución.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Dos ecuaciones son equivalentes cuando comparten exactamente el mismo conjunto solución. Al restar 4 en ambos miembros de 2x + 4 = 10 (propiedad aditiva), obtenemos 2x = 6, y ambas tienen como única solución x = 3."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Halla el valor de x en la ecuación (3/2)(2x - 4) + 1/2 = (7/2)x - 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = -5"
+        },
+        {
+          "id": "C",
+          "text": "x = -17"
+        },
+        {
+          "id": "D",
+          "text": "x = 1/2"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la propiedad distributiva: 3x - 6 + 1/2 = (7/2)x - 3. Multiplicamos toda la ecuación por 2 para eliminar denominadores: 6x - 12 + 1 = 7x - 6, es decir, 6x - 11 = 7x - 6. Transponiendo términos queda -x = 5, de donde x = -5."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Sofía contrata un servicio de internet móvil con un cargo fijo mensual de S/ 29,90 más S/ 0,15 por cada minuto adicional de llamada internacional. Si su recibo fue de S/ 35,90, ¿cuántos minutos adicionales utilizó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 minutos"
+        },
+        {
+          "id": "B",
+          "text": "40 minutos"
+        },
+        {
+          "id": "C",
+          "text": "45 minutos"
+        },
+        {
+          "id": "D",
+          "text": "60 minutos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos la ecuación 0,15x + 29,90 = 35,90, donde x representa los minutos adicionales. Restamos 29,90 en ambos miembros: 0,15x = 6. Multiplicando por 100 obtenemos 15x = 600, por lo que x = 600 / 15 = 40 minutos."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

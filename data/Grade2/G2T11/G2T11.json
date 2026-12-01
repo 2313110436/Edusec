@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T11",
+    "grade": 2,
+    "topic_number": 11,
+    "title": "Inecuaciones lineales de las formas ax ± b < 0, ax ± b > 0, ax ± b ≤ 0, ax ± b ≥ 0, ∀ a ∈ ℚ, a ≠ 0",
+    "description": "Definición, propiedades de las desigualdades y resolución de inecuaciones lineales con coeficientes racionales enteros, fraccionarios y decimales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones cotidianas se representa con el signo ≤ (menor o igual que)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Más de"
+        },
+        {
+          "id": "B",
+          "text": "Como máximo"
+        },
+        {
+          "id": "C",
+          "text": "Menos de"
+        },
+        {
+          "id": "D",
+          "text": "Por lo menos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Expresiones como 'como máximo', 'a lo sumo' o 'no supera a' incluyen al valor límite y se traducen con el signo ≤."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En una inecuación lineal de la forma ax ± b < 0, el coeficiente principal a puede ser igual a 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El coeficiente principal a debe pertenecer a ℚ y ser distinto de cero (a ≠ 0); si fuera 0, desaparecería la incógnita x y ya no sería una inecuación lineal."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En la inecuación lineal -(3/4)x + 5 ≥ 0, ¿cuáles son los valores del coeficiente principal a y del término independiente b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 3/4 y b = -5"
+        },
+        {
+          "id": "B",
+          "text": "a = -3/4 y b = 5"
+        },
+        {
+          "id": "C",
+          "text": "a = 5 y b = -3/4"
+        },
+        {
+          "id": "D",
+          "text": "a = -3 y b = 4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al comparar -(3/4)x + 5 ≥ 0 con la forma ax + b ≥ 0, se identifica que el coeficiente de x es a = -3/4 y el término independiente es b = 5."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al resolver la inecuación 3x < -12, se debe invertir el signo de la desigualdad porque el segundo miembro (-12) es negativo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El sentido de la desigualdad solo se invierte cuando se multiplica o divide por un número negativo. Como aquí se divide entre 3 > 0, el signo se mantiene: x < -4."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "¿Cómo se representa el conjunto solución {x ∈ ℚ : x ≥ 4} en notación de intervalo y en la recta numérica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4; +∞) con punto abierto en 4"
+        },
+        {
+          "id": "B",
+          "text": "(-∞; 4] con punto cerrado en 4"
+        },
+        {
+          "id": "C",
+          "text": "[4; +∞) con punto cerrado en 4"
+        },
+        {
+          "id": "D",
+          "text": "[4; +∞) con punto abierto en 4"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El signo ≥ indica una desigualdad no estricta hacia la derecha: incluye al 4 (corchete y punto cerrado en 4) hasta +∞."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es el conjunto solución en ℚ de la inecuación -4x + 12 ≤ 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{x ∈ ℚ : x ≤ 3}"
+        },
+        {
+          "id": "B",
+          "text": "{x ∈ ℚ : x ≥ 3}"
+        },
+        {
+          "id": "C",
+          "text": "{x ∈ ℚ : x ≤ -3}"
+        },
+        {
+          "id": "D",
+          "text": "{x ∈ ℚ : x ≥ -3}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Restamos 12 en ambos miembros: -4x ≤ -12. Luego dividimos entre -4 < 0, por lo que invertimos el signo ≤ a ≥ y obtenemos x ≥ 3."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El conjunto solución de la inecuación -5x + 35 > 0 es {x ∈ ℚ : x < 7}.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al restar 35 resulta -5x > -35. Al dividir ambos miembros entre -5 (negativo), el signo > se invierte a < y se obtiene x < 7."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Resuelve en ℚ la inecuación con decimales: -1,2x + 3,6 < 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "{x ∈ ℚ : x < 3}"
+        },
+        {
+          "id": "B",
+          "text": "{x ∈ ℚ : x > -3}"
+        },
+        {
+          "id": "C",
+          "text": "{x ∈ ℚ : x > 3}"
+        },
+        {
+          "id": "D",
+          "text": "{x ∈ ℚ : x < -3}"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Multiplicamos por 10 > 0: -12x + 36 < 0, luego -12x < -36. Al dividir entre -12 < 0, invertimos el signo < a > y resulta x > 3."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Determina el conjunto solución en ℚ de la inecuación -(2/5)x - 4/3 ≤ 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "{x ∈ ℚ : x ≤ -10/3}"
+        },
+        {
+          "id": "B",
+          "text": "{x ∈ ℚ : x ≥ -10/3}"
+        },
+        {
+          "id": "C",
+          "text": "{x ∈ ℚ : x ≥ 10/3}"
+        },
+        {
+          "id": "D",
+          "text": "{x ∈ ℚ : x ≤ 10/3}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos toda la inecuación por MCM(5; 3) = 15 > 0: -6x - 20 ≤ 0, entonces -6x ≤ 20. Al dividir entre -6 < 0 invertimos el signo: x ≥ -20/6 = -10/3."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Lucía quiere comprar una bicicleta de S/ 480. Ya tiene S/ 120 y ahorra S/ 45 por semana. ¿Qué inecuación de la forma ax ± b ≥ 0 modela la situación y cuántas semanas como mínimo necesita ahorrar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45x + 360 ≥ 0; como mínimo 8 semanas"
+        },
+        {
+          "id": "B",
+          "text": "45x - 360 ≥ 0; como mínimo 8 semanas"
+        },
+        {
+          "id": "C",
+          "text": "45x - 360 ≤ 0; como máximo 8 semanas"
+        },
+        {
+          "id": "D",
+          "text": "45x - 120 ≥ 0; como mínimo 6 semanas"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El ahorro total es 45x + 120 ≥ 480. Al restar 480 resulta 45x - 360 ≥ 0, de donde 45x ≥ 360 y x ≥ 8; necesita ahorrar como mínimo 8 semanas."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

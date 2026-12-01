@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T3",
+    "grade": 1,
+    "topic_number": 3,
+    "title": "Fracciones y sus representaciones",
+    "description": "Comprensión y conversión entre fracciones, números decimales y porcentajes para comparar cantidades y resolver situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué significa la expresión 25% y a qué fracción irreducible equivale?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 partes de cada 10, equivalente a 1/2"
+        },
+        {
+          "id": "B",
+          "text": "25 partes de cada 100, equivalente a 1/4"
+        },
+        {
+          "id": "C",
+          "text": "25 partes de cada 1000, equivalente a 1/25"
+        },
+        {
+          "id": "D",
+          "text": "2,5 partes de cada 100, equivalente a 1/40"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El símbolo % significa 'por cada cien', por lo que 25% = 25/100, que al simplificar entre 25 equivale a 1/4."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El porcentaje 8% escrito como número decimal equivale a 0,8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para convertir 8% a decimal se divide 8 entre 100 corriendo la coma dos lugares a la izquierda: 8% = 8/100 = 0,08, mientras que 0,8 equivale al 80%."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el número decimal equivalente a la fracción 3/5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,35"
+        },
+        {
+          "id": "B",
+          "text": "0,53"
+        },
+        {
+          "id": "C",
+          "text": "0,6"
+        },
+        {
+          "id": "D",
+          "text": "0,06"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al amplificar 3/5 multiplicando numerador y denominador por 2 se obtiene 6/10, que corresponde al número decimal 0,6 (también 3 ÷ 5 = 0,6)."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El número decimal 1,25 equivale al 125% porque todo decimal mayor que 1 representa un porcentaje mayor que 100%.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Para convertir un decimal a porcentaje se multiplica por 100 (corriendo la coma dos lugares a la derecha): 1,25 × 100% = 125%."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al convertir el número decimal 0,45 en una fracción irreducible, ¿qué resultado se obtiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45/10"
+        },
+        {
+          "id": "B",
+          "text": "9/20"
+        },
+        {
+          "id": "C",
+          "text": "4/5"
+        },
+        {
+          "id": "D",
+          "text": "9/10"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 0,45 tiene dos cifras decimales, se escribe 45/100 y se simplifica dividiendo numerador y denominador entre 5, obteniendo 9/20."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál de las siguientes fracciones produce un decimal periódico puro al dividir el numerador entre el denominador?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "3/8"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al dividir 1 ÷ 3 se obtiene 0,333..., donde la cifra 3 se repite infinitamente desde la coma (decimal periódico puro). En cambio, 3/4 y 3/8 son exactos y 1/6 = 0,1666... es periódico mixto."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿A qué porcentaje equivale la fracción 3/8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "38%"
+        },
+        {
+          "id": "B",
+          "text": "3,75%"
+        },
+        {
+          "id": "C",
+          "text": "37,5%"
+        },
+        {
+          "id": "D",
+          "text": "30,8%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Multiplicamos la fracción por 100%: (3/8) × 100% = 300/8 % = 37,5% (también 3 ÷ 8 = 0,375 y 0,375 × 100% = 37,5%)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La cantidad 75% es mayor que el número decimal 0,8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para comparar debemos convertir ambas cantidades a la misma representación: 75% = 0,75 y 0,8 = 0,80 (u 80%). Como 0,75 < 0,80, entonces 75% es menor que 0,8."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "¿Cuál es el orden correcto de menor a mayor de las siguientes cantidades: 0,65; 3/5 y 62%?",
+      "options": [
+        {
+          "id": "A",
+          "text": "62% < 0,65 < 3/5"
+        },
+        {
+          "id": "B",
+          "text": "3/5 < 62% < 0,65"
+        },
+        {
+          "id": "C",
+          "text": "0,65 < 62% < 3/5"
+        },
+        {
+          "id": "D",
+          "text": "3/5 < 0,65 < 62%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos todas las cantidades a porcentaje: 3/5 = 60/100 = 60%, 62% = 62% y 0,65 = 65%. Como 60% < 62% < 65%, el orden correcto es 3/5 < 62% < 0,65."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En una tienda, una casaca cuesta S/ 120,00 y tiene un descuento del 25%. ¿Cuánto dinero se descuenta y cuál es el precio final a pagar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Descuento: S/ 25,00 y precio final: S/ 95,00"
+        },
+        {
+          "id": "B",
+          "text": "Descuento: S/ 30,00 y precio final: S/ 90,00"
+        },
+        {
+          "id": "C",
+          "text": "Descuento: S/ 40,00 y precio final: S/ 80,00"
+        },
+        {
+          "id": "D",
+          "text": "Descuento: S/ 20,00 y precio final: S/ 100,00"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 25% equivale a 1/4, calculamos (1/4) × 120 = 30. El descuento es de S/ 30,00 y el precio final es 120,00 - 30,00 = S/ 90,00."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

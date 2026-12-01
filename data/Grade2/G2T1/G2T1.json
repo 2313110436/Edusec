@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T1",
+    "grade": 2,
+    "topic_number": 1,
+    "title": "Números enteros y sus operaciones",
+    "description": "Representación de los números enteros en la recta numérica, números opuestos, valor absoluto y relación de orden en situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En Puno se registró una temperatura de 5 °C bajo cero y un buzo descendió 18 m bajo el nivel del mar. ¿Qué números enteros representan estas situaciones, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+5 y +18"
+        },
+        {
+          "id": "B",
+          "text": "-5 y +18"
+        },
+        {
+          "id": "C",
+          "text": "-5 y -18"
+        },
+        {
+          "id": "D",
+          "text": "+5 y -18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las temperaturas por debajo de 0 °C y las profundidades bajo el nivel del mar se representan con enteros negativos: -5 y -18."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El cero (0) pertenece al conjunto de los números enteros (ℤ) y se considera un número entero positivo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El cero pertenece al conjunto de los números enteros (ℤ), pero es un punto de referencia neutro: no es positivo ni negativo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el número opuesto de -15 y dónde se ubica respecto al cero en la recta numérica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+15, ubicado a 15 unidades a la derecha del cero"
+        },
+        {
+          "id": "B",
+          "text": "-15, ubicado a 15 unidades a la izquierda del cero"
+        },
+        {
+          "id": "C",
+          "text": "0, ubicado en el origen de la recta"
+        },
+        {
+          "id": "D",
+          "text": "+15, ubicado a 15 unidades a la izquierda del cero"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dos números enteros son opuestos cuando están a la misma distancia del cero pero en lados contrarios. El opuesto de -15 es +15 y se ubica 15 unidades a la derecha del cero."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Un ascensor parte del sótano 2 (posición -2) y sube 5 pisos. ¿En qué piso se detiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-7"
+        },
+        {
+          "id": "B",
+          "text": "+2"
+        },
+        {
+          "id": "C",
+          "text": "+3"
+        },
+        {
+          "id": "D",
+          "text": "+7"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Partimos de -2 y avanzamos 5 unidades en sentido positivo: -1, 0, +1, +2 y +3. El ascensor se detiene en el tercer piso (+3)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al comparar dos números enteros negativos, es mayor el que tiene mayor valor absoluto; por ejemplo, -18 > -7.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Entre dos números enteros negativos es mayor el que tiene menor valor absoluto, pues está más cerca del cero. Como |-7| = 7 < |-18| = 18, entonces -7 > -18."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es el resultado de calcular -|-12|?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+12"
+        },
+        {
+          "id": "B",
+          "text": "-12"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "+24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero calculamos el valor absoluto dentro de las barras: |-12| = 12. Luego aplicamos el signo negativo externo: -(12) = -12."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuáles son el antecesor y el sucesor del número entero -9, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-8 y -10"
+        },
+        {
+          "id": "B",
+          "text": "-10 y -8"
+        },
+        {
+          "id": "C",
+          "text": "-10 y -7"
+        },
+        {
+          "id": "D",
+          "text": "+9 y -8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El antecesor se obtiene restando 1 (-9 - 1 = -10, a su izquierda) y el sucesor sumando 1 (-9 + 1 = -8, a su derecha)."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿Cuál es el orden creciente (de menor a mayor) de las temperaturas +19 °C, -6 °C, 0 °C, -13 °C y +5 °C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-6 < -13 < 0 < +5 < +19"
+        },
+        {
+          "id": "B",
+          "text": "0 < +5 < -6 < -13 < +19"
+        },
+        {
+          "id": "C",
+          "text": "-13 < -6 < 0 < +5 < +19"
+        },
+        {
+          "id": "D",
+          "text": "+19 < +5 < 0 < -6 < -13"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Ordenamos de izquierda a derecha en la recta numérica: primero los negativos (-13 < -6), después el cero (0) y luego los positivos (+5 < +19)."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si un número entero x cumple la igualdad |x| = 9, entonces el único valor posible para x es +9.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El valor absoluto representa la distancia al cero en la recta numérica. Tanto +9 como -9 están a 9 unidades del cero, por lo que hay dos soluciones: x = +9 y x = -9."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Calcula el resultado de la siguiente expresión con valor absoluto: |-8| × |+3| - |-10| ÷ |+2|",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "-19"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hallamos cada valor absoluto: |-8| = 8, |+3| = 3, |-10| = 10 y |+2| = 2. Respetando la jerarquía de operaciones: 8 × 3 - 10 ÷ 2 = 24 - 5 = 19."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T8",
+    "grade": 4,
+    "topic_number": 8,
+    "title": "Sistemas de ecuaciones lineales",
+    "description": "Modelado, clasificación y resolución algebraica y gráfica de sistemas de ecuaciones lineales 2 × 2.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de los siguientes pares ordenados (x, y) es solución del sistema x + y = 5 ; x - y = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, 3)"
+        },
+        {
+          "id": "B",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(4, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al sustituir x = 3 y y = 2 en ambas ecuaciones se cumplen las dos igualdades: 3 + 2 = 5 y 3 - 2 = 1."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un par ordenado (x, y) satisface la primera ecuación de un sistema 2 × 2 pero no la segunda, entonces igual es solución del sistema.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para que un par ordenado (x, y) sea solución del sistema debe convertir ambas ecuaciones en igualdades verdaderas de forma simultánea."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Gráficamente, ¿qué representa un sistema de ecuaciones lineales incompatible (sin solución)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dos rectas secantes que se cortan en un punto"
+        },
+        {
+          "id": "B",
+          "text": "Dos rectas coincidentes una encima de la otra"
+        },
+        {
+          "id": "C",
+          "text": "Dos rectas paralelas que nunca se cortan"
+        },
+        {
+          "id": "D",
+          "text": "Una sola recta que pasa por el origen"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un sistema incompatible tiene conjunto solución vacío porque sus ecuaciones representan dos rectas paralelas que nunca se intersecan."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el método de sustitución, si despejas una incógnita en la primera ecuación, puedes reemplazar esa expresión en la misma primera ecuación para hallar su valor.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La expresión despejada en una ecuación debe sustituirse obligatoriamente en la otra ecuación; si se reemplaza en la misma, se obtiene 0 = 0."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Sin resolverlo, ¿cómo se clasifica el sistema 5x + 2y = 9 ; 10x + 4y = 15 según su número de soluciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compatible determinado"
+        },
+        {
+          "id": "B",
+          "text": "Compatible indeterminado"
+        },
+        {
+          "id": "C",
+          "text": "Incompatible"
+        },
+        {
+          "id": "D",
+          "text": "Compatible único"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al comparar las razones entre coeficientes: 5/10 = 1/2 y 2/4 = 1/2, pero 9/15 = 3/5 ≠ 1/2. Como a1/a2 = b1/b2 ≠ c1/c2, el sistema es incompatible."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Resuelve por el método de sustitución el sistema: y = 3x - 4 ; 2x + 5y = 14. ¿Cuál es su conjunto solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {(2, 2)}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {(3, 5)}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {(1, -1)}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {(4, 8)}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sustituimos y = 3x - 4 en 2x + 5y = 14: 2x + 5(3x - 4) = 14, de donde 17x - 20 = 14, 17x = 34 y x = 2. Luego y = 3(2) - 4 = 2."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Al resolver el sistema 5x + 2y = 24 ; 3x - 2y = 8 por el método de reducción, ¿cuáles son los valores de x y de y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 2, y = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 4, y = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = 3, y = 4"
+        },
+        {
+          "id": "D",
+          "text": "x = 6, y = -3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al sumar ambas ecuaciones se elimina y: 8x = 32, entonces x = 4. Sustituyendo en la primera ecuación: 5(4) + 2y = 24, de donde 2y = 4 y y = 2."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si al aplicar un método algebraico ambas incógnitas desaparecen y llegas a una igualdad falsa como 0 = 5, entonces el sistema tiene infinitas soluciones.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Llegar a una igualdad falsa como 0 = 5 indica que el sistema es incompatible (no tiene solución). Las infinitas soluciones ocurren cuando resulta una igualdad verdadera como 0 = 0."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "¿Qué valor debe tomar m para que el sistema 6x - 9y = 15 ; 2x - 3y = m tenga infinitas soluciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = 3"
+        },
+        {
+          "id": "B",
+          "text": "m = 5"
+        },
+        {
+          "id": "C",
+          "text": "m = -5"
+        },
+        {
+          "id": "D",
+          "text": "m = 15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para que sea compatible indeterminado se debe cumplir 6/2 = -9/(-3) = 15/m. Como 6/2 = 3, entonces 15/m = 3, de donde m = 5."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En el museo de Chan Chan, 2 adultos y 3 estudiantes pagaron S/ 37, mientras que 4 adultos y 2 estudiantes pagaron S/ 54. ¿Cuánto cuesta la entrada de un adulto y de un estudiante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adulto: S/ 11 y estudiante: S/ 5"
+        },
+        {
+          "id": "B",
+          "text": "Adulto: S/ 10 y estudiante: S/ 6"
+        },
+        {
+          "id": "C",
+          "text": "Adulto: S/ 12 y estudiante: S/ 4"
+        },
+        {
+          "id": "D",
+          "text": "Adulto: S/ 9 y estudiante: S/ 7"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Planteamos 2x + 3y = 37 y 4x + 2y = 54. Multiplicando la primera por -2 (-4x - 6y = -74) y sumando con la segunda resulta -4y = -20, así y = 5. Luego 2x + 3(5) = 37, de donde x = 11."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T16",
+    "grade": 5,
+    "topic_number": 16,
+    "title": "Localización y movimiento en el plano y espacio",
+    "description": "Cálculo de la distancia entre puntos en 2D y 3D, pendiente y ecuaciones de la recta, y ecuaciones de la circunferencia en sus formas canónica, ordinaria y general.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es la distancia entre los puntos A(-3, 2) y B(5, 8) en el plano cartesiano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 u"
+        },
+        {
+          "id": "B",
+          "text": "10 u"
+        },
+        {
+          "id": "C",
+          "text": "14 u"
+        },
+        {
+          "id": "D",
+          "text": "√28 u"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula de distancia en el plano: d(A, B) = √((5 - (-3))² + (8 - 2)²) = √(8² + 6²) = √(64 + 36) = √100 = 10 u."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una recta vertical de ecuación x = 4 puede expresarse en la forma punto-pendiente y - y₁ = m(x - x₁).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En una recta vertical todos los puntos tienen la misma abscisa (x₂ - x₁ = 0), por lo que su pendiente es indefinida y no puede escribirse en la forma punto-pendiente."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un sensor en P(1, -2, 3) envía una señal en línea recta hasta un receptor en Q(4, 2, 15), con coordenadas en metros. ¿Cuál es la distancia espacial entre ambos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 m"
+        },
+        {
+          "id": "B",
+          "text": "13 m"
+        },
+        {
+          "id": "C",
+          "text": "15 m"
+        },
+        {
+          "id": "D",
+          "text": "19 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos d(P, Q) = √((4 - 1)² + (2 - (-2))² + (15 - 3)²) = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13 m."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Una recta L₁ pasa por los puntos (1, 3) y (4, 9). ¿Cuál es la pendiente de una recta L₂ perpendicular a L₁?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "-2"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "-1/2"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La pendiente de L₁ es m₁ = (9 - 3) / (4 - 1) = 6 / 3 = 2. Como L₁ y L₂ son perpendiculares, se cumple m₁ · m₂ = -1, de modo que m₂ = -1/2."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la circunferencia de ecuación ordinaria (x + 4)² + (y - 5)² = 36, el centro es C(-4, 5) y el radio mide 6.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Comparando con la forma ordinaria (x - h)² + (y - k)² = r², obtenemos h = -4, k = 5 y r = √36 = 6."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es la ecuación general de la recta que pasa por el punto Q(-2, 5) y tiene pendiente m = -3/4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3x + 4y - 14 = 0"
+        },
+        {
+          "id": "B",
+          "text": "3x - 4y + 26 = 0"
+        },
+        {
+          "id": "C",
+          "text": "4x + 3y - 7 = 0"
+        },
+        {
+          "id": "D",
+          "text": "3x + 4y + 14 = 0"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicando la forma punto-pendiente: y - 5 = (-3/4)(x - (-2)). Multiplicamos por 4: 4y - 20 = -3(x + 2) = -3x - 6. Ordenando todos los términos en el primer miembro obtenemos 3x + 4y - 14 = 0."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un servicio técnico cobra una tarifa fija por visita más un monto por hora: por 2 horas cobra S/ 90 y por 5 horas cobra S/ 180. ¿Cuánto cobrará por 7 horas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 210"
+        },
+        {
+          "id": "B",
+          "text": "S/ 230"
+        },
+        {
+          "id": "C",
+          "text": "S/ 240"
+        },
+        {
+          "id": "D",
+          "text": "S/ 252"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con los puntos (2, 90) y (5, 180), la pendiente es m = (180 - 90) / (5 - 2) = 30 soles por hora. Luego y - 90 = 30(x - 2) resulta en y = 30x + 30. Para x = 7 horas, y = 30(7) + 30 = S/ 240."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La ecuación x² + y² - 4x + 6y + 15 = 0 representa una circunferencia real con radio mayor que cero.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Evaluamos el discriminante D² + E² - 4F = (-4)² + 6² - 4(15) = 16 + 36 - 60 = -8 < 0 (al completar cuadrados queda (x - 2)² + (y + 3)² = -2). Como es negativo, no representa ninguna circunferencia real."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Dada la ecuación general de la circunferencia x² + y² - 10x + 6y + 18 = 0, ¿cuáles son su centro C(h, k) y su radio r?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C(-5, 3) y r = 4"
+        },
+        {
+          "id": "B",
+          "text": "C(5, -3) y r = 4"
+        },
+        {
+          "id": "C",
+          "text": "C(5, -3) y r = 16"
+        },
+        {
+          "id": "D",
+          "text": "C(-5, 3) y r = 16"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Completamos cuadrados: (x² - 10x + 25) + (y² + 6y + 9) = -18 + 25 + 9, lo que da (x - 5)² + (y + 3)² = 16. Por tanto, el centro es C(5, -3) y el radio es r = √16 = 4."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una circunferencia tiene centro en C(2, 1) y pasa por el punto T(5, 5). ¿Cuál es la ecuación general de la recta tangente a la circunferencia en el punto T?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4x - 3y - 5 = 0"
+        },
+        {
+          "id": "B",
+          "text": "3x + 4y - 35 = 0"
+        },
+        {
+          "id": "C",
+          "text": "3x - 4y + 5 = 0"
+        },
+        {
+          "id": "D",
+          "text": "4x + 3y - 35 = 0"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La pendiente del radio CT es m = (5 - 1) / (5 - 2) = 4/3. Como la recta tangente es perpendicular al radio en T, su pendiente es -3/4. Con T(5, 5), y - 5 = (-3/4)(x - 5) da 4y - 20 = -3x + 15, es decir, 3x + 4y - 35 = 0."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

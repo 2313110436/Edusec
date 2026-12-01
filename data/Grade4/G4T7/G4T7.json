@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T7",
+    "grade": 4,
+    "topic_number": 7,
+    "title": "Ecuaciones cuadráticas",
+    "description": "Reconocimiento de la forma general ax² + bx + c = 0, clasificación de ecuaciones completas e incompletas, y resolución por factorización y completando cuadrados.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al ordenar la ecuación 4x = 7 - 2x² en su forma general ax² + bx + c = 0, ¿cuáles son los valores de a, b y c?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = -2, b = 4, c = 7"
+        },
+        {
+          "id": "B",
+          "text": "a = 2, b = 4, c = -7"
+        },
+        {
+          "id": "C",
+          "text": "a = 2, b = -4, c = 7"
+        },
+        {
+          "id": "D",
+          "text": "a = 4, b = 2, c = -7"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al pasar todos los términos al primer miembro para igualar a cero, se obtiene 2x² + 4x - 7 = 0, por lo que a = 2, b = 4 y c = -7."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En la forma general ax² + bx + c = 0, la condición a ≠ 0 es obligatoria porque si a = 0 la ecuación deja de ser cuadrática y se convierte en una ecuación lineal.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Si a = 0, el término cuadrático ax² desaparece y queda bx + c = 0, que es una ecuación lineal de primer grado."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo se clasifica la ecuación cuadrática 3x² - 15x = 0 según sus coeficientes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ecuación completa"
+        },
+        {
+          "id": "B",
+          "text": "Ecuación incompleta pura"
+        },
+        {
+          "id": "C",
+          "text": "Ecuación incompleta mixta"
+        },
+        {
+          "id": "D",
+          "text": "Ecuación incompleta nula"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Tiene la forma ax² + bx = 0 con b = -15 (b ≠ 0) y c = 0, por lo que corresponde a una ecuación incompleta mixta."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para resolver la ecuación x² - 5x = 0, es correcto dividir toda la ecuación entre x y así obtener todas sus soluciones.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al dividir entre x se pierde la solución x = 0. Debe extraerse el factor común x para obtener x(x - 5) = 0, cuyo conjunto solución es {0; 5}."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el conjunto solución de la ecuación incompleta pura 3x² - 75 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {5}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {-25; 25}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {-5; 5}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {0; 5}"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al despejar 3x² = 75 se obtiene x² = 25. Al extraer la raíz cuadrada con ambos signos (±), resulta x = ±5, es decir, C.S. = {-5; 5}."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al resolver 4x² - 49 = 0 mediante factorización por diferencia de cuadrados, ¿cuál es su conjunto solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {-7/2; 7/2}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {-7/4; 7/4}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {-2/7; 2/7}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {7/2}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Escribimos (2x)² - 7² = 0 y factorizamos como (2x - 7)(2x + 7) = 0. Aplicando el producto nulo, obtenemos x₁ = 7/2 y x₂ = -7/2."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿Cuál es el conjunto solución de la ecuación (x + 2)(x - 3) = 14?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {-5; 4}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {-4; 5}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {12; 17}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {-2; 3}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Desarrollando el producto e igualando a cero se obtiene x² - x - 20 = 0. Por aspa simple: (x - 5)(x + 4) = 0, de donde x₁ = 5 y x₂ = -4."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Resuelve la ecuación 3x² + 10x - 8 = 0 utilizando el método del aspa simple.",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {-2/3; 4}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {-4; 2/3}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {-4/3; 2}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {-2; 4/3}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Descomponiendo 3x² = (3x)(x) y -8 = (-2)(+4), la suma en aspa da 12x - 2x = 10x. Así, (3x - 2)(x + 4) = 0, por lo que x₁ = 2/3 y x₂ = -4."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si al resolver una ecuación cuadrática completando cuadrados se obtiene la expresión (x + p)² = k con k < 0, la ecuación no tiene soluciones reales (C.S. = ∅).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Ningún número real elevado al cuadrado puede ser negativo. Por lo tanto, cuando k < 0 en (x + p)² = k, el conjunto solución en los reales es vacío (∅)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Al resolver la ecuación x² - 6x + 4 = 0 mediante el método de completar cuadrados, ¿cuál es su conjunto solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {3 - √5; 3 + √5}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {-3 - √5; -3 + √5}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {3 - √13; 3 + √13}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {6 - √5; 6 + √5}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Trasladamos 4: x² - 6x = -4. Sumamos (-6/2)² = 9 en ambos miembros: x² - 6x + 9 = 5, es decir, (x - 3)² = 5. Al extraer raíz cuadrada, x = 3 ± √5."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

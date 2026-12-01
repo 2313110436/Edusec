@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T12",
+    "grade": 4,
+    "topic_number": 12,
+    "title": "Escala",
+    "description": "Interpretación de escalas de reducción y ampliación, variación de perímetros y áreas, y lectura de mapas topográficos con curvas de nivel.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un dibujo se elabora a una escala de ampliación, ¿qué relación cumple su factor de escala k?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k = 1"
+        },
+        {
+          "id": "B",
+          "text": "0 < k < 1"
+        },
+        {
+          "id": "C",
+          "text": "k > 1"
+        },
+        {
+          "id": "D",
+          "text": "k = 0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En una escala de ampliación (forma n:1), el dibujo es más grande que el objeto real, por lo que su factor de escala cumple k > 1."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un mapa topográfico, cuando las curvas de nivel aparecen muy juntas entre sí, indican un terreno muy empinado (de pendiente fuerte).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando las curvas de nivel están muy juntas, la altitud cambia bruscamente en poca distancia horizontal, lo que representa una pendiente fuerte o terreno empinado."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un plano arquitectónico, el largo de una sala mide 5 cm y en la realidad mide 7,5 m. ¿Cuál es la escala numérica del plano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:15"
+        },
+        {
+          "id": "B",
+          "text": "1:150"
+        },
+        {
+          "id": "C",
+          "text": "1:1500"
+        },
+        {
+          "id": "D",
+          "text": "150:1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 7,5 m a centímetros: 7,5 × 100 = 750 cm. Luego dividimos 5 cm / 750 cm = 1/150, es decir, escala 1:150."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un mapa vial del Perú a escala 1:750 000, la distancia entre dos ciudades es de 8 cm. ¿Cuál es la distancia real entre ambas ciudades en kilómetros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 km"
+        },
+        {
+          "id": "B",
+          "text": "60 km"
+        },
+        {
+          "id": "C",
+          "text": "75 km"
+        },
+        {
+          "id": "D",
+          "text": "600 km"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos 8 cm × 750 000 = 6 000 000 cm. Como 1 km equivale a 100 000 cm, dividimos 6 000 000 / 100 000 = 60 km."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En una fotografía a escala de ampliación 20 000:1, si una bacteria mide 3,8 cm en la imagen, para hallar su tamaño real se debe multiplicar 3,8 cm por 20 000.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En una escala de ampliación n:1, la imagen es más grande que el objeto real; por ello, para hallar el tamaño real se divide entre 20 000 (3,8 / 20 000 = 0,00019 cm)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El plano de una cancha deportiva está dibujado a escala 1:400 y tiene un área de 45 cm² en el papel. ¿Cuál es el área real de la cancha en metros cuadrados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 m²"
+        },
+        {
+          "id": "B",
+          "text": "360 m²"
+        },
+        {
+          "id": "C",
+          "text": "720 m²"
+        },
+        {
+          "id": "D",
+          "text": "1800 m²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cada 1 cm del plano equivale a 400 cm = 4 m reales, por lo que 1 cm² equivale a 4² = 16 m². Así, el área real es 45 × 16 = 720 m²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un plano a escala 1:10 000, la distancia en línea recta entre dos plazas mide 6 cm. ¿Cuántos centímetros separarán a esas mismas plazas en un nuevo mapa a escala 1:15 000?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm"
+        },
+        {
+          "id": "B",
+          "text": "4,5 cm"
+        },
+        {
+          "id": "C",
+          "text": "9 cm"
+        },
+        {
+          "id": "D",
+          "text": "2,5 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La distancia real es 6 × 10 000 = 60 000 cm. En el mapa a escala 1:15 000 medirá 60 000 / 15 000 = 4 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si las curvas de nivel consecutivas de un mapa tienen cotas de 1450 m, 1500 m, 1550 m y 1600 m, la equidistancia es 50 m y entre la cota 1450 m y una cumbre de 1850 m hay 8 intervalos de equidistancia.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La diferencia constante entre curvas consecutivas es 50 m (equidistancia). El desnivel es 1850 − 1450 = 400 m, lo que corresponde a 400 / 50 = 8 intervalos."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un mapa topográfico cuya escala gráfica indica que 2 cm equivalen a 500 m, un sendero recto mide 6 cm en el mapa. Si inicia en la cota 2100 m y asciende 4 intervalos con equidistancia de 40 m, ¿cuál es su distancia horizontal real y la altitud final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1200 m y 2260 m"
+        },
+        {
+          "id": "B",
+          "text": "1500 m y 2260 m"
+        },
+        {
+          "id": "C",
+          "text": "1500 m y 2140 m"
+        },
+        {
+          "id": "D",
+          "text": "3000 m y 2260 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 2 cm equivalen a 500 m, 1 cm equivale a 250 m; así, 6 cm representan 6 × 250 = 1500 m. Al subir 4 intervalos de 40 m, la altitud final es 2100 + 4 × 40 = 2260 m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un mapa a escala 1:20 000, dos puntos A y B están separados por 4 cm y se ubican en las cotas 3100 m y 3700 m, respectivamente. ¿Cuál es la distancia inclinada real entre A y B, y la pendiente porcentual del tramo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "800 m y 75%"
+        },
+        {
+          "id": "B",
+          "text": "1000 m y 60%"
+        },
+        {
+          "id": "C",
+          "text": "1000 m y 75%"
+        },
+        {
+          "id": "D",
+          "text": "1400 m y 75%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La distancia horizontal real es 4 × 20 000 cm = 800 m y el desnivel es 3700 − 3100 = 600 m. Por Pitágoras, d_inclinada = √(800² + 600²) = 1000 m, y la pendiente es (600 / 800) × 100% = 75%."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

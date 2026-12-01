@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T15",
+    "grade": 1,
+    "topic_number": 15,
+    "title": "Inecuaciones de la forma: ax+b>0, ax+b<0, ax+b≤0, ax+b≥0; a y b ∈ Q",
+    "description": "Identificación de desigualdades, interpretación en la recta numérica y resolución de inecuaciones lineales con coeficientes racionales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué símbolo de desigualdad representa correctamente la expresión \"como mínimo\" o \"al menos\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "<"
+        },
+        {
+          "id": "B",
+          "text": ">"
+        },
+        {
+          "id": "C",
+          "text": "≤"
+        },
+        {
+          "id": "D",
+          "text": "≥"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Expresiones como \"al menos\" o \"como mínimo\" indican que el valor límite sí está incluido junto con los valores mayores, por lo que se representan con ≥."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El valor x = 2 es una solución de la inecuación 2x - 6 > 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al reemplazar x = 2 en 2x - 6 > 0 se obtiene 2(2) - 6 = -2, y -2 no es mayor que 0."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En la recta numérica, ¿cómo se representa la solución x ≥ 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con un punto abierto en 5 y flecha hacia la izquierda"
+        },
+        {
+          "id": "B",
+          "text": "Con un punto abierto en 5 y flecha hacia la derecha"
+        },
+        {
+          "id": "C",
+          "text": "Con un punto cerrado en 5 y flecha hacia la derecha"
+        },
+        {
+          "id": "D",
+          "text": "Con un punto cerrado en 5 y flecha hacia la izquierda"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El signo ≥ incluye el valor extremo (punto cerrado en 5) y abarca los valores mayores o iguales que 5, por lo que la flecha va hacia la derecha."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Cuál es el conjunto solución de la inecuación 3x - 15 > 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x > 5"
+        },
+        {
+          "id": "B",
+          "text": "x < 5"
+        },
+        {
+          "id": "C",
+          "text": "x ≥ 5"
+        },
+        {
+          "id": "D",
+          "text": "x > -5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Pasamos -15 sumando al segundo miembro: 3x > 15. Dividimos ambos miembros entre 3 (positivo, el sentido se mantiene) y obtenemos x > 5."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al multiplicar o dividir ambos miembros de una inecuación por un número negativo, el sentido del signo de desigualdad se invierte.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Siempre que se multiplican o dividen ambos miembros de una inecuación por un número negativo, es obligatorio invertir el sentido del signo de desigualdad."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Resuelve la siguiente inecuación: -3x + 12 ≤ 0",
+      "options": [
+        {
+          "id": "A",
+          "text": "x ≤ 4"
+        },
+        {
+          "id": "B",
+          "text": "x ≥ 4"
+        },
+        {
+          "id": "C",
+          "text": "x ≤ -4"
+        },
+        {
+          "id": "D",
+          "text": "x ≥ -4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Transponemos +12: -3x ≤ -12. Luego dividimos entre -3 e invertimos el signo ≤ por ≥, obteniendo x ≥ 4."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿Cuál es la solución de la inecuación con fracciones (3/4)x - 9/2 < 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x < 6"
+        },
+        {
+          "id": "B",
+          "text": "x > 6"
+        },
+        {
+          "id": "C",
+          "text": "x < 3"
+        },
+        {
+          "id": "D",
+          "text": "x ≤ 6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Transponemos -9/2: (3/4)x < 9/2. Multiplicamos ambos miembros por 4/3 (positivo, se mantiene el signo) y resulta x < 36/6, es decir, x < 6."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La expresión \"se aceptan como máximo 30 estudiantes\" se traduce algebraicamente como x < 30.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "\"Como máximo 30\" significa hasta 30 estudiantes inclusive, por lo que incluye el valor extremo y se expresa como x ≤ 30."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Resuelve la inecuación con coeficientes decimales: -0,5x + 3,5 ≥ 0",
+      "options": [
+        {
+          "id": "A",
+          "text": "x ≥ 7"
+        },
+        {
+          "id": "B",
+          "text": "x ≤ -7"
+        },
+        {
+          "id": "C",
+          "text": "x ≤ 7"
+        },
+        {
+          "id": "D",
+          "text": "x ≥ -7"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Pasamos +3,5 restando: -0,5x ≥ -3,5. Dividimos ambos miembros entre -0,5 e invertimos ≥ por ≤, obteniendo x ≤ 35/5, es decir, x ≤ 7."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Sofía tiene S/ 18,00 ahorrados y recibe S/ 6,00 cada semana. Si desea comprar una mochila que cuesta más de S/ 60,00, ¿durante cuántas semanas como mínimo debe ahorrar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 semanas"
+        },
+        {
+          "id": "B",
+          "text": "7 semanas"
+        },
+        {
+          "id": "C",
+          "text": "8 semanas"
+        },
+        {
+          "id": "D",
+          "text": "9 semanas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Planteamos 18 + 6x > 60, de donde 6x > 42 y x > 7. Como la cantidad de semanas es entera y estrictamente mayor que 7, necesita como mínimo 8 semanas."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

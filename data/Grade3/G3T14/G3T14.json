@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T14",
+    "grade": 3,
+    "topic_number": 14,
+    "title": "Escala",
+    "description": "Factores de escala en longitudes, áreas y volúmenes de figuras y cuerpos geométricos, e interpretación de mapas topográficos y curvas de nivel.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si una figura se dibuja usando un factor de escala k = 4 (escala 4 : 1), ¿qué tipo de escala se está aplicando?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escala de reducción"
+        },
+        {
+          "id": "B",
+          "text": "Escala de tamaño natural"
+        },
+        {
+          "id": "C",
+          "text": "Escala de ampliación"
+        },
+        {
+          "id": "D",
+          "text": "Escala gráfica"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando el factor de escala es mayor que 1 (k > 1), la representación es más grande que el objeto real y corresponde a una escala de ampliación."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al aplicar un factor de escala k = 3 a un polígono, sus lados se triplican y la medida de sus ángulos interiores también se triplica.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al aplicar un factor de escala k, todas las longitudes y el perímetro se multiplican por k, pero las medidas de los ángulos interiores permanecen iguales."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Una pieza mecánica mide 5 mm de longitud real y en un catálogo aparece dibujada de 3 cm. ¿Cuál es el factor de escala k del dibujo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k = 0,6"
+        },
+        {
+          "id": "B",
+          "text": "k = 6"
+        },
+        {
+          "id": "C",
+          "text": "k = 15"
+        },
+        {
+          "id": "D",
+          "text": "k = 60"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero convertimos 3 cm a 30 mm para trabajar en la misma unidad. Luego dividimos: k = 30 mm / 5 mm = 6."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un mapa topográfico, ¿qué indica encontrar curvas de nivel muy juntas entre sí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un terreno casi llano o pampa amplia"
+        },
+        {
+          "id": "B",
+          "text": "Una pendiente fuerte o ladera muy empinada"
+        },
+        {
+          "id": "C",
+          "text": "Una depresión o cráter profundo"
+        },
+        {
+          "id": "D",
+          "text": "Un error en la escala numérica del mapa"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando las curvas de nivel están muy juntas, la altitud cambia rápido en poca distancia horizontal, lo que indica una pendiente fuerte o ladera muy empinada."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para un mismo objeto real, una representación hecha a escala 1 : 100 es más pequeña que una hecha a escala 1 : 50.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La escala 1 : 100 (1/100) reduce más que la escala 1 : 50 (1/50); cuanto mayor es el denominador, menor es la representación."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un cartel rectangular tiene un área de 0,8 m². Si se imprime una versión ampliada con un factor de escala k = 2,5, ¿qué área tendrá el nuevo cartel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 m²"
+        },
+        {
+          "id": "B",
+          "text": "4 m²"
+        },
+        {
+          "id": "C",
+          "text": "5 m²"
+        },
+        {
+          "id": "D",
+          "text": "6,25 m²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área varía según el cuadrado del factor de escala: A' = k² × A = (2,5)² × 0,8 = 6,25 × 0,8 = 5 m²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un mapa a escala 1 : 25 000, dos miradores están separados por 6,4 cm. ¿Cuál es la distancia horizontal real entre ambos miradores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,16 km"
+        },
+        {
+          "id": "B",
+          "text": "1,6 km"
+        },
+        {
+          "id": "C",
+          "text": "16 km"
+        },
+        {
+          "id": "D",
+          "text": "160 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos 6,4 cm × 25 000 = 160 000 cm. Al dividir entre 100 000 para convertir a kilómetros, obtenemos 1,6 km."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un mapa topográfico, dos curvas maestras consecutivas indican 2400 m y 2500 m, y entre ellas hay 5 intervalos iguales. La equidistancia del mapa es de 25 m.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La equidistancia se calcula dividiendo la diferencia de cotas entre el número de intervalos: e = (2500 - 2400) / 5 = 100 / 5 = 20 m."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Dos botellas geométricamente semejantes tienen capacidades de 250 mL y 2000 mL. Si la botella pequeña mide 12 cm de altura, ¿cuál es la altura de la botella grande?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 cm"
+        },
+        {
+          "id": "B",
+          "text": "24 cm"
+        },
+        {
+          "id": "C",
+          "text": "48 cm"
+        },
+        {
+          "id": "D",
+          "text": "96 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La razón entre volúmenes es k³ = 2000 / 250 = 8, por lo que el factor de escala lineal es k = ³√8 = 2. Así, la altura de la botella grande es 2 × 12 = 24 cm."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un mapa a escala 1 : 10 000, un puente P está en la cota 1420 m y un mirador M en la cota 1600 m. Si en el mapa distan 2,4 cm, ¿cuál es la distancia real inclinada aproximada entre P y M?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 m"
+        },
+        {
+          "id": "B",
+          "text": "240 m"
+        },
+        {
+          "id": "C",
+          "text": "300 m"
+        },
+        {
+          "id": "D",
+          "text": "420 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El desnivel es Δh = 1600 - 1420 = 180 m y la distancia horizontal es Dh = 2,4 cm × 10 000 = 24 000 cm = 240 m. Por el teorema de Pitágoras: Dr = √(240² + 180²) = √90 000 = 300 m."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

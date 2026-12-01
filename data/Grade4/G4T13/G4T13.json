@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T13",
+    "grade": 4,
+    "topic_number": 13,
+    "title": "Formas bidimensionales",
+    "description": "Propiedades de triángulos y cuadriláteros, líneas y puntos notables, circunferencias y cuadriláteros inscritos y circunscritos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Dos lados de un triángulo miden 6 cm y 10 cm. ¿Cuál es el máximo valor entero que puede tomar la longitud del tercer lado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 cm"
+        },
+        {
+          "id": "B",
+          "text": "15 cm"
+        },
+        {
+          "id": "C",
+          "text": "14 cm"
+        },
+        {
+          "id": "D",
+          "text": "17 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por la desigualdad triangular, el tercer lado x cumple |10 - 6| < x < 10 + 6, es decir, 4 < x < 16. Como debe ser estrictamente menor que 16, el máximo valor entero es 15 cm."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El incentro (I) de un triángulo es el punto de intersección de sus tres bisectrices interiores y equidista de los tres lados del triángulo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El incentro (I) se forma al intersecar las tres bisectrices interiores y es el centro de la circunferencia inscrita, por lo que su distancia perpendicular a cada lado es igual al inradio r."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un trapecio, la mediana mide 21 cm y el segmento que une los puntos medios de sus diagonales mide 5 cm. ¿Cuánto mide la base mayor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 cm"
+        },
+        {
+          "id": "B",
+          "text": "26 cm"
+        },
+        {
+          "id": "C",
+          "text": "31 cm"
+        },
+        {
+          "id": "D",
+          "text": "24 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La mediana es (B + b)/2 = 21, entonces B + b = 42. El segmento entre puntos medios de las diagonales es (B - b)/2 = 5, entonces B - b = 10. Sumando ambas ecuaciones: 2B = 52, por lo que la base mayor B mide 26 cm."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un triángulo ABC, la mediana AM mide 24 cm y G es el baricentro. ¿Cuál es la longitud del segmento AG?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 cm"
+        },
+        {
+          "id": "B",
+          "text": "12 cm"
+        },
+        {
+          "id": "C",
+          "text": "16 cm"
+        },
+        {
+          "id": "D",
+          "text": "18 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El baricentro G divide a cada mediana en la razón 2:1 desde el vértice hacia el lado opuesto. Por ello, AG = (2/3) × 24 = 16 cm y GM = 8 cm."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Todo rombo y todo romboide pueden inscribirse siempre en una circunferencia porque sus ángulos opuestos tienen igual medida.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para que un cuadrilátero sea inscriptible, sus ángulos opuestos deben sumar 180°. Un rombo no cuadrado o un romboide oblicuo tiene ángulos opuestos iguales pero distintos de 90°, por lo que no suman 180° y no es inscriptible."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un triángulo ABC, las bisectrices interiores de A y C se cortan en el incentro I formando un ángulo AIC de 124°. ¿Cuánto mide el ángulo B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "34°"
+        },
+        {
+          "id": "B",
+          "text": "56°"
+        },
+        {
+          "id": "C",
+          "text": "68°"
+        },
+        {
+          "id": "D",
+          "text": "62°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El ángulo formado por dos bisectrices interiores cumple m∠AIC = 90° + m∠B/2. Reemplazando: 124° = 90° + m∠B/2, de donde m∠B/2 = 34° y m∠B = 68°."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una circunferencia de radio 10 cm se traza una cuerda AB de 16 cm de longitud. ¿Cuánto mide la flecha o sagita correspondiente a dicha cuerda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 cm"
+        },
+        {
+          "id": "B",
+          "text": "4 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "8 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El radio perpendicular biseca la cuerda en dos partes de 8 cm. Por Pitágoras, la distancia del centro a la cuerda es d = √(10² - 8²) = 6 cm. La sagita mide R - d = 10 - 6 = 4 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Desde un punto exterior P se trazan dos rectas secantes a una circunferencia que determinan un arco mayor de 132° y un arco menor de 48°. ¿Cuánto mide el ángulo exterior en P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "42°"
+        },
+        {
+          "id": "B",
+          "text": "84°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "38°"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El ángulo exterior formado por dos secantes mide la semidiferencia de los arcos interceptados: (132° - 48°) / 2 = 84° / 2 = 42°."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si un cuadrilátero circunscrito a una circunferencia tiene tres lados consecutivos que miden 8 cm, 11 cm y 15 cm, entonces su cuarto lado debe medir necesariamente 12 cm.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por el teorema de Pitot, las sumas de los lados opuestos son iguales: 8 + 15 = 11 + x, de donde 23 = 11 + x y x = 12 cm."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un jardín con forma de triángulo rectángulo tiene catetos de 15 m y 20 m, y en su interior se construye una pileta circular tangente a los tres lados. ¿Cuánto mide el radio de la pileta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 m"
+        },
+        {
+          "id": "B",
+          "text": "4 m"
+        },
+        {
+          "id": "C",
+          "text": "5 m"
+        },
+        {
+          "id": "D",
+          "text": "10 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero hallamos la hipotenusa por Pitágoras: c = √(15² + 20²) = 25 m. Luego aplicamos el teorema de Poncelet: 15 + 20 = 25 + 2r, de donde 35 = 25 + 2r y el inradio r mide 5 m."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

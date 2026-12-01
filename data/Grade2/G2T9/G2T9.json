@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T9",
+    "grade": 2,
+    "topic_number": 9,
+    "title": "Progresión aritmética",
+    "description": "Identificación de la regla de formación, cálculo del término n-ésimo, suma de términos e interpolación de medios aritméticos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la diferencia (d) de la progresión aritmética 52, 45, 38, 31, ...?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "-7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "-6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La diferencia se calcula restando un término menos el anterior: d = 45 - 52 = -7. Como d < 0, la progresión es decreciente."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La sucesión 7, 11, 15, 20, 24 es una progresión aritmética porque sus términos siempre aumentan.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para ser una progresión aritmética, la diferencia entre términos consecutivos debe ser constante. Aquí 11 - 7 = 4 y 15 - 11 = 4, pero 20 - 15 = 5, por lo que no es una progresión aritmética."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es la regla de formación del término n-ésimo para la progresión aritmética 5, 8, 11, 14, ...?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5n + 3"
+        },
+        {
+          "id": "B",
+          "text": "3n + 5"
+        },
+        {
+          "id": "C",
+          "text": "3n + 2"
+        },
+        {
+          "id": "D",
+          "text": "2n + 3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La diferencia es d = 8 - 5 = 3, que es el coeficiente de n. Para n = 1 tenemos 3(1) + 2 = 5, que coincide con el primer término; por lo tanto, la regla es 3n + 2."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En la progresión aritmética 7, 12, 17, 22, ..., ¿cuál es el término que ocupa el lugar 18?",
+      "options": [
+        {
+          "id": "A",
+          "text": "87"
+        },
+        {
+          "id": "B",
+          "text": "92"
+        },
+        {
+          "id": "C",
+          "text": "97"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Identificamos a₁ = 7, d = 12 - 7 = 5 y n = 18. Aplicando la fórmula del término n-ésimo: a₁₈ = 7 + (18 - 1) × 5 = 7 + 17 × 5 = 7 + 85 = 92."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En una progresión aritmética de 7 términos, si el primer término es 6 y el último término es 30, entonces su término central es 18.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando la cantidad de términos es impar, el término central es la semisuma de los extremos: (6 + 30) / 2 = 36 / 2 = 18."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿Cuántos términos tiene la progresión aritmética finita 13, 19, 25, ..., 127?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con a₁ = 13, d = 19 - 13 = 6 y último término 127, aplicamos n = (127 - 13) / 6 + 1 = 114 / 6 + 1 = 19 + 1 = 20 términos."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Calcula la suma de los 15 primeros términos de la progresión aritmética 10, 14, 18, 22, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "495"
+        },
+        {
+          "id": "B",
+          "text": "540"
+        },
+        {
+          "id": "C",
+          "text": "570"
+        },
+        {
+          "id": "D",
+          "text": "600"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Tenemos a₁ = 10, d = 4 y n = 15. Usamos S₁₅ = [2(10) + (15 - 1) × 4] × 15 / 2 = (20 + 56) × 15 / 2 = 76 × 15 / 2 = 38 × 15 = 570."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para interpolar 4 medios aritméticos entre 7 y 42, la diferencia d se calcula dividiendo (42 - 7) entre 4.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al interpolar m medios aritméticos entre dos extremos se forman m + 1 espacios iguales, por lo que d = (b - a) / (m + 1). Aquí se debe dividir entre 4 + 1 = 5, obteniendo d = 35 / 5 = 7."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En una progresión aritmética, el tercer término es 14 y el octavo término es 39. ¿Cuáles son el primer término (a₁) y la diferencia (d)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a₁ = 4 y d = 5"
+        },
+        {
+          "id": "B",
+          "text": "a₁ = 5 y d = 4"
+        },
+        {
+          "id": "C",
+          "text": "a₁ = 2 y d = 6"
+        },
+        {
+          "id": "D",
+          "text": "a₁ = 9 y d = 5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Entre el tercer y el octavo término hay 8 - 3 = 5 diferencias: 39 - 14 = 5d, entonces d = 25 / 5 = 5. Luego, a₁ = a₃ - 2d = 14 - 2(5) = 4."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un auditorio escolar tiene 12 filas de butacas. La primera fila tiene 15 asientos, la segunda 18, la tercera 21, y así sucesivamente. ¿Cuántos asientos hay en total en el auditorio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "360 asientos"
+        },
+        {
+          "id": "B",
+          "text": "378 asientos"
+        },
+        {
+          "id": "C",
+          "text": "396 asientos"
+        },
+        {
+          "id": "D",
+          "text": "420 asientos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con a₁ = 15, d = 3 y n = 12, calculamos los asientos de la fila 12: a₁₂ = 15 + (12 - 1) × 3 = 15 + 33 = 48. Luego sumamos las 12 filas: S₁₂ = (15 + 48) × 12 / 2 = 63 × 6 = 378 asientos."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

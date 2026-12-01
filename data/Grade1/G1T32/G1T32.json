@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T32",
+    "grade": 1,
+    "topic_number": 32,
+    "title": "Medidas estadísticas",
+    "description": "Cálculo e interpretación de la media aritmética y la moda para datos no agrupados en situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué es la moda (Mo) en un conjunto de datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La suma de todos los datos dividida entre el total"
+        },
+        {
+          "id": "B",
+          "text": "El valor o categoría que aparece con mayor frecuencia"
+        },
+        {
+          "id": "C",
+          "text": "La cantidad total de observaciones recolectadas"
+        },
+        {
+          "id": "D",
+          "text": "Un valor que siempre es mayor que el promedio"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La moda (Mo) es el dato o categoría que aparece con mayor frecuencia, es decir, el que más veces se repite en el conjunto."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La media aritmética se puede calcular tanto para datos numéricos como para datos cualitativos (por ejemplo, colores favoritos).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. La media aritmética solo se puede calcular con datos numéricos; para datos cualitativos (palabras o categorías) únicamente se determina la moda."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Cinco compañeros gastaron en el quiosco escolar: S/ 4, S/ 6, S/ 5, S/ 5 y S/ 10. ¿Cuál fue su gasto promedio (media aritmética)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 5"
+        },
+        {
+          "id": "B",
+          "text": "S/ 6"
+        },
+        {
+          "id": "C",
+          "text": "S/ 7,50"
+        },
+        {
+          "id": "D",
+          "text": "S/ 30"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sumamos todos los gastos (incluyendo los repetidos): 4 + 6 + 5 + 5 + 10 = 30. Luego dividimos entre 5 estudiantes: 30 ÷ 5 = S/ 6."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Ocho amigos eligieron su fruta favorita: mango, fresa, plátano, mango, manzana, mango, fresa y uva. ¿Cuál es la moda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fresa"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "Mango"
+        },
+        {
+          "id": "D",
+          "text": "No tiene moda"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Mango aparece 3 veces, siendo la fruta con mayor frecuencia. La moda es el dato más frecuente (mango), no la cantidad de veces que se repite (3)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El conjunto de datos 4, 4, 6, 6, 8, 8 no tiene moda (es amodal) porque todos los valores se repiten la misma cantidad de veces.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. Como todos los datos se repiten exactamente 2 veces, ninguno destaca sobre los demás; por lo tanto, el conjunto no tiene moda (es amodal)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Determina la moda y la clasificación del siguiente conjunto de datos: 8, 10, 12, 10, 8, 14, 15.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mo = 10 (unimodal)"
+        },
+        {
+          "id": "B",
+          "text": "Mo = 8 y 10 (bimodal)"
+        },
+        {
+          "id": "C",
+          "text": "Mo = 8, 10 y 12 (multimodal)"
+        },
+        {
+          "id": "D",
+          "text": "No tiene moda (amodal)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Tanto el 8 como el 10 aparecen 2 veces, mientras que los demás datos aparecen 1 vez. Al haber exactamente dos modas, el conjunto es bimodal."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En cuatro librerías, el precio de un cuaderno fue: S/ 12,50; S/ 14,00; S/ 11,50 y S/ 14,00. ¿Cuál es el precio promedio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 12,50"
+        },
+        {
+          "id": "B",
+          "text": "S/ 12,67"
+        },
+        {
+          "id": "C",
+          "text": "S/ 13,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 14,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sumamos los 4 precios (incluyendo el valor repetido S/ 14,00): 12,50 + 14,00 + 11,50 + 14,00 = 52,00. Dividimos entre 4: 52,00 ÷ 4 = S/ 13,00."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un taller, cuatro operarios ganan S/ 1200, S/ 1200, S/ 1200 y S/ 1400 al mes, y el dueño gana S/ 5000. ¿Por qué la moda (S/ 1200) representa mejor el sueldo típico que la media (S/ 2000)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Porque la media siempre debe coincidir con uno de los datos"
+        },
+        {
+          "id": "B",
+          "text": "Porque S/ 5000 es un valor extremo que eleva demasiado la media"
+        },
+        {
+          "id": "C",
+          "text": "Porque la moda siempre es mayor que la media aritmética"
+        },
+        {
+          "id": "D",
+          "text": "Porque para calcular la media no se debe contar al dueño"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La media es muy sensible a los valores extremos: el sueldo de S/ 5000 sube el promedio a S/ 2000, aunque cuatro de las cinco personas ganen menos. La moda no se ve afectada por valores extremos."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "Las edades de cinco integrantes de un club son 12, 12, 13, 13 y 15 años. Si se integra su profesor de 43 años, la nueva media aritmética del grupo será 18 años.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. La suma de las 6 edades es 12 + 12 + 13 + 13 + 15 + 43 = 108. Al dividir entre 6 integrantes se obtiene 108 ÷ 6 = 18 años."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un estudiante obtuvo 13, 14 y 16 en sus tres primeras evaluaciones. ¿Qué nota debe sacar en el cuarto examen para alcanzar un promedio exacto de 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para obtener promedio 15 en 4 exámenes, la suma total debe ser 15 × 4 = 60. Como las tres primeras notas suman 13 + 14 + 16 = 43, necesita sacar 60 - 43 = 17."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T14",
+    "grade": 2,
+    "topic_number": 14,
+    "title": "Escala",
+    "description": "Interpretación de escalas numéricas y gráficas, conversión de unidades y cálculo de distancias reales y en planos o mapas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un plano aparece indicada la escala 1:250. ¿Qué significa esta notación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 cm en el plano equivale a 250 m en la realidad"
+        },
+        {
+          "id": "B",
+          "text": "1 unidad en el plano equivale a 250 de las mismas unidades en la realidad"
+        },
+        {
+          "id": "C",
+          "text": "250 unidades en el plano equivalen a 1 unidad en la realidad"
+        },
+        {
+          "id": "D",
+          "text": "1 cm en el plano equivale a 25 m en la realidad"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La escala 1:250 indica que 1 unidad de longitud en el plano equivale a 250 de esas mismas unidades en la realidad (por ejemplo, 1 cm equivale a 250 cm)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La escala numérica es una razón sin unidades de medida, por lo que escribir \"1:100 cm\" es incorrecto.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La escala numérica compara dos longitudes expresadas en la misma unidad; por ello es adimensional y no debe llevar unidades de medida."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un relojero dibuja el plano técnico de un engranaje diminuto usando la escala 15:1. ¿Qué tipo de escala es?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escala de reducción"
+        },
+        {
+          "id": "B",
+          "text": "Escala natural"
+        },
+        {
+          "id": "C",
+          "text": "Escala de ampliación"
+        },
+        {
+          "id": "D",
+          "text": "Escala gráfica"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando el dibujo es mayor que el objeto real (D > R), la escala tiene la forma n:1 con n > 1 y se denomina escala de ampliación."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al convertir unidades de longitud antes de aplicar la fórmula de escala, ¿a cuántos kilómetros equivalen 640 000 cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "640 km"
+        },
+        {
+          "id": "B",
+          "text": "64 km"
+        },
+        {
+          "id": "C",
+          "text": "6,4 km"
+        },
+        {
+          "id": "D",
+          "text": "0,64 km"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como 1 km equivale a 100 000 cm, dividimos 640 000 ÷ 100 000 y obtenemos 6,4 km."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En un plano dibujado a escala 1:50, el área real de un dormitorio se calcula multiplicando directamente el área medida en el plano por 50.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El factor 50 se aplica a cada longitud lineal (largo y ancho) por separado antes de multiplicarlas. Si las longitudes aumentan 50 veces, el área real aumenta 50² = 2500 veces."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un mapa del Perú a escala 1:2 000 000, la distancia en línea recta entre dos ciudades mide 6,5 cm. ¿Cuál es la distancia real en kilómetros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 km"
+        },
+        {
+          "id": "B",
+          "text": "130 km"
+        },
+        {
+          "id": "C",
+          "text": "1300 km"
+        },
+        {
+          "id": "D",
+          "text": "65 km"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos 6,5 cm × 2 000 000 = 13 000 000 cm. Luego dividimos entre 100 000 para pasar a kilómetros: 13 000 000 ÷ 100 000 = 130 km."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "La distancia real entre dos pueblos de Áncash es de 24 km. Si se los ubica en un mapa a escala 1:300 000, ¿cuántos centímetros los separan en el mapa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,8 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "12 cm"
+        },
+        {
+          "id": "D",
+          "text": "80 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 24 km a centímetros: 24 × 100 000 = 2 400 000 cm. Luego despejamos D = 2 400 000 ÷ 300 000 = 8 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "La maqueta de un monumento histórico tiene una altura de 45 cm, mientras que el monumento real mide 18 m de alto. ¿Cuál es la escala de la maqueta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:40"
+        },
+        {
+          "id": "B",
+          "text": "1:400"
+        },
+        {
+          "id": "C",
+          "text": "40:1"
+        },
+        {
+          "id": "D",
+          "text": "1:18"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Expresamos ambas medidas en centímetros: D = 45 cm y R = 18 × 100 = 1800 cm. Al simplificar E = 45/1800 dividiendo entre 45, obtenemos 1/40, es decir, 1:40."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "En una lámina de biología, una hormiga de 6 mm de longitud real aparece dibujada con 7,2 cm de largo; por lo tanto, la escala del dibujo es 12:1.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Convertimos 7,2 cm a milímetros: 7,2 × 10 = 72 mm. Luego calculamos E = D/R = 72/6 = 12/1, lo que corresponde a la escala de ampliación 12:1."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En el plano de un local comercial a escala 1:100, un ambiente rectangular mide 6 cm de largo por 5 cm de ancho. Si las mayólicas cuestan S/ 48,00 por metro cuadrado, ¿cuál será el gasto total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 144,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 528,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 1440,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 14 400,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con la escala 1:100, el largo real es 6 × 100 = 600 cm = 6 m y el ancho real es 5 × 100 = 500 cm = 5 m. El área real es 6 × 5 = 30 m², y el gasto total es 30 × 48 = S/ 1440,00."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

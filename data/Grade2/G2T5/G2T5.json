@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T5",
+    "grade": 2,
+    "topic_number": 5,
+    "title": "Operaciones con decimales",
+    "description": "Práctica de adición, sustracción, multiplicación y división con números decimales hasta la milésima, potencias de 10 y problemas cotidianos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el número decimal 14,375, ¿qué posición ocupa la cifra 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Décimos"
+        },
+        {
+          "id": "B",
+          "text": "Centésimos"
+        },
+        {
+          "id": "C",
+          "text": "Milésimos"
+        },
+        {
+          "id": "D",
+          "text": "Unidades"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En 14,375, después de la coma decimal están los décimos (3), los centésimos (7) y los milésimos (5). Por ello, el 7 ocupa los centésimos."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Agregar ceros a la derecha de la última cifra decimal cambia el valor del número; por ejemplo, 2,4 es menor que 2,400.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. Agregar ceros a la derecha de la última cifra decimal no altera el valor del número: 2,4 = 2,40 = 2,400."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Cuál es el resultado de 12,45 + 3,285?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15,635"
+        },
+        {
+          "id": "B",
+          "text": "15,735"
+        },
+        {
+          "id": "C",
+          "text": "15,335"
+        },
+        {
+          "id": "D",
+          "text": "16,735"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Completamos 12,45 como 12,450 para alinear las comas decimales hasta la milésima y sumamos: 12,450 + 3,285 = 15,735."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Calcula el resultado de 0,35 × 1000:",
+      "options": [
+        {
+          "id": "A",
+          "text": "3,5"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "350"
+        },
+        {
+          "id": "D",
+          "text": "3500"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al multiplicar por 1000, desplazamos la coma decimal 3 lugares hacia la derecha. Como 0,35 tiene 2 cifras decimales, agregamos un cero al final y obtenemos 350."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Resuelve la sustracción: 20 - 8,435",
+      "options": [
+        {
+          "id": "A",
+          "text": "11,565"
+        },
+        {
+          "id": "B",
+          "text": "12,565"
+        },
+        {
+          "id": "C",
+          "text": "11,665"
+        },
+        {
+          "id": "D",
+          "text": "12,435"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Expresamos el entero 20 como 20,000 para alinear las comas hasta la milésima y restamos prestando: 20,000 - 8,435 = 11,565."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El producto de 0,15 × 0,04 es igual a 0,006.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Es verdadero. Multiplicamos 15 × 4 = 60. Como entre ambos factores suman 2 + 2 = 4 cifras decimales, agregamos ceros a la izquierda: 0,0060 = 0,006."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es el cociente de 7,5 ÷ 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,75"
+        },
+        {
+          "id": "B",
+          "text": "1,85"
+        },
+        {
+          "id": "C",
+          "text": "1,875"
+        },
+        {
+          "id": "D",
+          "text": "18,75"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dividimos 7 ÷ 4 = 1 (residuo 3), colocamos la coma y bajamos el 5 (35 ÷ 4 = 8, residuo 3). Agregamos ceros al residuo: 30 ÷ 4 = 7 (residuo 2) y 20 ÷ 4 = 5, obteniendo 1,875."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al dividir 8,5 ÷ 100, la coma decimal se desplaza 2 lugares hacia la derecha y se obtiene 850.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. Al dividir entre 100, la coma decimal se desplaza 2 lugares hacia la izquierda (el valor disminuye), obteniendo 0,085."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Calcula el valor de la siguiente operación combinada: 2,45 × 1,2 + 3,6 ÷ 0,8 - 1,125",
+      "options": [
+        {
+          "id": "A",
+          "text": "5,315"
+        },
+        {
+          "id": "B",
+          "text": "6,315"
+        },
+        {
+          "id": "C",
+          "text": "6,415"
+        },
+        {
+          "id": "D",
+          "text": "7,315"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero resolvemos la multiplicación (2,45 × 1,2 = 2,94) y la división multiplicando por 10 (3,6 ÷ 0,8 = 36 ÷ 8 = 4,5). Luego operamos de izquierda a derecha: 2,94 + 4,5 - 1,125 = 7,440 - 1,125 = 6,315."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "Una tienda vende 1 kg de café a S/ 24,80. Sofía compra 1,5 kg de café y 2 botellas de leche a S/ 4,65 cada una. Si paga con S/ 100,00, ¿cuánto recibe de vuelto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 46,50"
+        },
+        {
+          "id": "B",
+          "text": "S/ 52,50"
+        },
+        {
+          "id": "C",
+          "text": "S/ 58,15"
+        },
+        {
+          "id": "D",
+          "text": "S/ 53,50"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "En café gasta 24,80 × 1,5 = S/ 37,20 y en leche 4,65 × 2 = S/ 9,30. El gasto total es 37,20 + 9,30 = S/ 46,50. Al pagar con S/ 100,00, recibe de vuelto 100,00 - 46,50 = S/ 53,50."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

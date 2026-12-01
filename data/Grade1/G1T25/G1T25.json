@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T25",
+    "grade": 1,
+    "topic_number": 25,
+    "title": "Formas tridimensionales",
+    "description": "Propiedades y desarrollo plano de prismas rectos de base rectangular y triangular, y vistas ortogonales de cuerpos compuestos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En todo prisma recto, ¿cuánto mide el ángulo que forma cualquier cara lateral con cualquiera de las bases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "180°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Todos los prismas rectos tienen caras laterales rectangulares perpendiculares a las bases, por lo que forman ángulos de 90°."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El desarrollo plano de un prisma de base triangular está formado por 3 rectángulos y 2 triángulos congruentes, es decir, 5 caras en total.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Un prisma triangular tiene 3 caras laterales rectangulares y 2 bases triangulares congruentes, sumando 5 figuras planas en su desarrollo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Un prisma recto tiene base pentagonal (n = 5). ¿Cuántas caras totales (C), vértices (V) y aristas (A) posee?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 caras, 10 vértices y 15 aristas"
+        },
+        {
+          "id": "B",
+          "text": "5 caras, 10 vértices y 15 aristas"
+        },
+        {
+          "id": "C",
+          "text": "7 caras, 8 vértices y 12 aristas"
+        },
+        {
+          "id": "D",
+          "text": "6 caras, 10 vértices y 12 aristas"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Para n = 5 se cumple: C = n + 2 = 7 caras totales, V = 2n = 10 vértices y A = 3n = 15 aristas."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si en el desarrollo plano de un prisma rectangular las dos bases se colocan en el mismo lado de la franja de rectángulos, al doblarlo se puede armar una caja cerrada.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si ambas bases quedan del mismo lado, se superponen en un extremo al doblar y dejan abierto el otro extremo. Deben ubicarse en lados opuestos."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un prisma recto regular triangular tiene una base de 5 cm de lado y una altura de 11 cm. ¿Cuál es el área lateral de su desarrollo plano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55 cm²"
+        },
+        {
+          "id": "B",
+          "text": "110 cm²"
+        },
+        {
+          "id": "C",
+          "text": "165 cm²"
+        },
+        {
+          "id": "D",
+          "text": "220 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área lateral es A_lateral = 3 × l × h = 3 × 5 × 11 = 165 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una torre de bloques tiene base de 3 × 1 unidades (3 de ancho por 1 de profundidad). La columna izquierda mide 3 cubos de alto, la central mide 1 cubo y la derecha mide 2 cubos. ¿Cuántas cuadrículas unitarias se pintan en la vista frontal y en la vista superior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frontal: 6 cuadrículas y Superior: 3 cuadrículas"
+        },
+        {
+          "id": "B",
+          "text": "Frontal: 3 cuadrículas y Superior: 6 cuadrículas"
+        },
+        {
+          "id": "C",
+          "text": "Frontal: 6 cuadrículas y Superior: 6 cuadrículas"
+        },
+        {
+          "id": "D",
+          "text": "Frontal: 5 cuadrículas y Superior: 3 cuadrículas"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En la vista frontal se suman las alturas de las tres columnas: 3 + 1 + 2 = 6 cuadrículas. En la vista superior se pinta la huella de la base: 3 × 1 = 3 cuadrículas."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la vista superior de un cuerpo compuesto ocupa exactamente 4 cuadrículas unitarias, entonces el cuerpo está formado obligatoriamente por exactamente 4 cubos unitarios.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La vista superior solo muestra ancho y profundidad (cuántas posiciones tienen al menos un cubo), sin mostrar la altura. Puede haber más cubos apilados encima."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Una caja de cartón con forma de prisma rectangular cerrado mide 12 cm de largo, 8 cm de ancho y 5 cm de alto. ¿Cuál es el área total de cartón de su desarrollo plano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "196 cm²"
+        },
+        {
+          "id": "B",
+          "text": "392 cm²"
+        },
+        {
+          "id": "C",
+          "text": "200 cm²"
+        },
+        {
+          "id": "D",
+          "text": "480 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A_total = 2 × (12 × 8 + 12 × 5 + 8 × 5) = 2 × (96 + 60 + 40) = 2 × 196 = 392 cm²."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un cuerpo compuesto tiene una base de 3 cubos de ancho por 2 de profundidad. En la fila delantera las alturas de izquierda a derecha son 1, 2 y 1 cubos; en la fila trasera son 3, 1 y 2 cubos. ¿Cuántas cuadrículas unitarias se pintan en la vista frontal y en la vista lateral, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 y 5"
+        },
+        {
+          "id": "B",
+          "text": "10 y 6"
+        },
+        {
+          "id": "C",
+          "text": "6 y 5"
+        },
+        {
+          "id": "D",
+          "text": "7 y 6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En la vista frontal se toma la altura máxima de cada columna: máx(1,3) + máx(2,1) + máx(1,2) = 3 + 2 + 2 = 7 cuadrículas. En la vista lateral se toma la altura máxima de cada fila: máx(1,2,1) + máx(3,1,2) = 2 + 3 = 5 cuadrículas."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una tienda de regalos gasta S/ 0,02 por cada cm² de cartulina decorativa para fabricar una caja rectangular cerrada de 10 cm de largo, 6 cm de ancho y 4 cm de alto. ¿Cuál es el área total de su desarrollo plano y cuánto cuesta la cartulina por caja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "248 cm² y S/ 4,96"
+        },
+        {
+          "id": "B",
+          "text": "124 cm² y S/ 2,48"
+        },
+        {
+          "id": "C",
+          "text": "248 cm² y S/ 2,48"
+        },
+        {
+          "id": "D",
+          "text": "240 cm² y S/ 4,80"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A_total = 2 × (10 × 6 + 10 × 4 + 6 × 4) = 2 × (60 + 40 + 24) = 2 × 124 = 248 cm². El costo es 248 × S/ 0,02 = S/ 4,96."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T6",
+    "grade": 2,
+    "topic_number": 6,
+    "title": "Descuentos y aumentos porcentuales sucesivos",
+    "description": "Cálculo de descuentos y aumentos porcentuales sucesivos paso a paso, mediante factores multiplicativos y fórmulas de variación única equivalente.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si a un producto se le aplica un descuento del 15%, ¿cuál es el factor multiplicativo decimal que representa el porcentaje que se paga?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,15"
+        },
+        {
+          "id": "B",
+          "text": "0,85"
+        },
+        {
+          "id": "C",
+          "text": "1,15"
+        },
+        {
+          "id": "D",
+          "text": "0,95"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al descontar 15% del 100%, queda por pagar (100 - 15)% = 85%, cuyo factor multiplicativo decimal es 85/100 = 0,85."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Dos descuentos sucesivos del 20% y 10% equivalen a un descuento único del 30%.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Los descuentos sucesivos no se suman directamente porque el segundo se calcula sobre el monto ya rebajado. Con la fórmula: Du = (20 + 10 - (20 × 10)/100)% = 28%, menor que 30%."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Una mochila tiene un precio original de S/ 160 y recibe dos descuentos sucesivos del 25% y 20%. ¿Cuánto se pagará finalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 88"
+        },
+        {
+          "id": "B",
+          "text": "S/ 96"
+        },
+        {
+          "id": "C",
+          "text": "S/ 104"
+        },
+        {
+          "id": "D",
+          "text": "S/ 112"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El 25% de S/ 160 es S/ 40, quedando S/ 120. Luego descontamos el 20% de S/ 120 (S/ 24), por lo que el precio final es 120 - 24 = S/ 96."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Aplicar a un precio un descuento del 15% y luego otro del 20% da el mismo precio final que aplicar primero 20% y luego 15%.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El orden en que se aplican los descuentos sucesivos no altera el resultado final, porque la multiplicación de factores es conmutativa: 0,85 × 0,80 = 0,80 × 0,85 = 0,68."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿A qué descuento único equivalente (Du) corresponden dos descuentos sucesivos del 10% y 30%?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40%"
+        },
+        {
+          "id": "B",
+          "text": "33%"
+        },
+        {
+          "id": "C",
+          "text": "37%"
+        },
+        {
+          "id": "D",
+          "text": "43%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicamos la fórmula del descuento único: Du = (10 + 30 - (10 × 30)/100)% = (40 - 3)% = 37%."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El costo mensual de un paquete de servicios digitales era S/ 200. En enero aumentó en 15% y en julio volvió a aumentar en 20%. ¿Cuál es su costo actual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 270"
+        },
+        {
+          "id": "B",
+          "text": "S/ 276"
+        },
+        {
+          "id": "C",
+          "text": "S/ 265"
+        },
+        {
+          "id": "D",
+          "text": "S/ 280"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos por los factores de aumento: 200 × 1,15 × 1,20 = 230 × 1,20 = S/ 276."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿A qué aumento único equivalente (Au) corresponden dos aumentos sucesivos del 20% y 30%?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50%"
+        },
+        {
+          "id": "B",
+          "text": "44%"
+        },
+        {
+          "id": "C",
+          "text": "56%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicamos la fórmula del aumento único equivalente: Au = (20 + 30 + (20 × 30)/100)% = (50 + 6)% = 56%."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si una cantidad aumenta en 20% y luego disminuye en 20%, el valor final regresa exactamente a la cantidad inicial.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El descuento del 20% se aplica sobre una cantidad mayor a la inicial. Con factores: 1,20 × 0,80 = 0,96, lo que produce una disminución neta del 4%."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Calcula el descuento único equivalente a tres descuentos sucesivos del 10%, 20% y 25% usando factores multiplicativos.",
+      "options": [
+        {
+          "id": "A",
+          "text": "55%"
+        },
+        {
+          "id": "B",
+          "text": "46%"
+        },
+        {
+          "id": "C",
+          "text": "54%"
+        },
+        {
+          "id": "D",
+          "text": "45%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos los factores de descuento: 0,90 × 0,80 × 0,75 = 0,54, es decir, se paga el 54%. Por lo tanto, el descuento único equivalente es 100% - 54% = 46%."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Después de aplicar dos descuentos sucesivos del 10% y 20%, una mochila se vende a S/ 144. ¿Cuál era su precio original?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 180"
+        },
+        {
+          "id": "B",
+          "text": "S/ 216"
+        },
+        {
+          "id": "C",
+          "text": "S/ 200"
+        },
+        {
+          "id": "D",
+          "text": "S/ 240"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El factor acumulado de los descuentos es 0,90 × 0,80 = 0,72 (se paga el 72% del precio original). Dividimos el precio final entre este factor: 144 / 0,72 = S/ 200."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

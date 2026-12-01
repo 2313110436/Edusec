@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T26",
+    "grade": 1,
+    "topic_number": 26,
+    "title": "Medidas de formas tridimensionales",
+    "description": "Identificación de elementos, cálculo de áreas laterales y totales, y determinación de ángulos en prismas rectos de base rectangular y triangular.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuántas caras laterales y vértices tiene un prisma recto de base triangular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 caras laterales y 6 vértices"
+        },
+        {
+          "id": "B",
+          "text": "4 caras laterales y 8 vértices"
+        },
+        {
+          "id": "C",
+          "text": "3 caras laterales y 9 vértices"
+        },
+        {
+          "id": "D",
+          "text": "5 caras laterales y 6 vértices"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Un prisma recto de base triangular tiene 2 bases triangulares, 3 caras laterales rectangulares, 6 vértices y 9 aristas en total."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En todo prisma recto, las caras laterales son rectángulos perpendiculares a las bases.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por definición, un prisma recto tiene caras laterales rectangulares que forman ángulos de 90° con ambas bases."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si la base de un prisma recto rectangular mide 14 cm de largo y 9 cm de ancho, ¿cuál es el área de una de sus bases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "46 cm²"
+        },
+        {
+          "id": "B",
+          "text": "126 cm²"
+        },
+        {
+          "id": "C",
+          "text": "252 cm²"
+        },
+        {
+          "id": "D",
+          "text": "23 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área de una base rectangular se calcula multiplicando sus dos dimensiones: Ab = 14 × 9 = 126 cm²."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un prisma recto de base triangular, ¿cuánto mide el ángulo diedro formado entre cualquier cara lateral y la base?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "120°"
+        },
+        {
+          "id": "D",
+          "text": "180°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como el prisma es recto, todas sus caras laterales son perpendiculares a las bases, por lo que el ángulo diedro entre una cara lateral y la base siempre mide 90°."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para calcular el área total de un prisma recto cerrado basta con sumar el área de una sola base más el área lateral (AT = Ab + AL).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Todo prisma cerrado tiene dos bases iguales y paralelas, por lo que debe sumarse dos veces el área de la base: AT = 2Ab + AL."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula el área lateral de una caja con forma de prisma recto de base rectangular de 12 cm de largo, 8 cm de ancho y 15 cm de altura.",
+      "options": [
+        {
+          "id": "A",
+          "text": "300 cm²"
+        },
+        {
+          "id": "B",
+          "text": "480 cm²"
+        },
+        {
+          "id": "C",
+          "text": "600 cm²"
+        },
+        {
+          "id": "D",
+          "text": "792 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El perímetro de la base es Pb = 2(12 + 8) = 40 cm. Al multiplicarlo por la altura del prisma (15 cm), se obtiene AL = 40 × 15 = 600 cm²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "La base de un prisma recto es un triángulo rectángulo cuyos catetos miden 6 cm y 8 cm, y su hipotenusa mide 10 cm. Si la altura del prisma es 20 cm, ¿cuál es su área lateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "240 cm²"
+        },
+        {
+          "id": "B",
+          "text": "480 cm²"
+        },
+        {
+          "id": "C",
+          "text": "504 cm²"
+        },
+        {
+          "id": "D",
+          "text": "528 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área lateral se calcula multiplicando el perímetro de la base por la altura del prisma: AL = (6 + 8 + 10) × 20 = 24 × 20 = 480 cm²."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un prisma recto regular de base triangular, cada ángulo diedro entre dos caras laterales mide 60°.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al ser un prisma triangular regular, su base es un triángulo equilátero cuyos ángulos interiores miden 60°. Como los ángulos diedros entre caras laterales coinciden con los ángulos de la base, cada uno mide 60°."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Maryliz quiere forrar por completo un joyero con forma de prisma recto rectangular de 15 cm de largo, 10 cm de ancho y 8 cm de altura. Si el papel cuesta S/ 0,03 por cada cm², ¿cuánto gastará como mínimo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 12,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 16,50"
+        },
+        {
+          "id": "C",
+          "text": "S/ 21,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 36,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos Ab = 15 × 10 = 150 cm² y AL = 2(15 + 10) × 8 = 400 cm². El área total es AT = 2(150) + 400 = 700 cm². Multiplicando por S/ 0,03, el costo mínimo es 700 × 0,03 = S/ 21,00."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un prisma recto de base triangular tiene altura H = 14 cm. Los lados de su base miden 10 cm, 10 cm y 12 cm, y la altura del triángulo relativa al lado de 12 cm mide 8 cm. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "448 cm²"
+        },
+        {
+          "id": "B",
+          "text": "496 cm²"
+        },
+        {
+          "id": "C",
+          "text": "544 cm²"
+        },
+        {
+          "id": "D",
+          "text": "640 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área de una base triangular es Ab = (12 × 8) / 2 = 48 cm². El área lateral es AL = (10 + 10 + 12) × 14 = 448 cm². Por lo tanto, el área total es AT = 2(48) + 448 = 96 + 448 = 544 cm²."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

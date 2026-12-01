@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T11",
+    "grade": 3,
+    "topic_number": 11,
+    "title": "Interés simple",
+    "description": "Cálculo del interés simple, monto total, despeje de elementos y equivalencias entre tasas de interés.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué caracteriza al interés simple en una operación financiera?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los intereses generados se suman al capital en cada periodo"
+        },
+        {
+          "id": "B",
+          "text": "El interés se calcula siempre sobre el capital inicial"
+        },
+        {
+          "id": "C",
+          "text": "La tasa de interés cambia automáticamente cada mes"
+        },
+        {
+          "id": "D",
+          "text": "El monto final es igual al capital menos el interés"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el interés simple, el capital permanece constante durante toda la operación y los intereses no se acumulan para generar nuevos intereses."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En matemática financiera escolar, para calcular el interés simple con el tiempo en días, se utiliza el año comercial de 360 días.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Salvo que se indique trabajar con año calendario (365 días), se emplea el año comercial de 360 días y el mes comercial de 30 días."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En interés simple, ¿a qué tasa anual equivale una tasa del 1,5% mensual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12% anual"
+        },
+        {
+          "id": "B",
+          "text": "15% anual"
+        },
+        {
+          "id": "C",
+          "text": "18% anual"
+        },
+        {
+          "id": "D",
+          "text": "24% anual"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como un año tiene 12 meses, multiplicamos la tasa mensual por 12: 1,5% × 12 = 18% anual."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Calcula el interés simple que produce un capital de S/ 2500 depositado al 6% anual durante 4 años.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 450"
+        },
+        {
+          "id": "B",
+          "text": "S/ 600"
+        },
+        {
+          "id": "C",
+          "text": "S/ 750"
+        },
+        {
+          "id": "D",
+          "text": "S/ 3100"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula para años: I = (2500 × 6 × 4) / 100 = 25 × 24 = S/ 600."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En interés simple, una tasa del 3% trimestral es equivalente a una tasa del 9% anual.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un trimestre equivale a 3 meses, por lo que hay 4 trimestres en un año. Entonces, 3% × 4 = 12% anual, no 9%."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Determina el interés simple que genera un préstamo de S/ 3600 al 10% anual durante 7 meses.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 180"
+        },
+        {
+          "id": "B",
+          "text": "S/ 210"
+        },
+        {
+          "id": "C",
+          "text": "S/ 240"
+        },
+        {
+          "id": "D",
+          "text": "S/ 252"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como la tasa es anual y el tiempo está en meses, usamos I = (3600 × 10 × 7) / 1200 = 3 × 70 = S/ 210."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una comerciante solicita un préstamo de S/ 4800 al 15% anual durante 45 días comerciales. ¿Cuánto interés deberá pagar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 75"
+        },
+        {
+          "id": "B",
+          "text": "S/ 90"
+        },
+        {
+          "id": "C",
+          "text": "S/ 120"
+        },
+        {
+          "id": "D",
+          "text": "S/ 180"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula para días comerciales: I = (4800 × 15 × 45) / 36000 = (72000 × 45) / 36000 = 2 × 45 = S/ 90."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es la tasa semestral equivalente a una tasa de interés simple del 3,5% bimestral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7% semestral"
+        },
+        {
+          "id": "B",
+          "text": "10,5% semestral"
+        },
+        {
+          "id": "C",
+          "text": "14% semestral"
+        },
+        {
+          "id": "D",
+          "text": "21% semestral"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un semestre tiene 6 meses y un bimestre tiene 2 meses, por lo que caben 3 bimestres en un semestre: 3,5% × 3 = 10,5% semestral."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Si un capital depositado al 8% anual durante 2 años y 6 meses genera un monto final de S/ 3600, entonces el capital inicial fue de S/ 3000.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Con r = 0,08 anual y t = 2,5 años, usamos M = C(1 + r·t): 3600 = C(1 + 0,08 × 2,5) = 1,20 C, de donde C = 3600 / 1,20 = S/ 3000."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Lucía desea depositar S/ 5000 durante 1 año. La Caja Norte le ofrece 1,5% mensual y el Banco Sur le ofrece 4% trimestral. ¿Qué entidad le conviene más y cuánta diferencia de interés obtendrá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Caja Norte, con S/ 100 más de interés"
+        },
+        {
+          "id": "B",
+          "text": "Banco Sur, con S/ 100 más de interés"
+        },
+        {
+          "id": "C",
+          "text": "Caja Norte, con S/ 125 más de interés"
+        },
+        {
+          "id": "D",
+          "text": "Ambas entidades pagan el mismo interés"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Convertimos a tasa anual: Caja Norte = 1,5% × 12 = 18% anual (I = S/ 900) y Banco Sur = 4% × 4 = 16% anual (I = S/ 800). Le conviene Caja Norte por S/ 100 más."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T12",
+    "grade": 1,
+    "topic_number": 12,
+    "title": "Igualdad",
+    "description": "Comprensión de las propiedades de la igualdad y resolución paso a paso de ecuaciones de primer grado.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la igualdad 3x + 5 = 17, ¿cuál es el primer miembro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "3x + 5"
+        },
+        {
+          "id": "C",
+          "text": "x"
+        },
+        {
+          "id": "D",
+          "text": "5 = 17"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El primer miembro es la expresión ubicada a la izquierda del signo igual (=). En 3x + 5 = 17, es 3x + 5."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Según la propiedad reflexiva de la igualdad, toda cantidad o expresión matemática es igual a sí misma (a = a).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La propiedad reflexiva establece que para cualquier número o expresión a se cumple que a = a, como 9 = 9 o 2x + 3 = 2x + 3."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si tenemos 15 = 3x y lo escribimos como 3x = 15, ¿qué propiedad de la igualdad aplicamos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad reflexiva"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad transitiva"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad simétrica"
+        },
+        {
+          "id": "D",
+          "text": "Propiedad distributiva"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La propiedad simétrica indica que si a = b, entonces b = a; es decir, permite intercambiar los dos miembros sin alterar la igualdad."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En la tienda escolar, el precio de un jugo es igual al de dos galletas, y dos galletas cuestan S/ 6. ¿Qué propiedad permite concluir que el jugo cuesta S/ 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad transitiva"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad reflexiva"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad simétrica"
+        },
+        {
+          "id": "D",
+          "text": "Monotonía de la adición"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La propiedad transitiva señala que si a = b y b = c, entonces a = c. Como j = g y g = 6, entonces j = 6."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La propiedad de monotonía de la división permite dividir ambos miembros de una igualdad entre cualquier número, incluido el cero.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La monotonía de la división exige que el divisor sea distinto de cero (c ≠ 0), porque la división entre cero no está definida en matemática."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al resolver x - 14 = 21 aplicando la propiedad de monotonía de la adición, ¿qué se hace en ambos miembros y cuánto vale x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se resta 14 en ambos miembros y x = 7"
+        },
+        {
+          "id": "B",
+          "text": "Se suma 14 en ambos miembros y x = 35"
+        },
+        {
+          "id": "C",
+          "text": "Se suma 21 en ambos miembros y x = 35"
+        },
+        {
+          "id": "D",
+          "text": "Se divide entre 14 en ambos miembros y x = 21"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 14 está restando a x, sumamos 14 en ambos miembros: x - 14 + 14 = 21 + 14, obteniendo x = 35."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Resuelve la ecuación (x / 4) + 3 = 8 empleando las propiedades de la igualdad. ¿Cuál es la solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = 12"
+        },
+        {
+          "id": "C",
+          "text": "x = 20"
+        },
+        {
+          "id": "D",
+          "text": "x = 44"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero restamos 3 en ambos miembros para obtener x/4 = 5. Luego multiplicamos ambos miembros por 4 (monotonía de la multiplicación) y resulta x = 20."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al aplicar la propiedad distributiva en la ecuación 2(x + 4) = 20, el primer miembro queda igual a 2x + 4.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al aplicar la propiedad distributiva en 2(x + 4), el 2 multiplica tanto a x como a 4, obteniendo 2x + 8 y no 2x + 4."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Resuelve la ecuación 6x + 5 = 3x + 26 usando las propiedades de la igualdad. ¿Cuál es el valor de x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 3"
+        },
+        {
+          "id": "B",
+          "text": "x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = 21"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Restamos 3x en ambos miembros: 3x + 5 = 26. Luego restamos 5 en ambos miembros: 3x = 21. Finalmente dividimos entre 3: x = 7."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Mateo compró 4 cuadernos del mismo precio y una cartuchera de S/ 12. Si en total gastó S/ 40, ¿cuánto costó cada cuaderno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 6"
+        },
+        {
+          "id": "B",
+          "text": "S/ 7"
+        },
+        {
+          "id": "C",
+          "text": "S/ 8"
+        },
+        {
+          "id": "D",
+          "text": "S/ 10"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos la ecuación 4x + 12 = 40. Restamos 12 en ambos miembros (4x = 28) y dividimos entre 4, obteniendo x = 7. Cada cuaderno costó S/ 7."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

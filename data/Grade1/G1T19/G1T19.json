@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G1T19",
+    "grade": 1,
+    "topic_number": 19,
+    "title": "Función lineal, problemas",
+    "description": "Resolución de problemas cotidianos con funciones lineales y afines, modelación de ingresos y costos, interpolación, extrapolación e interpretación de la pendiente.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la función afín A(x) = 15x + 80, que representa el ahorro en soles de Mateo luego de x semanas, ¿qué significa el número 80?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El dinero que ahorra cada semana"
+        },
+        {
+          "id": "B",
+          "text": "El monto inicial con el que empezó Mateo"
+        },
+        {
+          "id": "C",
+          "text": "La cantidad total de semanas de ahorro"
+        },
+        {
+          "id": "D",
+          "text": "La ganancia obtenida al final del año"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la función afín f(x) = ax + b, el término independiente b = 80 indica el valor inicial cuando x = 0, es decir, el monto con el que comenzó Mateo."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Una panadería vende empanadas a S/ 4,50 cada una, tiene un costo fijo diario de S/ 50 y gasta S/ 2,00 en ingredientes por cada empanada. ¿Qué función representa el costo total C(x) para x empanadas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C(x) = 4,5x + 50"
+        },
+        {
+          "id": "B",
+          "text": "C(x) = 2x + 50"
+        },
+        {
+          "id": "C",
+          "text": "C(x) = 50x + 2"
+        },
+        {
+          "id": "D",
+          "text": "C(x) = 2,5x + 50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El costo total es la suma del costo variable (2x) más el costo fijo (50), el cual se suma una sola vez sin multiplicarse por x: C(x) = 2x + 50."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Cuando una función afín f(x) = ax + b tiene pendiente negativa (a < 0), representa una situación de decrecimiento: al aumentar x, el valor de f(x) disminuye.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Una pendiente negativa (a < 0) indica que la función es decreciente: por cada unidad que aumenta x, el valor de f(x) disminuye de forma constante."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si registras la altura de una planta en la semana 2 y en la semana 6, y estimas su altura en la semana 5 suponiendo crecimiento lineal, ¿qué procedimiento aplicas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extrapolación lineal, porque 5 está fuera del intervalo"
+        },
+        {
+          "id": "B",
+          "text": "Interpolación lineal, porque 5 está entre 2 y 6"
+        },
+        {
+          "id": "C",
+          "text": "Cálculo de costo fijo, porque la altura no varía"
+        },
+        {
+          "id": "D",
+          "text": "Función constante, porque la pendiente es cero"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La interpolación lineal consiste en estimar el valor correspondiente a un dato ubicado dentro del intervalo de valores conocidos (2 < 5 < 6)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un servicio de encomiendas cobra una tarifa fija más un monto constante por kilogramo. Por un paquete de 3 kg cobra S/ 19 y por uno de 7 kg cobra S/ 35. ¿Cuál es la función lineal del costo C(x) según el peso x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C(x) = 4x + 7"
+        },
+        {
+          "id": "B",
+          "text": "C(x) = 4x + 19"
+        },
+        {
+          "id": "C",
+          "text": "C(x) = 5x + 4"
+        },
+        {
+          "id": "D",
+          "text": "C(x) = 7x + 4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La pendiente es a = (35 - 19) / (7 - 3) = 16 / 4 = 4. Sustituyendo (3, 19): 19 = 4(3) + b, de donde b = 7. Por lo tanto, C(x) = 4x + 7."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Un tanque con 120 litros de agua se vacía según V(t) = 120 - 15t (t en minutos). Al extrapolar para t = 10 minutos se obtiene -30 litros, resultado que es válido en la realidad porque cumple la fórmula.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un volumen de -30 litros es imposible en la realidad. El tanque queda completamente vacío a los 8 minutos (120 / 15 = 8); al extrapolar siempre se debe verificar el sentido práctico del resultado."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El costo por alquilar un local depende linealmente de las horas: por 2 horas se pagan S/ 140 y por 6 horas se pagan S/ 300. Usando interpolación lineal, ¿cuánto se pagará por 5 horas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 220"
+        },
+        {
+          "id": "B",
+          "text": "S/ 250"
+        },
+        {
+          "id": "C",
+          "text": "S/ 260"
+        },
+        {
+          "id": "D",
+          "text": "S/ 280"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La razón de cambio es (300 - 140) / (6 - 2) = 160 / 4 = 40 soles por hora. Interpolando desde 2 horas hasta 5 horas: 140 + 40 × (5 - 2) = 140 + 120 = S/ 260."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un termómetro marca 28 °C al encender un sistema de refrigeración y la temperatura desciende 2,5 °C cada minuto. ¿Qué temperatura marcará a los 8 minutos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 °C"
+        },
+        {
+          "id": "B",
+          "text": "12 °C"
+        },
+        {
+          "id": "C",
+          "text": "18 °C"
+        },
+        {
+          "id": "D",
+          "text": "48 °C"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La función es T(t) = -2,5t + 28, con pendiente negativa porque la temperatura desciende. Al evaluar en t = 8 minutos: T(8) = -2,5(8) + 28 = -20 + 28 = 8 °C."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un grupo de estudiantes confecciona bolsas ecológicas: gasta S/ 48 en moldes iniciales (costo fijo) y S/ 3 en materiales por cada bolsa (costo variable). Si vende cada bolsa a S/ 9, ¿cuántas bolsas debe vender para obtener una ganancia de S/ 132?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 bolsas"
+        },
+        {
+          "id": "B",
+          "text": "25 bolsas"
+        },
+        {
+          "id": "C",
+          "text": "30 bolsas"
+        },
+        {
+          "id": "D",
+          "text": "35 bolsas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El ingreso es I(x) = 9x y el costo total es C(x) = 3x + 48. La ganancia es U(x) = 9x - (3x + 48) = 6x - 48. Igualando a 132: 6x - 48 = 132, entonces 6x = 180 y x = 30 bolsas."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En un taller de cerámica, producir 12 tazas cuesta S/ 104 y producir 20 tazas cuesta S/ 160. Suponiendo un modelo lineal de costo, ¿cuánto costará producir 35 tazas mediante extrapolación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 245"
+        },
+        {
+          "id": "B",
+          "text": "S/ 265"
+        },
+        {
+          "id": "C",
+          "text": "S/ 280"
+        },
+        {
+          "id": "D",
+          "text": "S/ 304"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La pendiente es a = (160 - 104) / (20 - 12) = 56 / 8 = 7. Usando (12, 104): 104 = 7(12) + b, entonces b = 20 y C(x) = 7x + 20. Extrapolando para x = 35: C(35) = 7(35) + 20 = 245 + 20 = S/ 265."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

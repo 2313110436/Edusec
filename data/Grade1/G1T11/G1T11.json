@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T11",
+    "grade": 1,
+    "topic_number": 11,
+    "title": "Patrones",
+    "description": "Identificación y cálculo de términos en patrones aditivos con fracciones, gráficos por traslación y rotación, multiplicativos y recursivos de primer orden.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué término continúa en la siguiente secuencia: 2/9, 5/9, 8/9, 11/9, ...?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13/9"
+        },
+        {
+          "id": "B",
+          "text": "14/9"
+        },
+        {
+          "id": "C",
+          "text": "13/18"
+        },
+        {
+          "id": "D",
+          "text": "15/9"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Es un patrón aditivo creciente con fracciones homogéneas cuya regla es sumar 3/9 manteniendo el denominador 9. Entonces, 11/9 + 3/9 = 14/9."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un patrón aditivo con fracciones homogéneas, para hallar el siguiente término se suman o restan tanto los numeradores como los denominadores.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un patrón aditivo con fracciones homogéneas solo se suman o restan los numeradores; el denominador se conserva igual."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Convierte a denominador común y halla el quinto término de la secuencia: 13/6, 11/6, 3/2, 7/6, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/6"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "4/6"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Como 3/2 equivale a 9/6, la secuencia es 13/6, 11/6, 9/6, 7/6. La regla es restar 2/6 en cada paso, por lo que el quinto término es 7/6 - 2/6 = 5/6."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La traslación desplaza una figura en línea recta sin cambiar su tamaño, su forma ni su orientación.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La traslación solo mueve la figura de posición en línea recta (horizontal, vertical o diagonal) conservando intactos su tamaño, su forma y su orientación."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una ficha está en la casilla 2 de una fila de 6 casillas (del 1 al 6). En cada paso avanza 2 casillas a la derecha de forma cíclica (al pasar la 6 vuelve a la 1). ¿En qué casilla estará después de 4 movimientos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Casilla 2"
+        },
+        {
+          "id": "B",
+          "text": "Casilla 4"
+        },
+        {
+          "id": "C",
+          "text": "Casilla 6"
+        },
+        {
+          "id": "D",
+          "text": "Casilla 1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Partiendo de la casilla 2 y avanzando 2 casillas por movimiento en ciclo de 6: movimiento 1 llega a 4, movimiento 2 a 6, movimiento 3 a 2 y movimiento 4 termina en la casilla 4."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una aguja apunta al Norte en la Figura 1 y en cada figura siguiente gira 90° en sentido antihorario. ¿Hacia dónde apuntará en la Figura 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Norte"
+        },
+        {
+          "id": "B",
+          "text": "Este"
+        },
+        {
+          "id": "C",
+          "text": "Sur"
+        },
+        {
+          "id": "D",
+          "text": "Oeste"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En sentido antihorario cada 4 figuras se repite el ciclo: 1-Norte, 2-Oeste, 3-Sur, 4-Este. Al dividir 15 entre 4 el residuo es 3, por lo que en la Figura 15 apunta al Sur."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué número falta en el siguiente patrón multiplicativo decreciente: 2430, 810, 270, ___, 30?",
+      "options": [
+        {
+          "id": "A",
+          "text": "135"
+        },
+        {
+          "id": "B",
+          "text": "90"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cada término se obtiene dividiendo el anterior entre 3 (2430 ÷ 3 = 810; 810 ÷ 3 = 270). Al dividir 270 entre 3 obtenemos 90, y luego 90 ÷ 3 = 30."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si una secuencia numérica empieza con los términos 3 y 6, podemos asegurar con certeza que su regla de formación es multiplicar por 2.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Solo con dos términos no basta: tanto un patrón aditivo (+3: 3, 6, 9, 12...) como uno multiplicativo (×2: 3, 6, 12, 24...) comienzan con 3 y 6. Se debe comprobar al menos el tercer término."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Diego inicia un ahorro con S/ 6 el primer mes y cada mes ahorra el triple de lo que ahorró el mes anterior. ¿Cuánto dinero tendrá acumulado en total al finalizar los 4 primeros meses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 162"
+        },
+        {
+          "id": "B",
+          "text": "S/ 180"
+        },
+        {
+          "id": "C",
+          "text": "S/ 240"
+        },
+        {
+          "id": "D",
+          "text": "S/ 486"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos el ahorro de cada mes multiplicando por 3: 6, 18, 54 y 162 soles. Al sumar los cuatro meses obtenemos un total acumulado de 6 + 18 + 54 + 162 = S/ 240."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Sofía tiene S/ 20 en su alcancía el primer día. Cada día siguiente duplica lo que tenía el día anterior y además agrega S/ 5. ¿Cuánto dinero tendrá el cuarto día?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 95"
+        },
+        {
+          "id": "B",
+          "text": "S/ 165"
+        },
+        {
+          "id": "C",
+          "text": "S/ 195"
+        },
+        {
+          "id": "D",
+          "text": "S/ 205"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicamos la regla recursiva paso a paso desde S/ 20: día 2 = 2(20) + 5 = S/ 45; día 3 = 2(45) + 5 = S/ 95; día 4 = 2(95) + 5 = S/ 195."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

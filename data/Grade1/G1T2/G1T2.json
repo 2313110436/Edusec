@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T2",
+    "grade": 1,
+    "topic_number": 2,
+    "title": "Operaciones con números enteros en la recta numérica",
+    "description": "Aprendizaje de la adición, sustracción, multiplicación y división de números enteros mediante desplazamientos y saltos en la recta numérica.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la recta numérica, al sumar un número entero negativo, ¿hacia dónde se realiza el desplazamiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hacia la derecha"
+        },
+        {
+          "id": "B",
+          "text": "Hacia la izquierda"
+        },
+        {
+          "id": "C",
+          "text": "Permanece siempre en el origen"
+        },
+        {
+          "id": "D",
+          "text": "Alterna entre derecha e izquierda"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la recta numérica, sumar un número entero positivo implica avanzar hacia la derecha, mientras que sumar un número entero negativo implica retroceder hacia la izquierda."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al multiplicar dos números enteros negativos, como (-3) × (-2), el resultado siempre es negativo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El primer signo negativo invierte la dirección de los saltos hacia la izquierda, por lo que terminan avanzando hacia la derecha desde el cero. Así, (-) × (-) = (+) y (-3) × (-2) = +6."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si te ubicas en -4 en la recta numérica y resuelves (-4) + (+6), ¿a qué número llegas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-10"
+        },
+        {
+          "id": "B",
+          "text": "-2"
+        },
+        {
+          "id": "C",
+          "text": "+2"
+        },
+        {
+          "id": "D",
+          "text": "+10"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Partimos desde -4 y avanzamos 6 unidades hacia la derecha: pasamos por -3, -2, -1, 0, +1 y llegamos a +2."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Cuál es el resultado de (-3) - (-4) al transformar la sustracción en una suma con el opuesto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-7"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "+1"
+        },
+        {
+          "id": "D",
+          "text": "+7"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Restar -4 equivale a sumar su opuesto (+4). Entonces (-3) - (-4) = (-3) + (+4), por lo que desde -3 avanzamos 4 unidades hacia la derecha y llegamos a +1."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En los números enteros, la división (-12) ÷ 0 da como resultado 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En los números enteros, la división entre cero no está definida, porque ningún número multiplicado por 0 da un número distinto de 0."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Calcula el producto (-5) × (-4) interpretando los saltos invertidos desde el cero en la recta numérica.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-20"
+        },
+        {
+          "id": "B",
+          "text": "-9"
+        },
+        {
+          "id": "C",
+          "text": "+9"
+        },
+        {
+          "id": "D",
+          "text": "+20"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "El segundo factor (-4) indica saltos de 4 unidades hacia la izquierda, y el signo negativo de -5 invierte la dirección de los 5 saltos hacia la derecha desde 0, llegando a +20."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En la recta numérica, ¿cuántos saltos de -2 (2 unidades hacia la izquierda) se necesitan para llegar desde 0 hasta -10, es decir, cuánto es (-10) ÷ (-2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-8"
+        },
+        {
+          "id": "B",
+          "text": "-5"
+        },
+        {
+          "id": "C",
+          "text": "+5"
+        },
+        {
+          "id": "D",
+          "text": "+8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Desde 0 hasta -10 se necesitan 5 saltos de 2 unidades hacia la izquierda en la misma dirección. Como dividendo y divisor tienen el mismo signo, (-10) ÷ (-2) = +5."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un buzo desciende de manera constante hasta alcanzar una profundidad de -24 metros en 4 minutos. ¿Qué operación y resultado indican cuántos metros desciende cada minuto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-24) ÷ (+4) = -6 metros por minuto"
+        },
+        {
+          "id": "B",
+          "text": "(-24) ÷ (+4) = +6 metros por minuto"
+        },
+        {
+          "id": "C",
+          "text": "(-24) + (+4) = -20 metros por minuto"
+        },
+        {
+          "id": "D",
+          "text": "(+24) ÷ (+4) = +6 metros por minuto"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dividimos el desplazamiento total (-24) entre los +4 minutos. Como tienen signos diferentes, el cociente es negativo: (-24) ÷ (+4) = -6 metros por minuto."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al sumar (-3) + (-2) el resultado es -5, mientras que al multiplicar (-3) × (-2) el resultado es +6.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En la suma de dos enteros negativos los desplazamientos van hacia la izquierda y se conserva el signo (-5), mientras que en la multiplicación de dos negativos el producto siempre es positivo (+6)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Lucía tiene una deuda de S/ 18 (representada como -18) y la divide en 3 cuotas iguales. Si luego recibe un bono de S/ 10 (+10) y lo suma al valor entero de una cuota, ¿qué número entero obtiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-16"
+        },
+        {
+          "id": "B",
+          "text": "-4"
+        },
+        {
+          "id": "C",
+          "text": "+4"
+        },
+        {
+          "id": "D",
+          "text": "+16"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero dividimos la deuda entre las 3 cuotas: (-18) ÷ (+3) = -6 soles por cuota. Luego, en la recta numérica avanzamos 10 unidades hacia la derecha desde -6: (-6) + (+10) = +4."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

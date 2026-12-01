@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T6",
+    "grade": 4,
+    "topic_number": 6,
+    "title": "Progresión geométrica (P. G.)",
+    "description": "Cálculo de la suma de términos finitos e infinitos en una progresión geométrica y análisis de convergencia.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la progresión geométrica 3; 6; 12; 24; ..., ¿cuál es el quinto término (a₅)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El primer término es a₁ = 3 y la razón es r = 6/3 = 2. Aplicando a₅ = 3 · 2⁴ = 3 · 16 = 48."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Si la razón geométrica de una progresión es r = 1, la suma de sus n primeros términos se calcula con Sₙ = n · a₁.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando r = 1, todos los términos son iguales a a₁. Como no se puede dividir entre 1 - 1 = 0, la suma de n términos es Sₙ = n · a₁."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué condición debe cumplir la razón r para que una progresión geométrica infinita tenga suma finita (converja)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "r > 1"
+        },
+        {
+          "id": "B",
+          "text": "|r| ≥ 1"
+        },
+        {
+          "id": "C",
+          "text": "|r| < 1 (es decir, -1 < r < 1)"
+        },
+        {
+          "id": "D",
+          "text": "r ≠ 0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La suma infinita solo converge cuando |r| < 1 (-1 < r < 1), ya que en ese caso rⁿ se acerca a cero cuando n crece indefinidamente."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Toda progresión geométrica infinita tiene una suma finita que se puede calcular con S = a₁ / (1 - r).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso: si |r| ≥ 1 (por ejemplo, r = 2 o r = -1), los términos no tienden a cero y la serie diverge, por lo que la fórmula no es válida."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Luis ahorra S/ 10 la primera semana y cada semana duplica lo ahorrado la semana anterior (r = 2). ¿Cuánto habrá ahorrado en total al finalizar 7 semanas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 640"
+        },
+        {
+          "id": "B",
+          "text": "S/ 1270"
+        },
+        {
+          "id": "C",
+          "text": "S/ 1280"
+        },
+        {
+          "id": "D",
+          "text": "S/ 2550"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con a₁ = 10, r = 2 y n = 7, aplicamos S₇ = 10 · (2⁷ - 1) / (2 - 1) = 10 · (128 - 1) = S/ 1270."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En una P. G., el primer término es a₁ = 2, la razón es r = 3 y el último término considerado es aₙ = 486. ¿Cuál es la suma de los términos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "728"
+        },
+        {
+          "id": "B",
+          "text": "729"
+        },
+        {
+          "id": "C",
+          "text": "1456"
+        },
+        {
+          "id": "D",
+          "text": "488"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Usando Sₙ = (aₙ · r - a₁) / (r - 1), obtenemos (486 · 3 - 2) / (3 - 1) = (1458 - 2) / 2 = 1456 / 2 = 728."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Calcula la suma infinita de la progresión geométrica cuyo primer término es a₁ = 5 y su razón es r = -0,5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "10/3"
+        },
+        {
+          "id": "C",
+          "text": "-10/3"
+        },
+        {
+          "id": "D",
+          "text": "2,5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como |-0,5| < 1, la suma converge: S = 5 / (1 - (-0,5)) = 5 / 1,5 = 10/3."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para calcular Sₙ con r ≠ 1, la expresión a₁ · (rⁿ - 1) / (1 - r) da el mismo resultado que a₁ · (1 - rⁿ) / (1 - r).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso: invertir el orden de la resta solo en el numerador cambia el signo del resultado. Las formas válidas son (1 - rⁿ)/(1 - r) o (rⁿ - 1)/(r - 1)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Calcula la suma de los 6 primeros términos de la progresión geométrica alternante: 64; -32; 16; -8; ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "126"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "-42"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Tenemos a₁ = 64, r = -1/2 y n = 6. Aplicando S₆ = 64 · (1 - (-1/2)⁶) / (1 - (-1/2)) = 64 · (63/64) / (3/2) = 63 · 2/3 = 42."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Se deja caer una pelota desde 18 m de altura y en cada rebote alcanza 2/3 de la altura anterior. ¿Qué distancia vertical total recorre hasta quedar en reposo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "54 m"
+        },
+        {
+          "id": "B",
+          "text": "72 m"
+        },
+        {
+          "id": "C",
+          "text": "90 m"
+        },
+        {
+          "id": "D",
+          "text": "108 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La distancia total es D = 18 + 2 · (12 + 8 + ...). La suma infinita de los rebotes es S = 12 / (1 - 2/3) = 36 m, por lo que D = 18 + 2(36) = 90 m."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

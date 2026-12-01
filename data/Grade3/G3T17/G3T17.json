@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T17",
+    "grade": 3,
+    "topic_number": 17,
+    "title": "Formas tridimensionales",
+    "description": "Propiedades métricas de prismas rectos regulares e irregulares, proyección ortogonal sobre planos y vistas ortogonales principales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un prisma recto tiene una base pentagonal (5 lados). ¿Cuántas aristas y vértices tiene en total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 aristas y 15 vértices"
+        },
+        {
+          "id": "B",
+          "text": "15 aristas y 10 vértices"
+        },
+        {
+          "id": "C",
+          "text": "12 aristas y 10 vértices"
+        },
+        {
+          "id": "D",
+          "text": "15 aristas y 7 vértices"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En un prisma cuya base tiene n = 5 lados, el número de aristas totales es A = 3n = 15 y el número de vértices es V = 2n = 10."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Un prisma recto cuya base es un rectángulo de 8 cm de largo por 5 cm de ancho se clasifica como un prisma recto regular.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para que un prisma recto sea regular, su base debe ser un polígono regular (todos sus lados y ángulos iguales). Un rectángulo de 8 cm por 5 cm es un polígono irregular, por lo que el prisma es irregular."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué dos dimensiones de un sólido tridimensional se observan en su vista superior (o planta)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Largo y alto"
+        },
+        {
+          "id": "B",
+          "text": "Profundidad y alto"
+        },
+        {
+          "id": "C",
+          "text": "Largo y profundidad"
+        },
+        {
+          "id": "D",
+          "text": "Alto y diagonal"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al observar el sólido exactamente desde arriba (vista superior o planta), las dos dimensiones visibles son el largo (ancho frontal) y la profundidad."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La longitud de la proyección ortogonal de un segmento sobre un plano nunca es mayor que la longitud real del segmento.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como L' = L · cos θ y cos θ ≤ 1 para cualquier ángulo, siempre se cumple que 0 ≤ L' ≤ L."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un prisma recto cuadrangular regular tiene una arista básica de 7 cm y una altura de 12 cm. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "336 cm²"
+        },
+        {
+          "id": "B",
+          "text": "385 cm²"
+        },
+        {
+          "id": "C",
+          "text": "434 cm²"
+        },
+        {
+          "id": "D",
+          "text": "588 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El perímetro de la base cuadrada es P_b = 4 × 7 = 28 cm, por lo que el área lateral es A_L = 28 × 12 = 336 cm². Cada base mide A_b = 7² = 49 cm². Así, A_T = 336 + 2(49) = 434 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un segmento MN de 10 m tiene su extremo M a 3 m sobre el suelo horizontal y su extremo N a 9 m sobre el suelo. ¿Cuánto mide su proyección ortogonal sobre el suelo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 m"
+        },
+        {
+          "id": "B",
+          "text": "8 m"
+        },
+        {
+          "id": "C",
+          "text": "12 m"
+        },
+        {
+          "id": "D",
+          "text": "4 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La diferencia vertical de alturas es |9 - 3| = 6 m. Aplicando el teorema de Pitágoras: 10² = (L')² + 6², entonces (L')² = 100 - 36 = 64 y L' = 8 m."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una placa rectangular de 20 cm de largo y 12 cm de ancho está apoyada por uno de sus lados de 20 cm sobre un plano horizontal, formando un ángulo diedro de 60° con dicho plano. ¿Cuál es el área de su proyección ortogonal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 cm²"
+        },
+        {
+          "id": "B",
+          "text": "120 cm²"
+        },
+        {
+          "id": "C",
+          "text": "240 cm²"
+        },
+        {
+          "id": "D",
+          "text": "120√3 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área real de la placa es A = 20 × 12 = 240 cm². Como forma un ángulo diedro de 60° con el plano, el área proyectada es A' = A · cos 60° = 240 × (1/2) = 120 cm²."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En las vistas ortogonales de un sólido, la vista frontal y la vista superior comparten exactamente la misma medida de largo, y las aristas ocultas se representan con líneas discontinuas.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por alineación entre vistas, la vista frontal (largo y alto) y la vista superior (largo y profundidad) tienen exactamente el mismo largo; además, las aristas o huecos ocultos se dibujan con líneas discontinuas (punteadas)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un prisma recto irregular tiene por base un triángulo rectángulo de lados 5 cm, 12 cm y 13 cm. Si el área lateral del prisma es 300 cm², ¿cuál es su volumen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "150 cm³"
+        },
+        {
+          "id": "B",
+          "text": "300 cm³"
+        },
+        {
+          "id": "C",
+          "text": "360 cm³"
+        },
+        {
+          "id": "D",
+          "text": "600 cm³"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro de la base es P_b = 5 + 12 + 13 = 30 cm. Como A_L = P_b × h = 300 cm², la altura es h = 300 / 30 = 10 cm. El área de la base triangular rectángula es A_b = (5 × 12) / 2 = 30 cm², por lo que V = 30 × 10 = 300 cm³."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Una estructura está formada por 5 cubos de 3 cm de arista: 3 cubos alineados en la base (de izquierda a derecha), 1 cubo encima del primero de la izquierda y 1 cubo encima del tercero de la derecha. ¿Cuáles son las áreas de sus vistas frontal, superior y lateral derecha, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 cm², 27 cm² y 18 cm²"
+        },
+        {
+          "id": "B",
+          "text": "45 cm², 45 cm² y 18 cm²"
+        },
+        {
+          "id": "C",
+          "text": "36 cm², 27 cm² y 18 cm²"
+        },
+        {
+          "id": "D",
+          "text": "45 cm², 27 cm² y 27 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cada cara de un cubo mide 3² = 9 cm². En la vista frontal se observan 5 cuadrados visibles (5 × 9 = 45 cm²); en la vista superior se observa una fila de 3 cuadrados (3 × 9 = 27 cm²); y en la vista lateral derecha se observa una columna de 2 cuadrados (2 × 9 = 18 cm²)."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

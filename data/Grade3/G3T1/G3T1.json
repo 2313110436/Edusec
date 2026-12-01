@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T1",
+    "grade": 3,
+    "topic_number": 1,
+    "title": "Números racionales (ℚ)",
+    "description": "Comprensión de los números racionales, clasificación de expresiones decimales, fracción generatriz, orden en la recta numérica y propiedad de densidad.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones NO representa un número racional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-3/1"
+        },
+        {
+          "id": "B",
+          "text": "0/5"
+        },
+        {
+          "id": "C",
+          "text": "7/0"
+        },
+        {
+          "id": "D",
+          "text": "0,75"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un número racional se define como a/b con a y b enteros y b ≠ 0. La división entre cero no está definida, por eso 7/0 no pertenece a ℚ."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Todo número entero pertenece también al conjunto de los números racionales (ℚ).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Se cumple la cadena de inclusiones ℕ ⊂ ℤ ⊂ ℚ, porque cualquier número entero a puede escribirse como la fracción a/1."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Sin realizar la división, ¿qué tipo de expresión decimal genera la fracción 6/15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decimal exacto"
+        },
+        {
+          "id": "B",
+          "text": "Decimal periódico puro"
+        },
+        {
+          "id": "C",
+          "text": "Decimal periódico mixto"
+        },
+        {
+          "id": "D",
+          "text": "Número entero"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero simplificamos la fracción: 6/15 = 2/5. Como el denominador irreducible solo tiene al factor primo 5, genera un decimal exacto (0,4)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál de las siguientes fracciones irreducibles origina una expresión decimal periódica mixta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/20"
+        },
+        {
+          "id": "B",
+          "text": "5/11"
+        },
+        {
+          "id": "C",
+          "text": "7/12"
+        },
+        {
+          "id": "D",
+          "text": "9/8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En 7/12, el denominador es 12 = 2² × 3, que combina el factor 2 con el primo 3. Por ello origina el decimal periódico mixto 0,58333... (anteperíodo 58 y período 3)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es la fracción generatriz irreducible del número decimal exacto 0,45?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45/99"
+        },
+        {
+          "id": "B",
+          "text": "9/20"
+        },
+        {
+          "id": "C",
+          "text": "5/11"
+        },
+        {
+          "id": "D",
+          "text": "9/25"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 0,45 tiene dos cifras decimales exactas, colocamos 45/100 y simplificamos dividiendo entre 5 para obtener la fracción irreducible 9/20."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Halla la fracción generatriz irreducible de 2,444... (parte entera 2 y período 4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "24/9"
+        },
+        {
+          "id": "B",
+          "text": "22/10"
+        },
+        {
+          "id": "C",
+          "text": "22/9"
+        },
+        {
+          "id": "D",
+          "text": "11/5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para un decimal periódico puro restamos la parte entera al número hasta el primer período y dividimos entre tantos 9 como cifras tenga el período: (24 - 2)/9 = 22/9."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En la recta numérica, -3/4 es menor que -5/6 porque está más cerca de cero.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Entre dos números racionales negativos es mayor el que está más cerca de cero (a la derecha en la recta). Usando producto cruzado: (-3) × 6 = -18 > 4 × (-5) = -20, por lo que -3/4 > -5/6."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "¿Cuál es la fracción generatriz irreducible de 1,24545... (anteperíodo 2 y período 45)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1233/900"
+        },
+        {
+          "id": "B",
+          "text": "137/110"
+        },
+        {
+          "id": "C",
+          "text": "1243/990"
+        },
+        {
+          "id": "D",
+          "text": "415/333"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Restamos la parte entera y el anteperíodo (12) al número hasta el primer período (1245), sobre dos 9 (por el período 45) y un 0 (por el anteperíodo 2): (1245 - 12)/990 = 1233/990 = 137/110."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Por la propiedad de densidad de ℚ, entre dos números racionales distintos siempre existen infinitos números racionales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El conjunto ℚ es denso: entre dos números racionales distintos siempre se puede encontrar otro racional (por ejemplo, con la semisuma (a + b)/2) y, en realidad, existen infinitos."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Calcula el valor exacto de E = 0,333... (período 3) + 0,2666... (anteperíodo 2 y período 6) - 0,25 usando sus fracciones generatrices.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/20"
+        },
+        {
+          "id": "B",
+          "text": "11/30"
+        },
+        {
+          "id": "C",
+          "text": "3/10"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Hallamos cada fracción generatriz: 0,333... = 1/3, 0,2666... = (26 - 2)/90 = 4/15 y 0,25 = 1/4. Con denominador común 60: 20/60 + 16/60 - 15/60 = 21/60 = 7/20."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

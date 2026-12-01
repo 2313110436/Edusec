@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T16",
+    "grade": 1,
+    "topic_number": 16,
+    "title": "Resolución de problemas de inecuaciones de primer grado",
+    "description": "Resolución de problemas cotidianos y matemáticos sobre edades, dinero, movimiento, trabajo conjunto y comparación algebraica mediante inecuaciones de primer grado.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el planteamiento de una inecuación, ¿qué símbolo corresponde a la expresión \"tiene como máximo\" o \"a lo sumo\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": ">"
+        },
+        {
+          "id": "B",
+          "text": "<"
+        },
+        {
+          "id": "C",
+          "text": "≥"
+        },
+        {
+          "id": "D",
+          "text": "≤"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Las expresiones \"tiene como máximo\" o \"a lo sumo\" indican un límite superior incluido, por lo que se representan con el símbolo ≤."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un problema sobre edades indica \"dentro de 5 años\", se debe sumar 5 únicamente a la edad de la persona menor.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Cuando transcurren k años hacia el futuro o hacia el pasado, el cambio de tiempo afecta por igual a todas las personas involucradas en el problema."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al resolver un problema sobre cuántos cuadernos se pueden comprar con cierto presupuesto, se obtiene x ≤ 6,8. ¿Cuántos cuadernos como máximo se pueden comprar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 cuadernos"
+        },
+        {
+          "id": "B",
+          "text": "6 cuadernos"
+        },
+        {
+          "id": "C",
+          "text": "8 cuadernos"
+        },
+        {
+          "id": "D",
+          "text": "6,8 cuadernos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como los cuadernos son objetos indivisibles y x ≤ 6,8, solo se pueden comprar como máximo 6 cuadernos; comprar 7 excedería el presupuesto."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Andrea tiene 5 años más que su hermano Luis. Si dentro de 3 años la suma de sus edades será al menos 29 años, ¿cuál es la edad mínima entera que puede tener Luis hoy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 años"
+        },
+        {
+          "id": "B",
+          "text": "9 años"
+        },
+        {
+          "id": "C",
+          "text": "10 años"
+        },
+        {
+          "id": "D",
+          "text": "11 años"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Si Luis tiene x años, Andrea tiene x + 5. Dentro de 3 años sumarán (x + 3) + (x + 8) ≥ 29, es decir, 2x + 11 ≥ 29, de donde 2x ≥ 18 y x ≥ 9."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si una bomba A llena una cisterna en 4 horas y una bomba B la llena en 6 horas, entonces juntas tardarán 10 horas en llenarla porque se suman sus tiempos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En trabajo conjunto nunca se suman los tiempos totales; se suman las fracciones o tasas de avance por hora (1/4 + 1/6), por lo que juntas tardan menos tiempo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Jorge tiene S/ 40,00 para comprar una regla de S/ 6,00 y varios lápices de S/ 2,50 cada uno. ¿Cuántos lápices como máximo puede comprar sin pasarse de su dinero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 lápices"
+        },
+        {
+          "id": "B",
+          "text": "13 lápices"
+        },
+        {
+          "id": "C",
+          "text": "14 lápices"
+        },
+        {
+          "id": "D",
+          "text": "16 lápices"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos 2,5x + 6 ≤ 40, entonces 2,5x ≤ 34 y x ≤ 13,6. Como solo se compran lápices enteros, puede comprar como máximo 13 lápices."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Un bus avanza a una rapidez constante de 75 km/h y ya ha recorrido 40 km. Si su meta es completar al menos 265 km en total, ¿cuántas horas adicionales como mínimo debe seguir avanzando?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 horas"
+        },
+        {
+          "id": "B",
+          "text": "3 horas"
+        },
+        {
+          "id": "C",
+          "text": "4 horas"
+        },
+        {
+          "id": "D",
+          "text": "5 horas"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La distancia total es 40 + 75t ≥ 265. Al resolver: 75t ≥ 225, por lo que t ≥ 3. Debe avanzar como mínimo 3 horas adicionales."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un artesano vende pulseras a S/ 12,00 cada una. Si tiene un gasto fijo de S/ 30,00 por el alquiler de su mesa y S/ 4,50 en materiales por cada pulsera, ¿cuántas pulseras como mínimo debe vender para obtener una ganancia de al menos S/ 90,00?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 pulseras"
+        },
+        {
+          "id": "B",
+          "text": "15 pulseras"
+        },
+        {
+          "id": "C",
+          "text": "16 pulseras"
+        },
+        {
+          "id": "D",
+          "text": "17 pulseras"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La ganancia es 12x - (30 + 4,5x) = 7,5x - 30. Al plantear 7,5x - 30 ≥ 90, resulta 7,5x ≥ 120 y x ≥ 16. Debe vender como mínimo 16 pulseras."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si una impresora A imprime un lote de boletines en 6 horas y una impresora B imprime el mismo lote en 3 horas, juntas imprimen 1/2 del lote en 1 hora.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En 1 hora, la impresora A avanza 1/6 del lote y la impresora B avanza 1/3. Al sumar sus tasas: 1/6 + 1/3 = 3/6 = 1/2 del lote por hora."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un gimnasio cobra S/ 18,00 por cada clase suelta, o un plan mensual de S/ 60,00 fijos más S/ 6,00 por clase asistida. ¿Cuántas clases al mes como mínimo debe tomar una persona para que el plan mensual resulte más económico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 clases"
+        },
+        {
+          "id": "B",
+          "text": "6 clases"
+        },
+        {
+          "id": "C",
+          "text": "7 clases"
+        },
+        {
+          "id": "D",
+          "text": "10 clases"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos 60 + 6x < 18x, de donde 60 < 12x y x > 5. Con 5 clases ambos planes cuestan igual (S/ 90), por lo que a partir de 6 clases el plan mensual es más económico."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

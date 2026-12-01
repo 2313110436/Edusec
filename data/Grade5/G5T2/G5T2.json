@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T2",
+    "grade": 5,
+    "topic_number": 2,
+    "title": "Números reales y operaciones",
+    "description": "Comprensión de intervalos en los números reales, sus representaciones simbólica, conjuntista y gráfica, y operaciones de unión, intersección, diferencia, complemento y diferencia simétrica.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la representación simbólica del intervalo {x ∈ ℝ ; -3/2 ≤ x < √5}?",
+      "options": [
+        {
+          "id": "A",
+          "text": "]-3/2; √5["
+        },
+        {
+          "id": "B",
+          "text": "[-3/2; √5["
+        },
+        {
+          "id": "C",
+          "text": "[-3/2; √5]"
+        },
+        {
+          "id": "D",
+          "text": "]-3/2; √5]"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como -3/2 tiene el signo ≤, el extremo está incluido (cerrado, [). Como √5 tiene el signo <, el extremo está excluido (abierto, [). El resultado es [-3/2; √5[."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En el intervalo abierto ]0; 1[, el número más pequeño que existe es 0,01.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Por la densidad de los números reales, entre 0 y cualquier número positivo del intervalo siempre existen infinitos números menores (como 0,001 o 0,0001), por lo que no existe un elemento mínimo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la recta numérica real, ¿cómo se representa gráficamente el intervalo ]-∞; 4,5]?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semirrecta desde -∞ hasta 4,5 con punto relleno (•) en 4,5"
+        },
+        {
+          "id": "B",
+          "text": "Semirrecta desde -∞ hasta 4,5 con círculo vacío (◦) en 4,5"
+        },
+        {
+          "id": "C",
+          "text": "Semirrecta desde 4,5 hacia +∞ con punto relleno (•) en 4,5"
+        },
+        {
+          "id": "D",
+          "text": "Segmento entre 0 y 4,5 con punto relleno (•) en ambos extremos"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El intervalo ]-∞; 4,5] equivale a {x ∈ ℝ ; x ≤ 4,5}, que es una semirrecta desde -∞ hasta 4,5 con punto relleno (•) en 4,5 porque el extremo está cerrado."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Los símbolos -∞ y +∞ siempre llevan corchete abierto en la representación simbólica de un intervalo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El infinito no es un número real y nunca se alcanza, por lo que -∞ y +∞ siempre llevan corchete abierto (]-∞ o +∞[)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En Paucartambo, la temperatura en invierno es I = ]14; 18] °C y en verano es V = [16; 20[ °C. ¿Qué intervalo representa las temperaturas que se repiten en ambas estaciones (I ∩ V)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "]14; 20["
+        },
+        {
+          "id": "B",
+          "text": "]16; 18["
+        },
+        {
+          "id": "C",
+          "text": "[16; 18]"
+        },
+        {
+          "id": "D",
+          "text": "[16; 18["
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La intersección I ∩ V = ]14; 18] ∩ [16; 20[ incluye los valores comunes a ambos intervalos. Como 16 y 18 pertenecen tanto a I como a V, ambos extremos quedan cerrados: [16; 18]."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Dados los intervalos A = [-5; 3] y B = ]-2; 4[, ¿cuál es el resultado de la diferencia A - B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "[-5; -2["
+        },
+        {
+          "id": "B",
+          "text": "[-5; -2]"
+        },
+        {
+          "id": "C",
+          "text": "]3; 4["
+        },
+        {
+          "id": "D",
+          "text": "[3; 4["
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Partimos de A = [-5; 3] y quitamos B = ]-2; 4[. Como -2 ∈ A y -2 ∉ B (porque B es abierto en -2), el -2 no se quita y permanece cerrado: A - B = [-5; -2]."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En el conjunto de los números reales ℝ, ¿cuál es el complemento M' del intervalo M = [-3; 8[?",
+      "options": [
+        {
+          "id": "A",
+          "text": "]-∞; -3] ∪ ]8; +∞["
+        },
+        {
+          "id": "B",
+          "text": "]-∞; -3[ ∪ ]8; +∞["
+        },
+        {
+          "id": "C",
+          "text": "]-∞; -3[ ∪ [8; +∞["
+        },
+        {
+          "id": "D",
+          "text": "]-∞; -3] ∪ [8; +∞["
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al calcular el complemento M', se invierte el estado de los extremos reales: -3 estaba cerrado en M y pasa a abierto en M'; 8 estaba abierto en M y pasa a cerrado. Resulta ]-∞; -3[ ∪ [8; +∞[."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para números reales tales que a < b < d, se cumple siempre que [a; b[ ∪ ]b; d] = [a; d].",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Como el extremo b es abierto en ambos intervalos, no pertenece a ninguno de los dos ni a su unión. El resultado correcto es [a; d] - {b}."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Sean los intervalos M = [-6; 4[ y N = ]1; +∞[. ¿Cuál es el resultado de la diferencia simétrica M Δ N?",
+      "options": [
+        {
+          "id": "A",
+          "text": "[-6; 1[ ∪ ]4; +∞["
+        },
+        {
+          "id": "B",
+          "text": "[-6; 1] ∪ [4; +∞["
+        },
+        {
+          "id": "C",
+          "text": "[-6; 1] ∪ ]4; +∞["
+        },
+        {
+          "id": "D",
+          "text": "]1; 4["
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos M - N = [-6; 1] (el 1 pertenece a M y no a N, por lo que queda cerrado) y N - M = [4; +∞[ (el 4 pertenece a N y no a M, por lo que queda cerrado). Al unir ambas diferencias: M Δ N = [-6; 1] ∪ [4; +∞[."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Dados los intervalos A = ]-∞; 2], B = [-3; 7[ y C = ]0; +∞[, determina el conjunto resultante de (A ∩ B)' - C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "]-∞; -3["
+        },
+        {
+          "id": "B",
+          "text": "]-∞; -3]"
+        },
+        {
+          "id": "C",
+          "text": "]-∞; -3[ ∪ ]0; 2["
+        },
+        {
+          "id": "D",
+          "text": "]-∞; 0]"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero hallamos A ∩ B = [-3; 2]. Su complemento es (A ∩ B)' = ]-∞; -3[ ∪ ]2; +∞[. Al restar C = ]0; +∞[, el tramo ]2; +∞[ se elimina por completo y permanece ]-∞; -3[."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

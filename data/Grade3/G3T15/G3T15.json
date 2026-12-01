@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T15",
+    "grade": 3,
+    "topic_number": 15,
+    "title": "Formas bidimensionales",
+    "description": "Clasificación de triángulos y cuadriláteros, rectas y puntos notables, y criterios de congruencia y semejanza.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Con cuál de los siguientes grupos de medidas SÍ es posible construir un triángulo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 cm, 4 cm y 8 cm"
+        },
+        {
+          "id": "B",
+          "text": "5 cm, 7 cm y 13 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm, 8 cm y 10 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm, 5 cm y 9 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por la desigualdad triangular, la suma de dos lados debe ser estrictamente mayor que el tercer lado. Solo 6 + 8 > 10 (y 10 - 8 < 6) cumple la propiedad."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En todo rombo las diagonales tienen exactamente la misma longitud, al igual que en un rectángulo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En el rombo las diagonales son perpendiculares y se bisecan, pero no necesariamente tienen igual longitud; solo en el cuadrado cumplen ambas propiedades."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el punto notable donde se intersecan las tres bisectrices interiores de un triángulo y que es centro de la circunferencia inscrita?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Baricentro"
+        },
+        {
+          "id": "B",
+          "text": "Ortocentro"
+        },
+        {
+          "id": "C",
+          "text": "Incentro"
+        },
+        {
+          "id": "D",
+          "text": "Circuncentro"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El incentro es la intersección de las tres bisectrices interiores, equidista de los tres lados y es el centro de la circunferencia inscrita."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos triángulos tienen sus tres ángulos interiores respectivamente iguales (AAA), entonces necesariamente son congruentes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Tener los tres ángulos iguales garantiza semejanza (misma forma), pero no congruencia (mismo tamaño), ya que uno puede ser una ampliación o reducción del otro."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un triángulo isósceles, el ángulo desigual mide 50°. ¿Cuánto mide cada ángulo de la base y cómo se clasifica el triángulo según sus ángulos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "65°; acutángulo"
+        },
+        {
+          "id": "B",
+          "text": "65°; obtusángulo"
+        },
+        {
+          "id": "C",
+          "text": "50°; acutángulo"
+        },
+        {
+          "id": "D",
+          "text": "80°; rectángulo"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Si cada ángulo de la base mide x, entonces 2x + 50° = 180°, de donde 2x = 130° y x = 65°. Como 65°, 65° y 50° son menores de 90°, es acutángulo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un trapecio, la base mayor mide 34 cm y su mediana mide 25 cm. ¿Cuál es la longitud de la base menor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm"
+        },
+        {
+          "id": "B",
+          "text": "16 cm"
+        },
+        {
+          "id": "C",
+          "text": "20 cm"
+        },
+        {
+          "id": "D",
+          "text": "29,5 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La mediana del trapecio cumple m = (B + b) / 2. Reemplazando: 25 = (34 + b) / 2, entonces 50 = 34 + b, por lo que b = 16 cm."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un triángulo ABC, G es el baricentro y las medianas AM y BN miden 18 cm y 15 cm respectivamente. ¿Cuánto vale la suma AG + GN?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 cm"
+        },
+        {
+          "id": "B",
+          "text": "15 cm"
+        },
+        {
+          "id": "C",
+          "text": "17 cm"
+        },
+        {
+          "id": "D",
+          "text": "22 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El baricentro divide cada mediana en razón 2:1 desde el vértice: AG = (2/3) × 18 = 12 cm y GN = (1/3) × 15 = 5 cm. Luego, AG + GN = 12 + 5 = 17 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En todo triángulo rectángulo, el ortocentro coincide con el vértice del ángulo recto y el circuncentro coincide con el punto medio de la hipotenusa.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En un triángulo rectángulo, dos alturas coinciden con los catetos y se cortan en el vértice recto (ortocentro), mientras que el circuncentro se ubica en el punto medio de la hipotenusa."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Se tienen dos triángulos congruentes △MNP ≅ △XYZ. Si MN = 2a + 4, XY = 14, NP = 3b - 1 y YZ = 17, ¿cuál es el valor de a + b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por correspondencia de vértices, MN = XY (2a + 4 = 14, entonces a = 5) y NP = YZ (3b - 1 = 17, entonces b = 6). Por lo tanto, a + b = 5 + 6 = 11."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un jardín triangular PQR, el lado QR mide 20 m. Se instala una cerca ST paralela a QR (S en PQ y T en PR) con PS = 6 m y SQ = 4 m. Si cada metro cuesta S/ 30, ¿cuánto costará la cerca ST?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 240"
+        },
+        {
+          "id": "B",
+          "text": "S/ 300"
+        },
+        {
+          "id": "C",
+          "text": "S/ 360"
+        },
+        {
+          "id": "D",
+          "text": "S/ 450"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como ST es paralela a QR, △PST ~ △PQR por el criterio AA. Con PQ = 6 + 4 = 10 m, se cumple 6/10 = ST/20, de donde ST = 12 m. El costo total es 12 × 30 = S/ 360."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

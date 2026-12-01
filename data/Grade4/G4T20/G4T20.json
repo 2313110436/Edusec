@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T20",
+    "grade": 4,
+    "topic_number": 20,
+    "title": "Organización y representación de datos",
+    "description": "Organización de datos en tablas de frecuencias agrupadas y no agrupadas, y representación mediante histogramas y polígonos de frecuencias.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿En qué caso es más recomendable utilizar una tabla de frecuencias para datos no agrupados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Para variables cuantitativas discretas con pocos valores distintos"
+        },
+        {
+          "id": "B",
+          "text": "Para variables cuantitativas continuas con muchos decimales distintos"
+        },
+        {
+          "id": "C",
+          "text": "Cuando la muestra supera los 100 valores diferentes"
+        },
+        {
+          "id": "D",
+          "text": "Únicamente cuando se necesita calcular la marca de clase"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Las tablas para datos no agrupados se utilizan principalmente con variables cuantitativas discretas que presentan pocos valores distintos (por ejemplo, de 3 a 10 valores)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Si un dato coincide exactamente con la frontera entre los intervalos [20; 22[ y [22; 24[, dicho dato se cuenta en el primer intervalo [20; 22[.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El intervalo [20; 22[ es semiabierto por la derecha y excluye al 22. El valor 22 pertenece al segundo intervalo [22; 24[, donde aparece con límite inferior cerrado."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si los montos de 50 boletas de venta variaron desde S/ 12,50 hasta S/ 47,50, ¿cuánto vale el rango (R)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 25,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 35,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 40,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 60,00"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El rango es la diferencia entre el valor máximo y el valor mínimo: R = 47,50 - 12,50 = 35,00 soles."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una encuesta a 25 estudiantes sobre su gasto diario en refrigerio, 5 gastan S/ 4 y 9 gastan S/ 5. ¿Qué porcentaje gasta como máximo S/ 5 al día?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36%"
+        },
+        {
+          "id": "B",
+          "text": "44%"
+        },
+        {
+          "id": "C",
+          "text": "56%"
+        },
+        {
+          "id": "D",
+          "text": "64%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Quienes gastan como máximo S/ 5 suman F₂ = 5 + 9 = 14 estudiantes. En porcentaje: (14 / 25) × 100% = 56%."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un histograma, los rectángulos van unidos sin espacios entre sí porque los intervalos de clase son consecutivos en una escala continua.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "A diferencia del gráfico de barras, el histograma representa intervalos consecutivos donde al terminar un intervalo empieza el siguiente, por lo que sus barras son contiguas."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Para 36 datos cuyo valor mínimo es 42 y el máximo es 90, si se usan k ≈ √n intervalos de igual amplitud, ¿cuál es la marca de clase del primer intervalo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "46"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos R = 90 - 42 = 48, k = √36 = 6 intervalos y amplitud A = 48 / 6 = 8. El primer intervalo es [42; 50[, cuya marca de clase es (42 + 50) / 2 = 46."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Se traza un polígono de frecuencias con 5 intervalos de amplitud A = 30, siendo la primera marca de clase x₁ = 95 y la última x₅ = 215. ¿Qué puntos cierran el polígono en el eje horizontal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(80; 0) y (230; 0)"
+        },
+        {
+          "id": "B",
+          "text": "(65; 0) y (245; 0)"
+        },
+        {
+          "id": "C",
+          "text": "(65; 1) y (245; 1)"
+        },
+        {
+          "id": "D",
+          "text": "(0; 65) y (0; 245)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Se agregan marcas de clase ficticias con frecuencia 0: x₀ = x₁ - A = 95 - 30 = 65 y x₆ = x₅ + A = 215 + 30 = 245, obteniendo (65; 0) y (245; 0)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para comparar en un mismo gráfico las notas de dos salones con distinta cantidad de estudiantes, conviene superponer polígonos de frecuencias usando la frecuencia relativa porcentual (hᵢ%).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Usar polígonos de frecuencias evita que las barras se tapen entre sí, y emplear hᵢ% permite comparar distribuciones con distinto total de datos en términos proporcionales."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una tabla de frecuencias agrupadas de 50 postulantes, la fila 1 tiene f₁ = 5, la fila 2 tiene frecuencia acumulada F₂ = 15, y la fila 3 tiene frecuencia relativa h₃ = 0,40. ¿Cuál es la frecuencia acumulada F₃?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos f₃ = h₃ × n = 0,40 × 50 = 20. Luego sumamos progresivamente: F₃ = F₂ + f₃ = 15 + 20 = 35."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un polígono de frecuencias cerrado tiene vértices (12; 0), (18; 4), (24; 9), (30; 15), (36; 8), (42; 4) y (48; 0). ¿Cuál es el área total encerrada por el polígono?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "288"
+        },
+        {
+          "id": "D",
+          "text": "320"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La amplitud constante es A = 18 - 12 = 6 y el total de datos es n = 4 + 9 + 15 + 8 + 4 = 40. El área del polígono cerrado coincide con la del histograma: Área = A × n = 6 × 40 = 240."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

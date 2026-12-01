@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T6",
+    "grade": 5,
+    "topic_number": 6,
+    "title": "Progresión geométrica (P. G.)",
+    "description": "Identificación de progresiones geométricas, término general, interpolación de medios geométricos, suma finita y suma de series geométricas infinitas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la progresión geométrica 54, 18, 6, 2, ..., ¿cuál es su razón geométrica (r)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "-1/3"
+        },
+        {
+          "id": "D",
+          "text": "-3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La razón geométrica se calcula dividiendo un término entre el anterior: r = 18 / 54 = 1/3."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una progresión geométrica con primer término positivo y razón r = -3 se clasifica como alternada u oscilante.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando la razón es negativa (r < 0), los términos cambian de signo alternadamente, por lo que la P. G. es alternada u oscilante."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En una progresión geométrica cuyo primer término es a₁ = 4 y su razón es r = 3, ¿cuál es el quinto término (a₅)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "108"
+        },
+        {
+          "id": "B",
+          "text": "324"
+        },
+        {
+          "id": "C",
+          "text": "972"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula del término general aₙ = a₁ · rⁿ⁻¹. Para n = 5: a₅ = 4 · 3⁵⁻¹ = 4 · 3⁴ = 4 · 81 = 324."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula el sexto término (a₆) de la progresión geométrica: 243, -81, 27, -9, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "-3"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La razón es r = -81 / 243 = -1/3. Entonces a₆ = 243 · (-1/3)⁵ = 243 · (-1/243) = -1."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La progresión geométrica infinita 3, -3, 3, -3, ... converge a una suma finita porque su razón es r = -1.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Una progresión geométrica infinita solo converge cuando |r| < 1 (es decir, -1 < r < 1). Con r = -1, la suma oscila entre 3 y 0 y no converge."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una progresión geométrica de términos positivos, el segundo término es a₂ = 6 y el quinto término es a₅ = 162. ¿Cuál es el primer término (a₁)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "1/2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Usando a₅ = a₂ · r⁵⁻², tenemos 162 = 6 · r³, de donde r³ = 27 y r = 3. Luego, a₁ = a₂ / r = 6 / 3 = 2."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Calcula la suma de los 5 primeros términos (S₅) de la progresión geométrica: 81, 27, 9, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "121"
+        },
+        {
+          "id": "C",
+          "text": "121,5"
+        },
+        {
+          "id": "D",
+          "text": "118"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con a₁ = 81 y r = 27 / 81 = 1/3, aplicamos S₅ = 81 · (1 - (1/3)⁵) / (1 - 1/3) = 81 · (242/243) · (3/2) = 121."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si todos los términos de una progresión geométrica son iguales a 7 (r = 1), la suma de sus 8 primeros términos es S₈ = 56.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando r = 1, no se utiliza la fórmula con denominador (r - 1), sino Sₙ = n · a₁. Por ello, S₈ = 8 · 7 = 56."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Se deja caer una pelota desde 12 m de altura y en cada rebote alcanza 1/3 de la altura anterior. ¿Qué distancia vertical total recorre hasta detenerse teóricamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 m"
+        },
+        {
+          "id": "B",
+          "text": "24 m"
+        },
+        {
+          "id": "C",
+          "text": "30 m"
+        },
+        {
+          "id": "D",
+          "text": "36 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Tras la caída inicial de 12 m, cada rebote sube y baja la misma distancia: D = 12 + 2 · (4 + 4/3 + 4/9 + ...). La suma infinita es S∞ = 4 / (1 - 1/3) = 6 m, por lo que D = 12 + 2(6) = 24 m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una progresión geométrica de primer término a₁ = 3 y razón r = 2, la suma de sus n primeros términos es Sₙ = 381. ¿Cuántos términos (n) se han sumado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sustituimos en Sₙ = a₁(rⁿ - 1) / (r - 1): 381 = 3(2ⁿ - 1) / (2 - 1), luego 127 = 2ⁿ - 1, entonces 2ⁿ = 128 = 2⁷, por lo que n = 7."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

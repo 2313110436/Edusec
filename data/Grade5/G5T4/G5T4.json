@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T4",
+    "grade": 5,
+    "topic_number": 4,
+    "title": "Variación porcentual, intereses, amortización y términos financieros",
+    "description": "Cálculo e interpretación de variaciones porcentuales, interés simple y compuesto, amortización con cuota constante y términos financieros como inflación, IPC, IGV e ITF.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La producción diaria de leche de un establo pasó de 20 L a 25 L. ¿Cuál es su tasa de variación (TV)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,20"
+        },
+        {
+          "id": "B",
+          "text": "0,25"
+        },
+        {
+          "id": "C",
+          "text": "0,50"
+        },
+        {
+          "id": "D",
+          "text": "1,25"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos TV = (Vf - Vi) / Vi = (25 - 20) / 20 = 5 / 20 = 0,25."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un producto tiene un precio final de S/ 118 que ya incluye el IGV del 18 %, su valor de venta sin IGV se halla restándole el 18 % a S/ 118.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El precio con IGV equivale al 118 % del valor original. Para hallar el valor sin IGV se divide entre 1,18 (118 ÷ 1,18 = S/ 100), no se resta el 18 % del total."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Una laptop costaba S/ 2500 y ahora tiene un precio de oferta de S/ 2100. ¿Cuál es la variación porcentual de su precio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-16 %"
+        },
+        {
+          "id": "B",
+          "text": "-19 %"
+        },
+        {
+          "id": "C",
+          "text": "-20 %"
+        },
+        {
+          "id": "D",
+          "text": "+16 %"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La variación porcentual es ((2100 - 2500) / 2500) × 100 % = (-400 / 2500) × 100 % = -16 %, lo que indica una disminución del 16 %."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En operaciones financieras, ¿qué tasa trimestral equivale a una tasa del 16 % anual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 % trimestral"
+        },
+        {
+          "id": "B",
+          "text": "4 % trimestral"
+        },
+        {
+          "id": "C",
+          "text": "8 % trimestral"
+        },
+        {
+          "id": "D",
+          "text": "12 % trimestral"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como 1 año tiene 4 trimestres, dividimos la tasa anual entre 4: 16 % ÷ 4 = 4 % trimestral."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un año, el precio de un menú escolar subió de S/ 10 a S/ 12 y el de un pasaje interprovincial subió de S/ 40 a S/ 46. ¿Cuál tuvo mayor variación porcentual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El pasaje, porque aumentó S/ 6 frente a S/ 2 del menú"
+        },
+        {
+          "id": "B",
+          "text": "Ambos tuvieron la misma variación porcentual del 20 %"
+        },
+        {
+          "id": "C",
+          "text": "El menú, con 20 % frente a 15 % del pasaje"
+        },
+        {
+          "id": "D",
+          "text": "El pasaje, con 15 % frente a 12 % del menú"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para el menú: ((12 - 10) / 10) × 100 % = 20 %. Para el pasaje: ((46 - 40) / 40) × 100 % = 15 %. El menú tuvo mayor variación porcentual (20 % > 15 %)."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si se invierte un mismo capital a la misma tasa periódica, el interés compuesto supera al interés simple desde el primer periodo de capitalización.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En el primer periodo (t = 1), el interés simple y el interés compuesto generan exactamente el mismo interés y el mismo monto. La ventaja del interés compuesto aparece a partir del segundo periodo (t ≥ 2)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Se depositan S/ 3600 en una cuenta a interés simple con una tasa del 12 % anual durante 5 meses. ¿Cuál es el monto final acumulado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 3720"
+        },
+        {
+          "id": "B",
+          "text": "S/ 3780"
+        },
+        {
+          "id": "C",
+          "text": "S/ 3816"
+        },
+        {
+          "id": "D",
+          "text": "S/ 5760"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos la tasa anual a mensual: 12 % ÷ 12 = 1 % mensual (0,01). El interés es I = 3600 × 0,01 × 5 = S/ 180 y el monto final es M = 3600 + 180 = S/ 3780."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Se invierten S/ 5000 durante 2 años a una tasa del 10 % anual con capitalización anual. ¿Cuánto interés compuesto se generó al finalizar el plazo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 1000"
+        },
+        {
+          "id": "B",
+          "text": "S/ 1050"
+        },
+        {
+          "id": "C",
+          "text": "S/ 1100"
+        },
+        {
+          "id": "D",
+          "text": "S/ 6050"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos el monto compuesto: M = 5000 × (1 + 0,10)² = 5000 × 1,21 = S/ 6050. Luego, el interés ganado es I = 6050 - 5000 = S/ 1050."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "En el sistema de amortización con cuota constante, conforme avanzan los periodos del préstamo, el interés de cada cuota disminuye y la amortización de capital aumenta.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como el saldo pendiente se reduce en cada periodo, el interés (Saldo inicial × i) disminuye y, al ser la cuota R constante, la parte destinada a amortizar el capital (A = R - I) aumenta progresivamente."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Diego solicita un préstamo de S/ 4000 a 6 meses con cuotas mensuales constantes y una tasa del 2 % mensual. Sabiendo que (1,02)⁻⁶ ≈ 0,887971, ¿cuál es el valor aproximado de la cuota R y de la amortización del mes 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R = S/ 714,10 y amortización A₁ = S/ 634,10"
+        },
+        {
+          "id": "B",
+          "text": "R = S/ 714,10 y amortización A₁ = S/ 80,00"
+        },
+        {
+          "id": "C",
+          "text": "R = S/ 666,67 y amortización A₁ = S/ 586,67"
+        },
+        {
+          "id": "D",
+          "text": "R = S/ 746,67 y amortización A₁ = S/ 666,67"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos R = (4000 × 0,02) / (1 - 0,887971) = 80 / 0,112029 ≈ S/ 714,10. El interés del mes 1 es I₁ = 4000 × 0,02 = S/ 80,00, por lo que la amortización es A₁ = 714,10 - 80,00 = S/ 634,10."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

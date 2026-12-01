@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T7",
+    "grade": 2,
+    "topic_number": 7,
+    "title": "Impuesto general a las ventas (IGV) y variación porcentual",
+    "description": "Cálculo del IGV (18%) en precios y comprobantes de pago, así como aumentos, descuentos y variaciones porcentuales sucesivas.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el Perú, la tasa total del IGV es del 18%. Si el valor de venta (sin IGV) representa el 100%, ¿qué porcentaje del valor de venta representa el precio de venta total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "82%"
+        },
+        {
+          "id": "B",
+          "text": "100%"
+        },
+        {
+          "id": "C",
+          "text": "118%"
+        },
+        {
+          "id": "D",
+          "text": "18%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El precio de venta resulta de sumar el valor de venta (100%) más el IGV (18%), por lo que representa el 118% del valor de venta."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un escritorio tiene un valor de venta (sin IGV) de S/ 450. ¿Cuál es el monto correspondiente al IGV (18%)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 72"
+        },
+        {
+          "id": "B",
+          "text": "S/ 81"
+        },
+        {
+          "id": "C",
+          "text": "S/ 90"
+        },
+        {
+          "id": "D",
+          "text": "S/ 531"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El IGV es el 18% del valor de venta: 0,18 × 450 = S/ 81."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para quitar el IGV de un precio total que ya lo incluye, basta con calcular el 18% de ese precio total y restarlo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. El precio total con IGV equivale al 118% del valor original; para obtener el valor de venta sin IGV se debe dividir entre 1,18 y no restar el 18%."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Unos audífonos se venden en una tienda a S/ 236 con IGV incluido. ¿Cuál es su valor de venta sin IGV?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 193,52"
+        },
+        {
+          "id": "B",
+          "text": "S/ 200"
+        },
+        {
+          "id": "C",
+          "text": "S/ 218"
+        },
+        {
+          "id": "D",
+          "text": "S/ 180"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dividimos el precio de venta entre 1,18 para recuperar el valor de venta (100%): 236 / 1,18 = S/ 200."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El precio de un kilogramo de arroz pasó de S/ 4,00 a S/ 4,60. ¿Cuál fue la variación porcentual del precio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+15%"
+        },
+        {
+          "id": "B",
+          "text": "+13%"
+        },
+        {
+          "id": "C",
+          "text": "+60%"
+        },
+        {
+          "id": "D",
+          "text": "-15%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicamos la fórmula VP = ((4,60 - 4,00) / 4,00) × 100% = (0,60 / 4,00) × 100% = +15%."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al calcular la variación porcentual entre un valor inicial y un valor final, en el denominador siempre se coloca el valor inicial.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Es verdadero. La variación porcentual compara el cambio obtenido respecto al valor inicial: VP = ((Vf - Vi) / Vi) × 100%."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una bicicleta que costaba S/ 800 bajó a S/ 640 durante una liquidación. ¿Cuál fue la variación porcentual de su precio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-16%"
+        },
+        {
+          "id": "B",
+          "text": "-20%"
+        },
+        {
+          "id": "C",
+          "text": "-25%"
+        },
+        {
+          "id": "D",
+          "text": "+20%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos VP = ((640 - 800) / 800) × 100% = (-160 / 800) × 100% = -20%, es decir, disminuyó un 20%."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si el precio de un artículo sube primero un 20% y luego baja un 20% sobre el nuevo precio, el artículo vuelve exactamente a su precio inicial.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. Al bajar 20% sobre un monto mayor, la reducción en valor absoluto es más grande. Por ejemplo, S/ 100 sube a S/ 120 y luego baja a S/ 96 (-4%)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un parlante tiene un valor de venta (sin IGV) de S/ 250. La tienda otorga un descuento del 20% sobre el valor de venta antes de calcular el IGV del 18%. ¿Cuánto pagará finalmente el cliente con IGV incluido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 200"
+        },
+        {
+          "id": "B",
+          "text": "S/ 236"
+        },
+        {
+          "id": "C",
+          "text": "S/ 245"
+        },
+        {
+          "id": "D",
+          "text": "S/ 295"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero aplicamos el descuento del 20% al valor de venta: 250 × 0,80 = S/ 200. Luego agregamos el 18% de IGV: 200 × 1,18 = S/ 236."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un teléfono celular cuesta S/ 1200 y recibe dos descuentos sucesivos: primero del 15% y luego del 10%. ¿Cuál es su precio final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 900"
+        },
+        {
+          "id": "B",
+          "text": "S/ 918"
+        },
+        {
+          "id": "C",
+          "text": "S/ 930"
+        },
+        {
+          "id": "D",
+          "text": "S/ 1020"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Tras el primer descuento del 15%, el precio es 1200 × 0,85 = S/ 1020. Al aplicar el segundo descuento del 10% sobre S/ 1020, resulta 1020 × 0,90 = S/ 918."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T18",
+    "grade": 2,
+    "topic_number": 18,
+    "title": "Medidas de formas tridimensionales",
+    "description": "Cálculo de área lateral, área total y volumen de prismas rectos, pirámides regulares y cilindros rectos aplicados a situaciones reales.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si desplegamos las caras laterales de un prisma recto sobre una superficie plana, forman un rectángulo. ¿Cómo se calcula su área lateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perímetro de la base × altura"
+        },
+        {
+          "id": "B",
+          "text": "Área de la base × altura"
+        },
+        {
+          "id": "C",
+          "text": "Perímetro de la base + 2 × área de la base"
+        },
+        {
+          "id": "D",
+          "text": "(Perímetro de la base × altura) / 2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Al desplegar las caras laterales de un prisma recto se forma un rectángulo cuya base es el perímetro de la base (Pb) y cuya altura es h. Por eso, AL = Pb × h."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En un prisma recto, el área total se obtiene sumando el área lateral y el área de una sola de sus bases.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Todo prisma recto posee dos bases congruentes y paralelas, por lo que su área total es el área lateral más el doble del área de una base: AT = AL + 2Ab."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Una caja con forma de prisma rectangular mide 10 cm de largo, 4 cm de ancho y 5 cm de altura. ¿Cuál es su volumen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 cm³"
+        },
+        {
+          "id": "B",
+          "text": "140 cm³"
+        },
+        {
+          "id": "C",
+          "text": "200 cm³"
+        },
+        {
+          "id": "D",
+          "text": "400 cm³"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El volumen de un prisma rectangular es largo × ancho × altura: V = 10 × 4 × 5 = 200 cm³."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El volumen de una pirámide es la tercera parte del volumen de un prisma que tiene exactamente la misma base y la misma altura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Se necesitan exactamente 3 pirámides llenas para completar un prisma de igual base y altura, por lo que el volumen de la pirámide es V = (Ab × h) / 3."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Halla el área total de un prisma cuadrangular regular cuyo lado de la base mide 5 cm y cuya altura es 12 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "240 cm²"
+        },
+        {
+          "id": "B",
+          "text": "265 cm²"
+        },
+        {
+          "id": "C",
+          "text": "290 cm²"
+        },
+        {
+          "id": "D",
+          "text": "300 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El perímetro de la base cuadrada es 4 × 5 = 20 cm y su área es 5² = 25 cm². El área lateral es 20 × 12 = 240 cm² y el área total es 240 + 2 × 25 = 290 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un envase tiene forma de prisma triangular recto. Su base es un triángulo de 6 cm de base y 4 cm de altura, y la altura del prisma es 15 cm. ¿Cuál es su volumen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 cm³"
+        },
+        {
+          "id": "B",
+          "text": "180 cm³"
+        },
+        {
+          "id": "C",
+          "text": "360 cm³"
+        },
+        {
+          "id": "D",
+          "text": "60 cm³"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero calculamos el área de la base triangular: Ab = (6 × 4) / 2 = 12 cm². Luego multiplicamos por la altura del prisma: V = 12 × 15 = 180 cm³."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una pirámide cuadrangular regular tiene 6 cm de lado en la base y 8 cm de apotema de la pirámide. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "96 cm²"
+        },
+        {
+          "id": "B",
+          "text": "132 cm²"
+        },
+        {
+          "id": "C",
+          "text": "168 cm²"
+        },
+        {
+          "id": "D",
+          "text": "228 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro de la base es 4 × 6 = 24 cm y el área de la base es 6² = 36 cm². El área lateral es (24 × 8) / 2 = 96 cm². Como la pirámide tiene una sola base, AT = 96 + 36 = 132 cm²."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si un tanque cilíndrico de agua tiene un volumen de 4.71 m³, entonces su capacidad equivale a 471 L.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Como 1 m³ equivale a 1000 L, para convertir metros cúbicos a litros se multiplica por 1000: 4.71 × 1000 = 4710 L."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Una pirámide cuadrangular regular tiene 8 cm de lado en la base y 3 cm de altura perpendicular. ¿Cuál es su área total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80 cm²"
+        },
+        {
+          "id": "B",
+          "text": "112 cm²"
+        },
+        {
+          "id": "C",
+          "text": "144 cm²"
+        },
+        {
+          "id": "D",
+          "text": "208 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La apotema de la base es 8 / 2 = 4 cm. Por Pitágoras, la apotema de la pirámide es √(3² + 4²) = √25 = 5 cm. Luego Pb = 32 cm, AL = (32 × 5) / 2 = 80 cm², Ab = 8² = 64 cm² y AT = 80 + 64 = 144 cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una lata cilíndrica de conservas tiene 10 cm de diámetro y 14 cm de altura. Usando π ≈ 3.14, ¿cuál es su volumen aproximado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "219.8 cm³"
+        },
+        {
+          "id": "B",
+          "text": "439.6 cm³"
+        },
+        {
+          "id": "C",
+          "text": "1099 cm³"
+        },
+        {
+          "id": "D",
+          "text": "4396 cm³"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero hallamos el radio dividiendo el diámetro entre 2: r = 10 / 2 = 5 cm. Luego aplicamos V = π × r² × h ≈ 3.14 × 5² × 14 = 3.14 × 350 = 1099 cm³."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

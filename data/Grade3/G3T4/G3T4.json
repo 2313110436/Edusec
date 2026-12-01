@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T4",
+    "grade": 3,
+    "topic_number": 4,
+    "title": "Sistema Internacional de Unidades",
+    "description": "Conversión de unidades de masa mediante la escalera métrica y factores de conversión, y transformación de temperaturas y variaciones térmicas entre Celsius, Kelvin y Fahrenheit.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuáles son las unidades fundamentales del Sistema Internacional (SI) para la masa y la temperatura, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gramo (g) y grado Celsius (°C)"
+        },
+        {
+          "id": "B",
+          "text": "Kilogramo (kg) y kelvin (K)"
+        },
+        {
+          "id": "C",
+          "text": "Tonelada (t) y grado Fahrenheit (°F)"
+        },
+        {
+          "id": "D",
+          "text": "Kilogramo (kg) y grado Celsius (°C)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el Sistema Internacional de Unidades (SI), la unidad básica de masa es el kilogramo (kg) y la unidad básica de temperatura es el kelvin (K)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En el Sistema Internacional, la temperatura en la escala Kelvin se escribe con el símbolo de grado (°K) y admite valores negativos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La escala Kelvin es absoluta: su mínimo es el cero absoluto (0 K), no admite valores negativos y siempre se escribe únicamente K, sin el símbolo de grado (°)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al convertir 4.8 kg a gramos (g) usando la escalera métrica, ¿qué resultado se obtiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 g"
+        },
+        {
+          "id": "B",
+          "text": "480 g"
+        },
+        {
+          "id": "C",
+          "text": "4800 g"
+        },
+        {
+          "id": "D",
+          "text": "0.0048 g"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Desde kg hasta g bajamos 3 peldaños (kg → hg → dag → g), por lo que multiplicamos por 1000: 4.8 × 1000 = 4800 g."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para convertir una medida de masa de miligramos (mg) a gramos (g) en la escalera métrica, se debe dividir entre 1000.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Para pasar de mg a g subimos 3 peldaños (mg → cg → dg → g), por lo tanto se divide entre 10³ = 1000."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una bolsa se colocan 1.25 kg de quinua, 450 g de kiwicha y 300 000 mg de ajonjolí. ¿Cuál es la masa total en kilogramos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 kg"
+        },
+        {
+          "id": "B",
+          "text": "1.7 kg"
+        },
+        {
+          "id": "C",
+          "text": "2.3 kg"
+        },
+        {
+          "id": "D",
+          "text": "20 kg"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Convertimos todo a gramos: 1.25 kg = 1250 g y 300 000 mg = 300 g. Sumamos: 1250 g + 450 g + 300 g = 2000 g, que equivale a 2 kg."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una madrugada helada en Ticlio registra -12 °C. ¿A cuántos kelvins (K) equivale esta temperatura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "285.15 K"
+        },
+        {
+          "id": "B",
+          "text": "-261.15 K"
+        },
+        {
+          "id": "C",
+          "text": "251.15 K"
+        },
+        {
+          "id": "D",
+          "text": "261.15 K"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Aplicamos T(K) = T(°C) + 273.15. Entonces: -12 + 273.15 = 261.15 K."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una receta indica precalentar el horno a 356 °F. ¿Qué temperatura debes marcar si tu horno está en grados Celsius (°C)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "166 °C"
+        },
+        {
+          "id": "B",
+          "text": "180 °C"
+        },
+        {
+          "id": "C",
+          "text": "198 °C"
+        },
+        {
+          "id": "D",
+          "text": "212 °C"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Usamos T(°C) = (5/9) × (T(°F) - 32). Primero restamos: 356 - 32 = 324. Luego multiplicamos: (5/9) × 324 = 5 × 36 = 180 °C."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la temperatura de un líquido aumenta en 15 °C, esa variación térmica (ΔT) equivale a un aumento de 288.15 K.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al convertir una variación de temperatura (ΔT), no se suma 273.15 porque las constantes se cancelan. Se cumple ΔT(K) = ΔT(°C), por lo que el aumento es de 15 K."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un camión transporta 2.4 t de arroz en sacos de 50 kg cada uno. Si descarga 18 sacos en un mercado de Trujillo, ¿cuántos kilogramos de arroz quedan en el camión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "900 kg"
+        },
+        {
+          "id": "B",
+          "text": "1600 kg"
+        },
+        {
+          "id": "C",
+          "text": "1500 kg"
+        },
+        {
+          "id": "D",
+          "text": "2350 kg"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Convertimos 2.4 t a kilogramos: 2.4 × 1000 = 2400 kg. Los 18 sacos descargados pesan 18 × 50 = 900 kg. Quedan 2400 - 900 = 1500 kg."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En Puno, la temperatura mínima de la madrugada fue 268.15 K y la máxima al mediodía llegó a 59 °F. ¿Cuál fue la variación de temperatura (ΔT) expresada en grados Fahrenheit (°F)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 °F"
+        },
+        {
+          "id": "B",
+          "text": "20 °F"
+        },
+        {
+          "id": "C",
+          "text": "52 °F"
+        },
+        {
+          "id": "D",
+          "text": "68 °F"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En Celsius: T_mín = 268.15 - 273.15 = -5 °C y T_máx = (5/9) × (59 - 32) = 15 °C. La variación es ΔT = 15 - (-5) = 20 °C. En Fahrenheit: ΔT(°F) = (9/5) × 20 = 36 °F."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

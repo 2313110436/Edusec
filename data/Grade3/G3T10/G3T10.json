@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T10",
+    "grade": 3,
+    "topic_number": 10,
+    "title": "Magnitudes proporcionales",
+    "description": "Comprensión de magnitudes directa e inversamente proporcionales, proporcionalidad compuesta y resolución de problemas mediante regla de tres simple y compuesta.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos magnitudes A y B son directamente proporcionales (A DP B), ¿qué operación entre sus valores correspondientes permanece constante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El cociente A / B"
+        },
+        {
+          "id": "B",
+          "text": "El producto A × B"
+        },
+        {
+          "id": "C",
+          "text": "La diferencia A - B"
+        },
+        {
+          "id": "D",
+          "text": "La suma A + B"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cuando dos magnitudes A y B son directamente proporcionales (A DP B), el cociente A / B se mantiene igual a una constante positiva k."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La gráfica de dos magnitudes directamente proporcionales en el plano cartesiano es una línea recta que pasa por el origen (0; 0).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En una relación directamente proporcional A = k × B, todos los pares ordenados (B; A) se ubican sobre una línea recta que pasa por el origen (0; 0) cuya pendiente es k."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si 4 kg de manzanas cuestan S/ 14, ¿cuánto costarán 7 kg de las mismas manzanas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 21,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 23,50"
+        },
+        {
+          "id": "C",
+          "text": "S/ 24,50"
+        },
+        {
+          "id": "D",
+          "text": "S/ 28,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El costo y la masa son magnitudes DP, por lo que 14 / 4 = x / 7. Al despejar, x = (14 × 7) / 4 = 98 / 4 = S/ 24,50."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si al aumentar una magnitud la otra también aumenta, entonces ambas magnitudes siempre son directamente proporcionales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "No basta con que ambas magnitudes crezcan; para verificar que son directamente proporcionales, el cociente A / B debe mantenerse exactamente constante en todos los pares de valores."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un grupo de 24 excursionistas lleva víveres para 15 días. Si antes de partir se integran 6 personas más al grupo, ¿para cuántos días alcanzarán los mismos víveres manteniendo la ración diaria?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 días"
+        },
+        {
+          "id": "B",
+          "text": "12 días"
+        },
+        {
+          "id": "C",
+          "text": "14 días"
+        },
+        {
+          "id": "D",
+          "text": "18 días"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El nuevo total es 24 + 6 = 30 personas. Como las personas y los días son IP, su producto es constante: 24 × 15 = 30 × x, de donde x = 360 / 30 = 12 días."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se sabe que la magnitud A es directamente proporcional a √B. Si cuando A = 12 se cumple que B = 16, ¿cuál es el valor de A cuando B = 36?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Como A es DP a √B, se cumple A / √B = k. Planteamos 12 / √16 = A / √36, es decir, 12 / 4 = A / 6. Como 3 = A / 6, resulta A = 18."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la magnitud A es directamente proporcional a B² e inversamente proporcional a √C, la fórmula proporcional correcta es (A × √C) / B² = k.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En una relación compuesta respecto a A, las magnitudes IP a A (como √C) van multiplicando en el numerador y las magnitudes DP a A (como B²) van en el denominador: (A × √C) / B² = k."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "La magnitud X es inversamente proporcional a √Y. Cuando X = 10, el valor de Y es 9. Calcula X cuando Y = 25.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Como X es IP a √Y, el producto X × √Y es constante. Igualamos: 10 × √9 = X × √25, lo que da 10 × 3 = 5X. Despejando, X = 30 / 5 = 6."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "La magnitud M es directamente proporcional a N² e inversamente proporcional a P. Cuando M = 18, se sabe que N = 3 y P = 4. Calcula el valor de M cuando N = 5 y P = 10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La relación compuesta es (M × P) / N² = k. Reemplazamos: (18 × 4) / 3² = (M × 10) / 5², es decir, 72 / 9 = 10M / 25. Simplificando, 8 = 2M / 5, de donde M = 20."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "Ocho agricultores cosechan un terreno de 300 m² en 5 días trabajando 6 horas diarias. ¿Cuántos días necesitarán 10 agricultores para cosechar un terreno de 600 m² trabajando 8 horas diarias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 días"
+        },
+        {
+          "id": "B",
+          "text": "5 días"
+        },
+        {
+          "id": "C",
+          "text": "8 días"
+        },
+        {
+          "id": "D",
+          "text": "6 días"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Respecto a los días (D), los agricultores (A) y horas diarias (H) son IP, y el área (S) es DP. Planteamos (D × A × H) / S = k: (5 × 8 × 6) / 300 = (x × 10 × 8) / 600, es decir, 240 / 300 = 80x / 600, de donde x = 6 días."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

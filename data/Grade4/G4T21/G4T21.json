@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T21",
+    "grade": 4,
+    "topic_number": 21,
+    "title": "Medidas estadísticas",
+    "description": "Cálculo e interpretación de tendencia central en datos agrupados, sesgo, dispersión, cuantiles y correlación lineal.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de datos agrupados, ¿cuál es la marca de clase del intervalo [20, 30)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La marca de clase es el punto medio del intervalo: (20 + 30) / 2 = 25."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se registraron las edades de 20 estudiantes en tres intervalos: [12, 14) con frecuencia 6, [14, 16) con frecuencia 10 y [16, 18] con frecuencia 4. ¿Cuál es la media aritmética aproximada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14,0 años"
+        },
+        {
+          "id": "B",
+          "text": "14,8 años"
+        },
+        {
+          "id": "C",
+          "text": "15,0 años"
+        },
+        {
+          "id": "D",
+          "text": "15,4 años"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las marcas de clase son 13, 15 y 17. La media es (13×6 + 15×10 + 17×4) / 20 = (78 + 150 + 68) / 20 = 296 / 20 = 14,8 años."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Cuando una distribución tiene un sesgo positivo marcado, la mediana suele representar mejor el centro de los datos que la media aritmética.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En distribuciones sesgadas, la media es atraída por los valores extremos hacia la cola, mientras que la mediana no se distorsiona y refleja mejor el valor típico."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "El gasto semanal (en S/) de 40 estudiantes se agrupó así: [10, 20) con f = 4, [20, 30) con f = 12, [30, 40) con f = 16 y [40, 50] con f = 8. ¿Cuál es la mediana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 32,5"
+        },
+        {
+          "id": "B",
+          "text": "S/ 35,0"
+        },
+        {
+          "id": "C",
+          "text": "S/ 31,25"
+        },
+        {
+          "id": "D",
+          "text": "S/ 34,0"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La posición central es n/2 = 20, ubicada en [30, 40) porque F1 = 4, F2 = 16 y F3 = 32. Aplicando Me = 30 + ((20 - 16) / 16) × 10 = 30 + 2,5 = S/ 32,5."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Para los intervalos de igual amplitud [10, 20), [20, 30), [30, 40) y [40, 50) con frecuencias absolutas 4, 10, 14 y 8 respectivamente, ¿cuál es la moda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El intervalo modal es [30, 40) con f = 14. Calculamos d1 = 14 - 10 = 4 y d2 = 14 - 8 = 6. Luego, Mo = 30 + (4 / (4 + 6)) × 10 = 34."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si en una distribución unimodal la media es 11,8, la mediana es 13,5 y la moda es 15,0, entonces la distribución tiene sesgo negativo (asimetría hacia la izquierda).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como media < mediana < moda (11,8 < 13,5 < 15,0), la cola se extiende hacia los valores bajos y el coeficiente de asimetría de Pearson es negativo (As < 0)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Las calificaciones de una población de 5 estudiantes fueron: 11, 13, 14, 15 y 17. ¿Cuál es la desviación estándar poblacional (σ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La media es 14. La suma de desviaciones al cuadrado es (-3)² + (-1)² + 0² + 1² + 3² = 20. La varianza poblacional es 20 / 5 = 4 y la desviación estándar es √4 = 2."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un conjunto de tiempos de entrega tiene una media de 40 minutos y una desviación estándar de 10 minutos. ¿Cuál es su coeficiente de variación (CV) y cómo se clasifican los datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 %; datos muy homogéneos"
+        },
+        {
+          "id": "B",
+          "text": "25 %; datos moderadamente homogéneos"
+        },
+        {
+          "id": "C",
+          "text": "40 %; datos heterogéneos"
+        },
+        {
+          "id": "D",
+          "text": "4 %; datos muy homogéneos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El coeficiente de variación es CV = (10 / 40) × 100 % = 25 %. Como 15 % < 25 % ≤ 30 %, los datos son moderadamente homogéneos."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Para el conjunto ordenado de 11 puntajes: 10, 12, 13, 14, 15, 15, 16, 17, 18, 19, 20, ¿cuál es el rango intercuartílico (RIC = Q3 - Q1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con n = 11 datos ordenados, Q1 ocupa la posición 1×(11+1)/4 = 3 (valor 13) y Q3 ocupa la posición 3×(11+1)/4 = 9 (valor 18). Por tanto, RIC = 18 - 13 = 5."
+    },
+    {
+      "id": "Q010",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si el coeficiente de correlación lineal de Pearson entre dos variables es r = 0,95, esto demuestra automáticamente que una variable causa la otra.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un valor de r cercano a 1 indica una asociación lineal positiva muy fuerte, pero correlación no implica causalidad por sí sola."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

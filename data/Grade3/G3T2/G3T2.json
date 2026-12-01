@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T2",
+    "grade": 3,
+    "topic_number": 2,
+    "title": "Operaciones con números racionales y propiedades",
+    "description": "Práctica de adición, sustracción, multiplicación, división y potenciación de números racionales y sus propiedades.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué propiedad de la multiplicación de números racionales se evidencia en la igualdad (-2/5) × (-5/2) = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad del elemento neutro"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad del elemento absorbente"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad del inverso multiplicativo"
+        },
+        {
+          "id": "D",
+          "text": "Propiedad asociativa"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Todo número racional distinto de cero tiene un inverso multiplicativo (recíproco) tal que su producto es igual a 1: (-2/5) × (-5/2) = 10/10 = 1."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al multiplicar una cantidad positiva por una fracción propia positiva (como 1/4 o 0,5), el producto obtenido es menor que la cantidad inicial.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando multiplicamos una cantidad positiva por un número racional positivo menor que 1, el producto resulta menor que la cantidad original (por ejemplo, 0,5 × 1/4 = 0,125)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuáles son los resultados correctos de (-2/3)² y -(2/3)², respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/9 y -4/9"
+        },
+        {
+          "id": "B",
+          "text": "-4/9 y 4/9"
+        },
+        {
+          "id": "C",
+          "text": "4/9 y 4/9"
+        },
+        {
+          "id": "D",
+          "text": "-4/9 y -4/9"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En (-2/3)² el signo menos forma parte de la base y el exponente par da resultado positivo: 4/9. En -(2/3)² el signo menos afecta a la potencia indicada, por lo que da -4/9."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Calcula el resultado simplificado de: 7/12 + 5/8 - 1/4",
+      "options": [
+        {
+          "id": "A",
+          "text": "11/16"
+        },
+        {
+          "id": "B",
+          "text": "23/24"
+        },
+        {
+          "id": "C",
+          "text": "19/24"
+        },
+        {
+          "id": "D",
+          "text": "7/8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos m.c.m.(12; 8; 4) = 24 y convertimos a fracciones equivalentes: 14/24 + 15/24 - 6/24 = (14 + 15 - 6)/24 = 23/24."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es el resultado simplificado de (-9/14) × (21/15)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/10"
+        },
+        {
+          "id": "B",
+          "text": "-3/5"
+        },
+        {
+          "id": "C",
+          "text": "-9/10"
+        },
+        {
+          "id": "D",
+          "text": "-27/70"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El producto es negativo por tener factores de distinto signo. Simplificamos en cruz (9 y 15 entre 3; 21 y 14 entre 7) y multiplicamos: -(3 × 3)/(2 × 5) = -9/10."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En la operación combinada (16/5) ÷ (12/5) × (-25/8), para resolver de izquierda a derecha se deben invertir tanto 12/5 como -25/8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al transformar una división en multiplicación, se invierte exclusivamente el divisor que sigue inmediatamente después del signo ÷ (12/5); la fracción -25/8 se está multiplicando y no se invierte."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un envase contiene 2 L de aceite vegetal. Si se utilizan 3/5 L el lunes y 0,75 L el martes, ¿cuántos litros quedan en el envase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,55 L"
+        },
+        {
+          "id": "B",
+          "text": "0,65 L"
+        },
+        {
+          "id": "C",
+          "text": "0,75 L"
+        },
+        {
+          "id": "D",
+          "text": "1,35 L"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 3/5 L a decimal: 0,6 L. Sumamos el aceite usado: 0,6 + 0,75 = 1,35 L. Restamos del total inicial: 2 - 1,35 = 0,65 L."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Resuelve la operación combinada respetando el orden operativo: (9/4) ÷ (3/8) × (-5/12)",
+      "options": [
+        {
+          "id": "A",
+          "text": "-5/2"
+        },
+        {
+          "id": "B",
+          "text": "5/2"
+        },
+        {
+          "id": "C",
+          "text": "-15/4"
+        },
+        {
+          "id": "D",
+          "text": "-2/5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Operamos de izquierda a derecha invirtiendo el divisor 3/8: (9/4) × (8/3) = 6. Luego multiplicamos por el tercer factor: 6 × (-5/12) = -30/12 = -5/2."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La expresión [(3/2)²]³ da el mismo resultado que (3/2) elevado a 2³, porque en ambos casos los exponentes 2 y 3 se multiplican.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En [(3/2)²]³ (potencia de una potencia) los exponentes se multiplican: 2 × 3 = 6, dando (3/2)⁶. En cambio, en (3/2) elevado a 2³ (exponente de exponente) primero se resuelve 2³ = 8, obteniendo (3/2)⁸."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Simplifica y calcula el valor final de: ([(3/4)³]² × (3/4)²) ÷ (3/4)⁵",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/16"
+        },
+        {
+          "id": "B",
+          "text": "27/64"
+        },
+        {
+          "id": "C",
+          "text": "81/256"
+        },
+        {
+          "id": "D",
+          "text": "3/4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por potencia de potencia, [(3/4)³]² = (3/4)⁶. Por producto de bases iguales, (3/4)⁶ × (3/4)² = (3/4)⁸. Por cociente de bases iguales, (3/4)⁸ ÷ (3/4)⁵ = (3/4)³ = 3³/4³ = 27/64."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

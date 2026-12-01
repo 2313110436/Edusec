@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G3T3",
+    "grade": 3,
+    "topic_number": 3,
+    "title": "Notación exponencial y científica",
+    "description": "Representación de números muy grandes y muy pequeños en notación exponencial y científica, comparación y operaciones paso a paso.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones está escrita correctamente en notación científica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "524 × 10³"
+        },
+        {
+          "id": "B",
+          "text": "0,48 × 10⁻⁴"
+        },
+        {
+          "id": "C",
+          "text": "3,5 × 10⁶"
+        },
+        {
+          "id": "D",
+          "text": "14 × 10⁷"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En notación científica, la mantisa debe cumplir 1 ≤ |a| < 10. Solo 3,5 cumple esa condición; las demás están en notación exponencial pero fuera del rango."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Toda expresión en notación científica es también una notación exponencial, pero no toda notación exponencial está escrita en notación científica.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La notación exponencial admite cualquier coeficiente real (como 524 × 10³), mientras que la notación científica exige que el valor absoluto de la mantisa sea mayor o igual que 1 y menor que 10."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En el número 4,76 × 10⁻⁹ escrito en notación científica, ¿qué representan 4,76 y -9 respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mantisa y orden de magnitud"
+        },
+        {
+          "id": "B",
+          "text": "Orden de magnitud y mantisa"
+        },
+        {
+          "id": "C",
+          "text": "Base y cifra significativa"
+        },
+        {
+          "id": "D",
+          "text": "Potencia y coeficiente"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En a × 10ⁿ, 'a' es la mantisa (o coeficiente) y el exponente entero 'n' indica el orden de magnitud."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Cómo se expresa el número 124 000 000 en notación científica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12,4 × 10⁷"
+        },
+        {
+          "id": "B",
+          "text": "1,24 × 10⁸"
+        },
+        {
+          "id": "C",
+          "text": "1,24 × 10⁶"
+        },
+        {
+          "id": "D",
+          "text": "0,124 × 10⁹"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Desplazamos la coma decimal 8 lugares hacia la izquierda hasta dejar una sola cifra distinta de cero delante de ella: 1,24 × 10⁸."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al convertir el número 0,000054 a notación científica, ¿cuál es el resultado correcto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5,4 × 10⁻⁴"
+        },
+        {
+          "id": "B",
+          "text": "5,4 × 10⁵"
+        },
+        {
+          "id": "C",
+          "text": "5,4 × 10⁻⁵"
+        },
+        {
+          "id": "D",
+          "text": "54 × 10⁻⁶"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como el número es menor que 1, desplazamos la coma 5 lugares hacia la derecha hasta después del 5, obteniendo exponente negativo: 5,4 × 10⁻⁵."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al comparar 8,9 × 10⁵ y 1,4 × 10⁶, se cumple que 8,9 × 10⁵ es mayor porque su mantisa 8,9 es mayor que 1,4.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para comparar números positivos en notación científica primero se comparan los exponentes de 10. Como 5 < 6, entonces 8,9 × 10⁵ < 1,4 × 10⁶."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Calcula 6,2 × 10⁶ + 4,5 × 10⁵ y expresa el resultado en notación científica.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10,7 × 10¹¹"
+        },
+        {
+          "id": "B",
+          "text": "6,65 × 10⁶"
+        },
+        {
+          "id": "C",
+          "text": "1,07 × 10⁶"
+        },
+        {
+          "id": "D",
+          "text": "6,65 × 10⁵"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Igualamos al exponente mayor (6): 4,5 × 10⁵ = 0,45 × 10⁶. Luego sumamos las mantisas: (6,2 + 0,45) × 10⁶ = 6,65 × 10⁶."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "La luz viaja a 3 × 10⁵ km/s y tarda 5 × 10² s en llegar del Sol a la Tierra. ¿Qué distancia recorre, en notación científica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 × 10⁷ km"
+        },
+        {
+          "id": "B",
+          "text": "1,5 × 10⁶ km"
+        },
+        {
+          "id": "C",
+          "text": "1,5 × 10⁸ km"
+        },
+        {
+          "id": "D",
+          "text": "8 × 10⁷ km"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Multiplicamos las mantisas y sumamos los exponentes: (3 × 5) × 10⁵⁺² = 15 × 10⁷ km. Al ajustar la mantisa al rango [1; 10), resulta 1,5 × 10⁸ km."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "El diámetro de un glóbulo rojo es 7,5 × 10⁻⁶ m y el de cierto virus es 2,5 × 10⁻⁸ m. ¿Cuántas veces mayor es el glóbulo rojo respecto al virus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 × 10⁻¹⁴ veces"
+        },
+        {
+          "id": "B",
+          "text": "3 × 10⁻² veces"
+        },
+        {
+          "id": "C",
+          "text": "3 × 10² veces (300 veces)"
+        },
+        {
+          "id": "D",
+          "text": "5 × 10² veces (500 veces)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dividimos las mantisas (7,5 / 2,5 = 3) y restamos los exponentes cuidando el signo: -6 - (-8) = -6 + 8 = 2. Por lo tanto, es 3 × 10² veces (300 veces) mayor."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Calcula el valor de M = [(4,2 × 10⁶) × (2 × 10⁻²)] / (1,4 × 10²) y exprésalo en notación científica.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 × 10²"
+        },
+        {
+          "id": "B",
+          "text": "6 × 10⁶"
+        },
+        {
+          "id": "C",
+          "text": "3 × 10²"
+        },
+        {
+          "id": "D",
+          "text": "6 × 10⁴"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero multiplicamos el numerador: (4,2 × 2) × 10⁶⁺⁽⁻²⁾ = 8,4 × 10⁴. Luego dividimos entre el denominador: (8,4 / 1,4) × 10⁴⁻² = 6 × 10²."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

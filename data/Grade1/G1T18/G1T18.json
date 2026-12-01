@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T18",
+    "grade": 1,
+    "topic_number": 18,
+    "title": "Función lineal",
+    "description": "Identificación de variables, pares ordenados, ubicación en el plano cartesiano y análisis de la función lineal f(x) = ax.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una librería cada cuaderno cuesta S/ 6 y el pago total se calcula según cuántos cuadernos compres. ¿Cuál es la variable independiente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El pago total en soles"
+        },
+        {
+          "id": "B",
+          "text": "El precio fijo de cada cuaderno (S/ 6)"
+        },
+        {
+          "id": "C",
+          "text": "La cantidad de cuadernos comprados"
+        },
+        {
+          "id": "D",
+          "text": "El vuelto que entrega el vendedor"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La variable independiente (x) es la magnitud que elegimos o varía libremente: en este caso, la cantidad de cuadernos que decidimos comprar. El pago total depende de ella."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Los pares ordenados (3, 5) y (5, 3) representan el mismo punto en el plano cartesiano.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un par ordenado el orden es fundamental: (3, 5) tiene abscisa 3 y ordenada 5, mientras que (5, 3) tiene abscisa 5 y ordenada 3. Por lo tanto, (3, 5) ≠ (5, 3)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿En qué cuadrante del plano cartesiano se ubica el punto B(-4, 2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I cuadrante"
+        },
+        {
+          "id": "B",
+          "text": "II cuadrante"
+        },
+        {
+          "id": "C",
+          "text": "III cuadrante"
+        },
+        {
+          "id": "D",
+          "text": "IV cuadrante"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el punto B(-4, 2), la abscisa x = -4 es negativa y la ordenada y = 2 es positiva, por lo que tiene signos (-, +) y pertenece al II cuadrante."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El punto (0, -3) pertenece al cuarto cuadrante del plano cartesiano.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si un punto tiene una coordenada igual a 0, no pertenece a ningún cuadrante. El punto (0, -3) se ubica directamente sobre el eje Y."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Si los pares ordenados (x - 3, 11) y (5, 2y + 1) son iguales, ¿cuál es el valor de x + y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Igualamos las primeras componentes: x - 3 = 5, entonces x = 8. Igualamos las segundas componentes: 2y + 1 = 11, entonces 2y = 10 y y = 5. Por lo tanto, x + y = 8 + 5 = 13."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La gráfica de toda función lineal de la forma f(x) = ax (con a ≠ 0) es una línea recta que siempre pasa por el origen (0, 0).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al evaluar la función en x = 0 obtenemos f(0) = a × 0 = 0, por lo que el punto (0, 0) siempre pertenece a su gráfica."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Dada la función lineal f(x) = -3x, calcula el valor de E = f(2) + f(-3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "-15"
+        },
+        {
+          "id": "B",
+          "text": "-3"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos f(2) = -3 × 2 = -6 y f(-3) = -3 × (-3) = 9. Luego sumamos ambos valores: E = -6 + 9 = 3."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál de las siguientes funciones lineales es decreciente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = 5x"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = (2/3)x"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = -4x"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 18x"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una función lineal f(x) = ax es decreciente cuando la pendiente a es negativa (a < 0). En f(x) = -4x, la pendiente es -4 < 0."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "La gráfica de una función lineal f(x) = ax pasa por el punto (4, 28). ¿Cuál es el valor de f(9)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "56"
+        },
+        {
+          "id": "C",
+          "text": "63"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hallamos la pendiente dividiendo y entre x: a = 28 / 4 = 7. Así, la función es f(x) = 7x. Al evaluar en x = 9 obtenemos f(9) = 7 × 9 = 63."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Sofía vende empanadas a S/ 4,50 cada una, modelando su ingreso total con I(x) = 4,50x. Si en un día recaudó S/ 90, ¿cuántas empanadas vendió?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 empanadas"
+        },
+        {
+          "id": "B",
+          "text": "18 empanadas"
+        },
+        {
+          "id": "C",
+          "text": "20 empanadas"
+        },
+        {
+          "id": "D",
+          "text": "25 empanadas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Igualamos el ingreso a 90: 4,50x = 90. Despejando x, obtenemos x = 90 / 4,50 = 20. Vendió 20 empanadas."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T19",
+    "grade": 3,
+    "topic_number": 19,
+    "title": "Transformaciones geométricas isométricas",
+    "description": "Comprensión y aplicación de traslaciones, rotaciones, simetrías axiales y centrales, y composición de isometrías en el plano cartesiano.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué conserva siempre una transformación geométrica isométrica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo el área, pero cambia la forma"
+        },
+        {
+          "id": "B",
+          "text": "Las longitudes de los lados, las medidas de los ángulos y el área"
+        },
+        {
+          "id": "C",
+          "text": "Solo la orientación, pero modifica las longitudes"
+        },
+        {
+          "id": "D",
+          "text": "Las coordenadas exactas de todos los puntos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una isometría es un movimiento rígido que conserva las distancias entre puntos, las medidas de los ángulos y el área de las figuras."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La simetría axial es una isometría inversa porque invierte la orientación de la figura, como ocurre frente a un espejo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "A diferencia de la traslación y la rotación, la simetría axial produce una imagen especular que invierte la orientación de la figura."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si el punto P(2, -1) se traslada hasta P'(5, 3), ¿cuál es el vector de traslación v y la distancia |v| del desplazamiento?",
+      "options": [
+        {
+          "id": "A",
+          "text": "v = (-3, -4) y |v| = 5"
+        },
+        {
+          "id": "B",
+          "text": "v = (3, 4) y |v| = 5"
+        },
+        {
+          "id": "C",
+          "text": "v = (3, 2) y |v| = √13"
+        },
+        {
+          "id": "D",
+          "text": "v = (7, 2) y |v| = √53"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Restamos imagen menos original: v = (5 - 2, 3 - (-1)) = (3, 4). Su magnitud es √(3² + 4²) = √25 = 5 unidades."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un punto M se traslada mediante el vector v = (7, -4) y llega a M'(3, 2). ¿Cuáles eran las coordenadas iniciales de M?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(10, -2)"
+        },
+        {
+          "id": "B",
+          "text": "(-4, -2)"
+        },
+        {
+          "id": "C",
+          "text": "(-4, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(4, -6)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para hallar la preimagen restamos el vector a la imagen: M = (3 - 7, 2 - (-4)) = (-4, 6)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuáles son las coordenadas de la imagen del punto A(4, -5) al rotarlo 90° en sentido antihorario alrededor del origen O(0, 0)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-5, -4)"
+        },
+        {
+          "id": "B",
+          "text": "(5, 4)"
+        },
+        {
+          "id": "C",
+          "text": "(-4, 5)"
+        },
+        {
+          "id": "D",
+          "text": "(-5, 4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al rotar +90° (antihorario) alrededor del origen, la regla es (x, y) → (-y, x). Entonces A' = (-(-5), 4) = (5, 4)."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Toda simetría central respecto a un punto C equivale a una rotación de 180° alrededor del mismo punto C.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La simetría central respecto a C(h, k) transforma cada punto en (2h - x, 2k - y), lo cual coincide exactamente con una rotación de 180° alrededor de C."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "Determina la imagen del punto A(7, 4) al aplicarle una rotación de 90° en sentido horario (-90°) respecto al centro C(3, 1).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(4, -7)"
+        },
+        {
+          "id": "C",
+          "text": "(6, -3)"
+        },
+        {
+          "id": "D",
+          "text": "(6, 5)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos coordenadas relativas: (7 - 3, 4 - 1) = (4, 3). Aplicamos la regla de -90°, (u, v) → (v, -u), obteniendo (3, -4). Sumamos C(3, 1): (3 + 3, 1 - 4) = (6, -3)."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Al punto P(-4, 3) se le aplica una reflexión respecto a la recta horizontal y = 1 para obtener P', y luego una simetría central respecto al origen O(0, 0) para obtener P''. ¿Cuáles son las coordenadas de P''?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(-4, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(6, -1)"
+        },
+        {
+          "id": "D",
+          "text": "(4, -1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero reflejamos respecto a y = 1: P' = (-4, 2(1) - 3) = (-4, -1). Luego aplicamos simetría central respecto al origen (-x, -y): P'' = (4, 1)."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La composición de una traslación y una reflexión axial siempre es conmutativa; es decir, el orden en que se aplican no altera el resultado final.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En general, la composición de isometrías no es conmutativa. Por ejemplo, trasladar primero y luego reflejar respecto a y = x suele dar un punto distinto que reflejar primero y trasladar después."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Una figura se refleja primero respecto a la recta horizontal y = 2 y luego respecto a la recta horizontal y = 7. ¿Qué transformación única equivale a esta composición y cuál es la imagen final de Q(4, 1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traslación de 5 unidades hacia arriba; Q''(4, 6)"
+        },
+        {
+          "id": "B",
+          "text": "Traslación de 10 unidades hacia arriba; Q''(4, 11)"
+        },
+        {
+          "id": "C",
+          "text": "Traslación de 10 unidades hacia abajo; Q''(4, -9)"
+        },
+        {
+          "id": "D",
+          "text": "Rotación de 180° respecto al origen; Q''(-4, -1)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al reflejar en dos rectas paralelas separadas una distancia d = 7 - 2 = 5, la composición equivale a una traslación de magnitud 2d = 10 unidades hacia arriba (de y = 2 hacia y = 7). Así, Q'' = (4, 1 + 10) = (4, 11)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

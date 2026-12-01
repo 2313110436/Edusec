@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G2T16",
+    "grade": 2,
+    "topic_number": 16,
+    "title": "Medidas de formas bidimensionales",
+    "description": "Cálculo del perímetro y área de triángulos y figuras compuestas usando estrategias de descomposición y completamiento.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué magnitud mide la longitud total del contorno exterior de una figura plana y en qué tipo de unidades se expresa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El área, en metros cuadrados (m²)"
+        },
+        {
+          "id": "B",
+          "text": "El perímetro, en unidades lineales (cm, m, km)"
+        },
+        {
+          "id": "C",
+          "text": "El área, en unidades lineales (cm, m)"
+        },
+        {
+          "id": "D",
+          "text": "El perímetro, en unidades cuadradas (cm², m²)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro (P) mide la longitud total del contorno exterior de una figura y se expresa en unidades lineales como cm, m o km."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al calcular el perímetro de una figura compuesta formada por la unión de dos figuras simples, se deben sumar también los segmentos interiores donde se unen las piezas.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El perímetro mide únicamente el contorno exterior. Los segmentos donde se unen dos figuras simples quedan en el interior y no deben sumarse."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un triángulo isósceles tiene dos lados iguales de 13 m cada uno y una base de 10 m. ¿Cuál es su perímetro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "23 m"
+        },
+        {
+          "id": "B",
+          "text": "33 m"
+        },
+        {
+          "id": "C",
+          "text": "36 m"
+        },
+        {
+          "id": "D",
+          "text": "46 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En un triángulo isósceles aplicamos P = 2a + b = 2(13) + 10 = 26 + 10 = 36 m."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Determina el área de un triángulo cuya base mide 18 cm y su altura correspondiente mide 11 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "99 cm²"
+        },
+        {
+          "id": "B",
+          "text": "198 cm²"
+        },
+        {
+          "id": "C",
+          "text": "58 cm²"
+        },
+        {
+          "id": "D",
+          "text": "29 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicamos la fórmula del área del triángulo: A = (b × h) / 2 = (18 × 11) / 2 = 198 / 2 = 99 cm²."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Una vela con forma de triángulo rectángulo tiene catetos de 3 m y 4 m e hipotenusa de 5 m. Como los catetos son perpendiculares, funcionan como base y altura y su área es 6 m².",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En un triángulo rectángulo los catetos forman 90° entre sí; uno es base y el otro altura: A = (3 × 4) / 2 = 6 m²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un triángulo tiene un área de 84 m² y su altura mide 12 m. ¿Cuál es la longitud de su base?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 m"
+        },
+        {
+          "id": "B",
+          "text": "14 m"
+        },
+        {
+          "id": "C",
+          "text": "16 m"
+        },
+        {
+          "id": "D",
+          "text": "28 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Despejamos la base de la fórmula del área: b = (2A) / h = (2 × 84) / 12 = 168 / 12 = 14 m."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un letrero está formado por un cuadrado de 12 cm de lado unido por su lado derecho a un triángulo rectángulo de altura 12 cm, base inferior 5 cm e hipotenusa 13 cm. ¿Cuál es el perímetro del letrero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 cm"
+        },
+        {
+          "id": "B",
+          "text": "66 cm"
+        },
+        {
+          "id": "C",
+          "text": "78 cm"
+        },
+        {
+          "id": "D",
+          "text": "54 cm"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sumamos solo los lados del contorno exterior (sin el lado compartido de 12 cm): P = 12 + 12 + 12 + 5 + 13 = 54 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "De una lámina rectangular de 24 cm de largo por 15 cm de ancho se recorta un rombo interior cuyas diagonales miden 12 cm y 8 cm. ¿Cuál es el área de la región que queda sin recortar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "264 cm²"
+        },
+        {
+          "id": "B",
+          "text": "360 cm²"
+        },
+        {
+          "id": "C",
+          "text": "312 cm²"
+        },
+        {
+          "id": "D",
+          "text": "408 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por completamiento: área del rectángulo = 24 × 15 = 360 cm²; área del rombo = (12 × 8) / 2 = 48 cm². Queda 360 - 48 = 312 cm²."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Una escuadra triangular isósceles tiene una base de 12 cm y sus lados iguales miden 10 cm cada uno. Si hallas su altura con el teorema de Pitágoras, ¿cuál es su área?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 cm²"
+        },
+        {
+          "id": "B",
+          "text": "60 cm²"
+        },
+        {
+          "id": "C",
+          "text": "96 cm²"
+        },
+        {
+          "id": "D",
+          "text": "120 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La altura divide la base en dos mitades de 6 cm. Por Pitágoras: h = √(10² - 6²) = √(100 - 36) = √64 = 8 cm. Luego, A = (12 × 8) / 2 = 48 cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una pista tiene forma de rectángulo de 25 m × 12 m con un triángulo isósceles adosado en un lado menor (base 12 m, altura 8 m, lados iguales 10 m). Cercar el contorno cuesta S/ 12 por metro y el piso sintético S/ 40 por m². ¿Cuál es el costo total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 13 920"
+        },
+        {
+          "id": "B",
+          "text": "S/ 15 048"
+        },
+        {
+          "id": "C",
+          "text": "S/ 16 824"
+        },
+        {
+          "id": "D",
+          "text": "S/ 14 904"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Perímetro exterior: 25 + 25 + 12 + 10 + 10 = 82 m; cerco: 82 × 12 = S/ 984. Área total: 25 × 12 + (12 × 8) / 2 = 300 + 48 = 348 m²; piso: 348 × 40 = S/ 13 920. Costo total: 984 + 13 920 = S/ 14 904."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

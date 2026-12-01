@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T16",
+    "grade": 4,
+    "topic_number": 16,
+    "title": "Medidas de formas tridimensionales",
+    "description": "Cálculo de áreas y volúmenes de prismas regulares, cilindros de revolución y sólidos compuestos aditivos y sustractivos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de los siguientes cuerpos geométricos es un prisma regular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un prisma recto de base rectangular (4 cm × 7 cm)"
+        },
+        {
+          "id": "B",
+          "text": "Un prisma recto cuya base es un hexágono regular"
+        },
+        {
+          "id": "C",
+          "text": "Un prisma oblicuo de base triangular equilátera"
+        },
+        {
+          "id": "D",
+          "text": "Una pirámide recta de base cuadrada"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un prisma regular es todo prisma recto cuya base es un polígono regular (lados y ángulos iguales), como un triángulo equilátero, cuadrado o hexágono regular."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En todo cilindro recto de revolución, la generatriz tiene la misma longitud que la altura (g = h).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En un cilindro recto de revolución, las bases circulares están alineadas perpendicularmente y la generatriz es paralela al eje de giro, por lo que g = h."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Calcula el área lateral de un prisma triangular regular cuya arista básica mide 6 cm y su altura es 10 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 cm²"
+        },
+        {
+          "id": "B",
+          "text": "180 cm²"
+        },
+        {
+          "id": "C",
+          "text": "90√3 cm²"
+        },
+        {
+          "id": "D",
+          "text": "180 + 18√3 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro de la base triangular equilátera es P_B = 3 × 6 = 18 cm. Luego, el área lateral es A_L = P_B × h = 18 × 10 = 180 cm²."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dos prismas rectos regulares tienen la misma altura y el mismo volumen, el prisma cuya base tiene mayor número de lados usa más material en sus caras laterales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "A igual área de la base y altura, el polígono regular con mayor número de lados tiene menor perímetro y genera menor área lateral, por lo que usa menos material."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un rectángulo de 4 cm de ancho y 9 cm de largo gira 360° alrededor de su lado mayor (9 cm). ¿Cuál es el volumen del cilindro generado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "72π cm³"
+        },
+        {
+          "id": "B",
+          "text": "104π cm³"
+        },
+        {
+          "id": "C",
+          "text": "144π cm³"
+        },
+        {
+          "id": "D",
+          "text": "324π cm³"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al girar alrededor del lado de 9 cm, la altura es h = 9 cm y el radio es r = 4 cm. Por lo tanto, V = π × r² × h = π × 4² × 9 = 144π cm³."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un reservorio abierto (sin tapa) es un prisma recto de base cuadrada de 2 m de lado y 1,5 m de altura. ¿Qué área interior se debe impermeabilizar y cuántos litros almacena?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 m² y 6 000 L"
+        },
+        {
+          "id": "B",
+          "text": "16 m² y 6 000 L"
+        },
+        {
+          "id": "C",
+          "text": "16 m² y 600 L"
+        },
+        {
+          "id": "D",
+          "text": "12 m² y 6 000 L"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sin tapa, el área a impermeabilizar es A_L + A_B = (8 × 1,5) + 2² = 12 + 4 = 16 m². Su capacidad es V = 4 × 1,5 = 6 m³ = 6 000 L."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "¿Cuál es el volumen exacto de un prisma recto de base hexagonal regular de 4 cm de lado y 10 cm de altura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120√3 cm³"
+        },
+        {
+          "id": "B",
+          "text": "240 cm³"
+        },
+        {
+          "id": "C",
+          "text": "240√3 cm³"
+        },
+        {
+          "id": "D",
+          "text": "480√3 cm³"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área de la base hexagonal regular es A_B = (3√3 × 4²)/2 = 24√3 cm². Multiplicando por la altura (10 cm), el volumen es V = 240√3 cm³."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al perforar un agujero cilíndrico pasante en un bloque prismático, la pared lateral interior del agujero NO forma parte del área superficial expuesta del sólido.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un sólido compuesto sustractivo, al perforar un bloque disminuye el área de las bases, pero aparece una nueva pared lateral interna expuesta que sí debe sumarse al área total."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Al desplegar la superficie lateral de un depósito cilíndrico de 5 m de altura se obtiene un rectángulo cuya diagonal mide 13 m. ¿Cuál es su volumen exacto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180/π m³"
+        },
+        {
+          "id": "B",
+          "text": "720/π m³"
+        },
+        {
+          "id": "C",
+          "text": "180π m³"
+        },
+        {
+          "id": "D",
+          "text": "60/π m³"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Por Pitágoras, la base del rectángulo lateral mide 2πr = √(13² - 5²) = 12 m, de modo que r = 6/π m. Luego, V = π × (6/π)² × 5 = 180/π m³."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "Un silo apoyado en el suelo está formado por un cilindro de radio 3 m y altura 8 m, coronado por un cono del mismo radio y altura 4 m. ¿Cuál es su área exterior visible (pared cilíndrica y techo cónico)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60π m²"
+        },
+        {
+          "id": "B",
+          "text": "63π m²"
+        },
+        {
+          "id": "C",
+          "text": "72π m²"
+        },
+        {
+          "id": "D",
+          "text": "81π m²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La generatriz del cono es g = √(3² + 4²) = 5 m. El área exterior visible suma A_L,cil = 2π(3)(8) = 48π m² y A_L,cono = π(3)(5) = 15π m², dando 63π m²."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

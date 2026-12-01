@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T8",
+    "grade": 3,
+    "topic_number": 8,
+    "title": "Ecuaciones cuadráticas",
+    "description": "Identificación, clasificación y resolución de ecuaciones cuadráticas incompletas de las formas ax² + c = 0 y ax² + bx = 0.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la forma general de una ecuación cuadrática ax² + bx + c = 0, ¿qué condición debe cumplir obligatoriamente el coeficiente principal a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Debe ser igual a 1"
+        },
+        {
+          "id": "B",
+          "text": "Debe ser distinto de cero (a ≠ 0)"
+        },
+        {
+          "id": "C",
+          "text": "Debe ser mayor que b y c"
+        },
+        {
+          "id": "D",
+          "text": "Debe ser siempre positivo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Si a fuera igual a 0, el término cuadrático ax² desaparecería y la ecuación pasaría a ser lineal (bx + c = 0). En cambio, b y c sí pueden valer 0."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La ecuación 4x² - 25 = 0 es una ecuación cuadrática incompleta pura porque le falta el término lineal (b = 0).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En 4x² - 25 = 0 se tiene a = 4, b = 0 y c = -25. Al faltar el término lineal bx, recibe el nombre de ecuación cuadrática incompleta pura."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Al llevar la ecuación 5x² = 10x a su forma general ax² + bx + c = 0, ¿cuáles son los valores de los coeficientes a, b y c?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 5, b = 10, c = 0"
+        },
+        {
+          "id": "B",
+          "text": "a = 5, b = 0, c = -10"
+        },
+        {
+          "id": "C",
+          "text": "a = 5, b = -10, c = 0"
+        },
+        {
+          "id": "D",
+          "text": "a = 10, b = -5, c = 0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero igualamos a cero restando 10x en ambos miembros: 5x² - 10x + 0 = 0. Por lo tanto, a = 5, b = -10 y c = 0."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál de los siguientes números es una raíz o solución de la ecuación cuadrática x² - x - 6 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = -3"
+        },
+        {
+          "id": "B",
+          "text": "x = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = 3"
+        },
+        {
+          "id": "D",
+          "text": "x = -1"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al sustituir x = 3 en la ecuación se obtiene (3)² - 3 - 6 = 9 - 3 - 6 = 0. Como la igualdad se cumple, x = 3 es solución."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es el conjunto solución de la ecuación incompleta 4x² - 9 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{3/2}"
+        },
+        {
+          "id": "B",
+          "text": "{-3/2; 3/2}"
+        },
+        {
+          "id": "C",
+          "text": "{-9/4; 9/4}"
+        },
+        {
+          "id": "D",
+          "text": "{-2/3; 2/3}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Despejamos x² = 9/4 y extraemos la raíz cuadrada considerando ambos signos: x = ±√(9/4) = ±3/2. El conjunto solución es {-3/2; 3/2}."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La ecuación 2x² + 18 = 0 tiene como conjunto solución en los números reales a C.S. = {-3; 3}.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al despejar se obtiene 2x² = -18, es decir, x² = -9. Ningún número real elevado al cuadrado es negativo, por lo que no tiene solución real (C.S. = ∅)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es el conjunto solución de la ecuación 3x² + 12x = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{-4; 0}"
+        },
+        {
+          "id": "B",
+          "text": "{0; 4}"
+        },
+        {
+          "id": "C",
+          "text": "{-4}"
+        },
+        {
+          "id": "D",
+          "text": "{-3; 4}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Factorizamos por factor común 3x: 3x(x + 4) = 0. Por la propiedad del producto nulo, 3x = 0 (x₁ = 0) o x + 4 = 0 (x₂ = -4). Así, C.S. = {-4; 0}."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para resolver la ecuación x² = 5x correctamente, conviene dividir ambos lados entre x y obtener como única solución x = 5.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Nunca se debe dividir entre x porque se asume que x ≠ 0 y se pierde la raíz x = 0. Lo correcto es igualar a cero (x² - 5x = 0) y factorizar: x(x - 5) = 0, obteniendo C.S. = {0; 5}."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Reduce y resuelve la ecuación 3x(x + 2) - 5x = x² + 7x. ¿Cuál es su conjunto solución?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{0; 6}"
+        },
+        {
+          "id": "B",
+          "text": "{-3; 0}"
+        },
+        {
+          "id": "C",
+          "text": "{0; 3}"
+        },
+        {
+          "id": "D",
+          "text": "{-3; 3}"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al desarrollar el paréntesis queda 3x² + 6x - 5x = x² + 7x, es decir, 3x² + x = x² + 7x. Transponiendo términos se reduce a 2x² - 6x = 0. Factorizando 2x(x - 3) = 0, se obtiene C.S. = {0; 3}."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un taller confecciona banderines rectangulares cuyo largo mide el doble de su ancho. Si el costo de tela y estampado es de S/ 15 por m² y fabricar un banderín cuesta S/ 270, ¿cuáles son sus dimensiones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ancho: 3 m, Largo: 6 m"
+        },
+        {
+          "id": "B",
+          "text": "Ancho: 6 m, Largo: 12 m"
+        },
+        {
+          "id": "C",
+          "text": "Ancho: 9 m, Largo: 18 m"
+        },
+        {
+          "id": "D",
+          "text": "Ancho: 2 m, Largo: 4 m"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Si el ancho es x y el largo es 2x, el área es 2x² m². El costo total es 15(2x²) = 270, entonces 30x² = 270 y x² = 9. Como x > 0 por ser una longitud, x = 3 m de ancho y 2(3) = 6 m de largo."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

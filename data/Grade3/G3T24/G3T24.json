@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T24",
+    "grade": 3,
+    "topic_number": 24,
+    "title": "Medidas estadísticas",
+    "description": "Cálculo e interpretación de media, mediana y moda para datos agrupados, y rango, varianza y desviación estándar para datos no agrupados.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de frecuencias con datos agrupados, se tiene el intervalo [20; 30). ¿Cuál es su marca de clase (xᵢ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La marca de clase (xᵢ) es el punto medio del intervalo y se calcula como el promedio de sus límites: (20 + 30) / 2 = 25."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el intervalo semiabierto [10; 20), el valor 20 pertenece a ese mismo intervalo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un intervalo semiabierto [Lᵢ; Lₛ), el límite inferior 10 sí pertenece al intervalo, mientras que el límite superior 20 pertenece al intervalo siguiente."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Durante una semana, las temperaturas mínimas (en °C) de una ciudad andina fueron: 4, 2, -1, 3, 0, 5 y 1. ¿Cuál es el rango térmico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 °C"
+        },
+        {
+          "id": "B",
+          "text": "5 °C"
+        },
+        {
+          "id": "C",
+          "text": "6 °C"
+        },
+        {
+          "id": "D",
+          "text": "3 °C"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El rango es la diferencia entre el valor máximo y el valor mínimo: R = 5 - (-1) = 6 °C."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se encuestó a 20 estudiantes sobre su gasto semanal (en soles), obteniendo: [10; 20) con f₁ = 4, [20; 30) con f₂ = 10 y [30; 40] con f₃ = 6. ¿Cuál es la media aritmética del gasto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 25"
+        },
+        {
+          "id": "B",
+          "text": "S/ 26"
+        },
+        {
+          "id": "C",
+          "text": "S/ 27"
+        },
+        {
+          "id": "D",
+          "text": "S/ 28"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las marcas de clase son 15, 25 y 35. La suma ∑(xᵢ × fᵢ) = 15×4 + 25×10 + 35×6 = 60 + 250 + 210 = 520. Dividiendo entre n = 20, obtenemos x̄ = 520 / 20 = S/ 26."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La suma de las desviaciones simples respecto a la media, ∑(xᵢ - x̄), siempre es igual a 0; por eso al calcular la varianza cada desviación se eleva al cuadrado.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al sumar (xᵢ - x̄) directamente, las desviaciones positivas y negativas se cancelan y suman 0. Elevarlas al cuadrado evita esa cancelación."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Las edades de 40 asistentes a un evento se agruparon así: [10; 20) con f₁ = 8, [20; 30) con f₂ = 16, [30; 40) con f₃ = 10 y [40; 50] con f₄ = 6. ¿Cuál es la mediana (Me)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 años"
+        },
+        {
+          "id": "B",
+          "text": "27.5 años"
+        },
+        {
+          "id": "C",
+          "text": "22.5 años"
+        },
+        {
+          "id": "D",
+          "text": "30 años"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como n/2 = 40/2 = 20, el primer intervalo con frecuencia acumulada Fᵢ ≥ 20 es [20; 30), donde F₂ = 24. Aplicamos Me = 20 + ((20 - 8) / 16) × 10 = 20 + 7.5 = 27.5 años."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "El consumo mensual de agua (en m³) de 40 viviendas se registró en los intervalos: [8; 12) con f₁ = 6, [12; 16) con f₂ = 15, [16; 20) con f₃ = 12 y [20; 24] con f₄ = 7. ¿Cuál es la moda (Mo)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 m³"
+        },
+        {
+          "id": "B",
+          "text": "15 m³"
+        },
+        {
+          "id": "C",
+          "text": "13 m³"
+        },
+        {
+          "id": "D",
+          "text": "16 m³"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El intervalo modal es [12; 16) porque tiene la mayor frecuencia (15). Calculamos d₁ = 15 - 6 = 9, d₂ = 15 - 12 = 3 y A = 4. Luego Mo = 12 + (9 / (9 + 3)) × 4 = 12 + 3 = 15 m³."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dos equipos deportivos tienen la misma media aritmética de puntos, el equipo con menor desviación estándar (σ) tuvo un desempeño más regular.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Una desviación estándar pequeña indica que los datos están más concentrados cerca de la media, lo que representa mayor regularidad u homogeneidad."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Las notas de un estudiante en 5 prácticas calificadas fueron: 6, 10, 12, 14 y 18. ¿Cuáles son la varianza (σ²) y la desviación estándar (σ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "σ² = 16 puntos² y σ = 4 puntos"
+        },
+        {
+          "id": "B",
+          "text": "σ² = 20 puntos² y σ = 4.5 puntos"
+        },
+        {
+          "id": "C",
+          "text": "σ² = 80 puntos² y σ = 16 puntos"
+        },
+        {
+          "id": "D",
+          "text": "σ² = 4 puntos² y σ = 2 puntos"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La media es x̄ = (6 + 10 + 12 + 14 + 18) / 5 = 12. Las desviaciones al cuadrado son (-6)² + (-2)² + 0² + 2² + 6² = 36 + 4 + 0 + 4 + 36 = 80. Así, σ² = 80 / 5 = 16 puntos² y σ = √16 = 4 puntos."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Las edades de los miembros de un club se agrupan así: [10; 12) con f₁ = 5, [12; 14) con f₂ = a, [14; 16) con f₃ = 8 y [16; 18] con f₄ = 3. Si el promedio es exactamente 14 años, ¿cuál es el valor de a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Las marcas de clase son 11, 13, 15 y 17. Planteamos (11×5 + 13a + 15×8 + 17×3) / (16 + a) = 14, es decir, (226 + 13a) = 14(16 + a) = 224 + 14a. Al resolver resulta a = 2."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

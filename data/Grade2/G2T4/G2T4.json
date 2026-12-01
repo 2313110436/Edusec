@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G2T4",
+    "grade": 2,
+    "topic_number": 4,
+    "title": "Operaciones con fracciones heterogéneas",
+    "description": "Adición, sustracción, propiedades de la adición, multiplicación y división con fracciones de distinto denominador.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué caracteriza a un grupo de fracciones heterogéneas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tienen el mismo numerador"
+        },
+        {
+          "id": "B",
+          "text": "Tienen diferente denominador"
+        },
+        {
+          "id": "C",
+          "text": "Tienen el mismo denominador"
+        },
+        {
+          "id": "D",
+          "text": "Todas representan números enteros"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las fracciones heterogéneas son aquellas que tienen diferente denominador, por lo que la unidad se ha dividido en distinto número de partes iguales."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para sumar 1/2 + 1/3 se suman directamente los numeradores y los denominadores entre sí, obteniendo 2/5.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Nunca se suman directamente los denominadores; primero se debe hallar un denominador común mediante el MCM o productos cruzados. El resultado correcto de 1/2 + 1/3 es 5/6."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "¿Cuál es el resultado de 3/5 + 1/4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/9"
+        },
+        {
+          "id": "B",
+          "text": "17/20"
+        },
+        {
+          "id": "C",
+          "text": "8/20"
+        },
+        {
+          "id": "D",
+          "text": "15/20"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicando productos cruzados (método del aspa): (3 × 4 + 5 × 1) / (5 × 4) = (12 + 5) / 20 = 17/20."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula 7/8 - 5/12 utilizando el mínimo común múltiplo (MCM).",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/4"
+        },
+        {
+          "id": "B",
+          "text": "11/24"
+        },
+        {
+          "id": "C",
+          "text": "1/12"
+        },
+        {
+          "id": "D",
+          "text": "13/24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El MCM(8, 12) es 24. Homogenizando las fracciones: 7/8 = 21/24 y 5/12 = 10/24. Al restar los numeradores se obtiene 21/24 - 10/24 = 11/24."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En la igualdad 3/5 + (-3/5) = 0, ¿qué propiedad de la adición se aplica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Propiedad conmutativa"
+        },
+        {
+          "id": "B",
+          "text": "Propiedad del elemento neutro"
+        },
+        {
+          "id": "C",
+          "text": "Propiedad del inverso aditivo"
+        },
+        {
+          "id": "D",
+          "text": "Propiedad asociativa"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La propiedad del inverso aditivo (elemento opuesto) establece que toda fracción sumada con su opuesta da como resultado 0."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Resuelve la siguiente operación con número mixto: 1 1/2 + 2/3 - 1/4",
+      "options": [
+        {
+          "id": "A",
+          "text": "19/12"
+        },
+        {
+          "id": "B",
+          "text": "23/12"
+        },
+        {
+          "id": "C",
+          "text": "5/12"
+        },
+        {
+          "id": "D",
+          "text": "25/12"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 1 1/2 a fracción impropia: 3/2. Con MCM(2, 3, 4) = 12, homogenizamos: 18/12 + 8/12 - 3/12 = 23/12."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para multiplicar dos fracciones heterogéneas primero es obligatorio hallar el mínimo común múltiplo de sus denominadores.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. A diferencia de la adición y sustracción, para multiplicar fracciones no se necesita denominador común; se multiplican numeradores entre sí y denominadores entre sí."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula el producto simplificando previamente: 6/25 × 15/8",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/20"
+        },
+        {
+          "id": "B",
+          "text": "3/10"
+        },
+        {
+          "id": "C",
+          "text": "18/25"
+        },
+        {
+          "id": "D",
+          "text": "21/33"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Simplificamos en cruz antes de multiplicar: 6 y 8 entre 2 quedan en 3 y 4; 15 y 25 entre 5 quedan en 3 y 5. Luego multiplicamos: (3 × 3) / (5 × 4) = 9/20."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Resuelve la división y simplifica el resultado: 4/9 ÷ 8/15",
+      "options": [
+        {
+          "id": "A",
+          "text": "32/135"
+        },
+        {
+          "id": "B",
+          "text": "6/5"
+        },
+        {
+          "id": "C",
+          "text": "5/6"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Multiplicamos el dividendo por el inverso del divisor (o usamos productos cruzados): (4 × 15) / (9 × 8) = 60/72. Simplificando entre 12 obtenemos 5/6."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Resuelve la operación combinada: (2/3 + 1/6) ÷ (3/4 - 1/2)",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/24"
+        },
+        {
+          "id": "B",
+          "text": "3/10"
+        },
+        {
+          "id": "C",
+          "text": "10/3"
+        },
+        {
+          "id": "D",
+          "text": "4/3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Resolvemos cada paréntesis: 2/3 + 1/6 = 5/6 y 3/4 - 1/2 = 1/4. Luego dividimos multiplicando por el inverso de 1/4: 5/6 × 4/1 = 20/6 = 10/3."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

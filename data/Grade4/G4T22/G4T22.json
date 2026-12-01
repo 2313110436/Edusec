@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T22",
+    "grade": 4,
+    "topic_number": 22,
+    "title": "Eventos probabilísticos",
+    "description": "Cálculo de probabilidades mediante la regla de Laplace, la regla de la adición para sucesos excluyentes y no excluyentes, y la regla de la multiplicación para sucesos independientes y dependientes.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuándo es válida la regla de Laplace P(A) = n(A) / n(Ω)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo cuando todos los resultados posibles tienen la misma probabilidad de ocurrir"
+        },
+        {
+          "id": "B",
+          "text": "Únicamente cuando se lanza una moneda o un dado cargado"
+        },
+        {
+          "id": "C",
+          "text": "Siempre que la probabilidad del suceso sea mayor que 1"
+        },
+        {
+          "id": "D",
+          "text": "Solo cuando los sucesos son dependientes entre sí"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La regla de Laplace solo es válida en espacios muestrales equiprobables, es decir, cuando todos los resultados elementales tienen exactamente la misma posibilidad de ocurrir."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Si la probabilidad de que un bus interprovincial llegue puntual es 0.82, entonces la probabilidad de que llegue con retraso es 0.18.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por la propiedad del suceso complementario, P(Aᶜ) = 1 - P(A). Entonces, 1 - 0.82 = 0.18."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Se lanza un dado cúbico equilibrado numerado del 1 al 6. ¿Cuál es la probabilidad de obtener un número primo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El espacio muestral tiene 6 resultados posibles. Los números primos del 1 al 6 son 2, 3 y 5 (3 casos favorables). Por la regla de Laplace: P(A) = 3/6 = 1/2."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Se lanzan dos dados cúbicos equilibrados de distinto color. ¿Cuál es la probabilidad de que la suma de sus puntos sea distinta de 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/9"
+        },
+        {
+          "id": "B",
+          "text": "5/9"
+        },
+        {
+          "id": "C",
+          "text": "8/9"
+        },
+        {
+          "id": "D",
+          "text": "7/9"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hay 36 resultados posibles en total. Los pares que suman 9 son (3,6), (4,5), (5,4) y (6,3), es decir, 4 casos (4/36 = 1/9). Por suceso complementario, P(suma ≠ 9) = 1 - 1/9 = 8/9."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dos sucesos A y B tienen probabilidad positiva y son mutuamente excluyentes, entonces también son independientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si A y B son mutuamente excluyentes con P(A) > 0 y P(B) > 0, la ocurrencia de A impide que ocurra B, por lo que P(A ∩ B) = 0 ≠ P(A) × P(B). Por ello, son necesariamente dependientes."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una caja hay 20 tarjetas numeradas del 1 al 20. Si se saca una tarjeta al azar, ¿cuál es la probabilidad de obtener un múltiplo de 6 o un número menor que 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/10"
+        },
+        {
+          "id": "B",
+          "text": "7/20"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "9/20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Los múltiplos de 6 son {6, 12, 18} (3 casos) y los menores que 4 son {1, 2, 3} (3 casos). Como no tienen elementos en común, son mutuamente excluyentes: P(A ∪ B) = 3/20 + 3/20 = 6/20 = 3/10."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un aula de 30 estudiantes, 18 practican fútbol, 12 practican vóley y 6 practican ambos deportes. Al elegir un estudiante al azar, ¿cuál es la probabilidad de que practique fútbol o vóley?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4/5"
+        },
+        {
+          "id": "C",
+          "text": "3/5"
+        },
+        {
+          "id": "D",
+          "text": "2/5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Son sucesos no excluyentes porque 6 estudiantes practican ambos deportes. Aplicando la regla general de la adición: P(F ∪ V) = 18/30 + 12/30 - 6/30 = 24/30 = 4/5."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Cuando se extraen dos bolas sucesivamente de una urna con reposición (devolviendo la primera antes de sacar la segunda), ambos sucesos son independientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al devolver el elemento extraído, la composición de la urna vuelve a ser la misma y el resultado de la primera extracción no altera la probabilidad de la segunda; por lo tanto, son sucesos independientes."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "En una caja hay 6 plumones azules y 4 plumones verdes. Se extraen dos plumones uno tras otro sin reposición. ¿Cuál es la probabilidad de que el primero sea azul y el segundo sea verde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6/25"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "4/15"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como es sin reposición, son sucesos dependientes. La probabilidad de que el primero sea azul es 6/10. Al quedar 9 plumones (con 4 verdes), P(V₂ | A₁) = 4/9. Multiplicando: (6/10) × (4/9) = 24/90 = 4/15."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Camila y Mateo resuelven de manera independiente un reto matemático. La probabilidad de que Camila lo resuelva es 3/4 y la de que Mateo lo resuelva es 2/5. ¿Cuál es la probabilidad de que al menos uno de los dos resuelva el reto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/10"
+        },
+        {
+          "id": "B",
+          "text": "11/20"
+        },
+        {
+          "id": "C",
+          "text": "3/20"
+        },
+        {
+          "id": "D",
+          "text": "17/20"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Al ser independientes, P(C ∩ M) = (3/4) × (2/5) = 3/10. Por la regla general de la adición: P(C ∪ M) = 3/4 + 2/5 - 3/10 = 17/20 (o por complemento: 1 - (1/4 × 3/5) = 17/20)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

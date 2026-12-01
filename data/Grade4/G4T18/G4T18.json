@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T18",
+    "grade": 4,
+    "topic_number": 18,
+    "title": "Transformaciones geométricas",
+    "description": "Práctica de homotecia directa e inversa en el plano cartesiano, variación de longitudes y áreas, y composición con isometrías.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la condición para que una homotecia sea directa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La razón k es menor que 0 (k < 0)"
+        },
+        {
+          "id": "B",
+          "text": "La razón k es mayor que 0 (k > 0)"
+        },
+        {
+          "id": "C",
+          "text": "La razón k es igual a 0 (k = 0)"
+        },
+        {
+          "id": "D",
+          "text": "La razón k es igual a -1 (k = -1)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una homotecia es directa cuando su razón de homotecia k es positiva (k > 0), por lo que la figura imagen conserva la misma orientación que la original."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una homotecia inversa de razón k = -1 y centro O equivale a una simetría central (o rotación de 180°) respecto a O, conservando el tamaño de la figura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando k = -1, las longitudes se multiplican por |-1| = 1, así que el tamaño no cambia, pero la figura gira 180° alrededor del centro O, lo que equivale a una simetría central."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si aplicamos una homotecia directa con centro en el origen O(0, 0) y razón k = 3 al punto P(2, -5), ¿cuáles son las coordenadas de su imagen P'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(5, -2)"
+        },
+        {
+          "id": "B",
+          "text": "(6, -15)"
+        },
+        {
+          "id": "C",
+          "text": "(-6, 15)"
+        },
+        {
+          "id": "D",
+          "text": "(6, -5)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando el centro de homotecia es el origen O(0, 0), cada coordenada se multiplica por k: P' = (3 × 2, 3 × (-5)) = (6, -15)."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una homotecia inversa (k < 0), el punto original P y su imagen P' se encuentran siempre al mismo lado respecto al centro de homotecia O.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En una homotecia inversa (k < 0), el centro de homotecia O queda ubicado entre el punto original P y su imagen P'. Es en la homotecia directa donde ambos están al mismo lado de O."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un triángulo tiene un área de 8 cm². Si se le aplica una homotecia inversa de razón k = -3, ¿cuál es el área del triángulo imagen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 cm²"
+        },
+        {
+          "id": "B",
+          "text": "72 cm²"
+        },
+        {
+          "id": "C",
+          "text": "-72 cm²"
+        },
+        {
+          "id": "D",
+          "text": "18 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El área se multiplica por k², nunca por k ni resulta negativa. Como k = -3, entonces k² = (-3)² = 9, y el área imagen es 9 × 8 = 72 cm²."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Halla la imagen del punto P(10, -4) mediante una homotecia directa de centro O(2, 4) y razón k = 1/4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, -2)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(4, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(5/2, -1)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula para centro arbitrario: x' = 2 + (1/4)(10 - 2) = 2 + 2 = 4, y' = 4 + (1/4)(-4 - 4) = 4 - 2 = 2. Por tanto, P'(4, 2)."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La composición de una traslación y una homotecia es siempre conmutativa; es decir, cambiar el orden de aplicación produce el mismo punto final.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La composición de una isometría y una homotecia no es conmutativa en general: aplicar primero la traslación y luego la homotecia suele dar un resultado distinto que al invertir el orden."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Al punto S(-4, 6) se le aplica primero una homotecia inversa de centro O(0, 0) y razón k = -1/2, y después una rotación de 90° en sentido antihorario alrededor del origen. ¿Cuál es su imagen final S'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(-3, -2)"
+        },
+        {
+          "id": "C",
+          "text": "(-3, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(2, -3)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero aplicamos la homotecia con k = -1/2: S₁ = ((-1/2)(-4), (-1/2)(6)) = (2, -3). Luego aplicamos la rotación de 90° antihoraria (x, y) → (-y, x), obteniendo S'(3, 2)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un punto X(x, y) se rota 180° alrededor del origen, luego se traslada según el vector v = (4, -2) y finalmente se le aplica una homotecia de centro O(0, 0) y razón k = 2, obteniéndose X'(10, -8). ¿Cuáles eran las coordenadas iniciales de X?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, -2)"
+        },
+        {
+          "id": "B",
+          "text": "(-1, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(-9, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(-2, 4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Deshacemos en orden inverso: primero dividimos entre k = 2 para obtener (5, -4); luego restamos v = (4, -2) y resulta (1, -2); finalmente deshacemos la rotación de 180° (-x, -y), obteniendo X(-1, 2)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Bajo una homotecia, los puntos A(3, 4) y B(5, 1) se transforman en A'(-3, -2) y B'(-7, 4), respectivamente. ¿Cuál es la razón k y el centro de homotecia O?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k = -2 y O(1, 2)"
+        },
+        {
+          "id": "B",
+          "text": "k = 2 y O(1, 2)"
+        },
+        {
+          "id": "C",
+          "text": "k = -2 y O(-1, 1)"
+        },
+        {
+          "id": "D",
+          "text": "k = -1/2 y O(1, 2)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Comparamos los vectores AB = (2, -3) y A'B' = (-4, 6) = -2(2, -3), así que k = -2. Usando A' - O = k(A - O): -3 - x₀ = -2(3 - x₀) da x₀ = 1, y -2 - y₀ = -2(4 - y₀) da y₀ = 2. Por tanto, O(1, 2)."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

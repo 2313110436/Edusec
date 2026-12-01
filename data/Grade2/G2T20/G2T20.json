@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "id": "G2T20",
+    "grade": 2,
+    "topic_number": 20,
+    "title": "Conceptos básicos de estadística",
+    "description": "Identificación de población, muestra e individuo, cálculo de porcentajes muestrales, clasificación de variables estadísticas y técnicas de recolección de datos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo se llama el procedimiento estadístico en el que se estudia a todos los elementos de la población (n = N)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestreo aleatorio"
+        },
+        {
+          "id": "B",
+          "text": "Muestreo estratificado"
+        },
+        {
+          "id": "C",
+          "text": "Censo"
+        },
+        {
+          "id": "D",
+          "text": "Observación"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando se recopilan datos de toda la población (n = N), el procedimiento se denomina censo; si solo se estudia una parte (n < N), se llama muestreo."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El número de DNI o el número en la camiseta de un futbolista son variables cuantitativas discretas porque se escriben con números.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Los códigos como el DNI, el teléfono o el número de camiseta funcionan como etiquetas sin valor aritmético, por lo que son variables cualitativas nominales."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes opciones corresponde a una variable cualitativa ordinal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nivel de logro escolar (Inicio, Proceso, Logrado, Destacado)"
+        },
+        {
+          "id": "B",
+          "text": "Distrito de residencia de un estudiante"
+        },
+        {
+          "id": "C",
+          "text": "Cantidad de cuadernos comprados"
+        },
+        {
+          "id": "D",
+          "text": "Plato típico favorito"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Una variable cualitativa ordinal tiene categorías con un orden o jerarquía lógica, como Inicio, Proceso, Logrado y Destacado."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si deseas registrar cuántos estudiantes ingresan en bicicleta al colegio durante cinco días sin hacerles preguntas, ¿qué técnica e instrumento son los más adecuados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encuesta y cuestionario"
+        },
+        {
+          "id": "B",
+          "text": "Entrevista y guía de entrevista"
+        },
+        {
+          "id": "C",
+          "text": "Medición y cronómetro"
+        },
+        {
+          "id": "D",
+          "text": "Observación y ficha de observación"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La observación utiliza una ficha de observación o lista de cotejo para registrar hechos o conductas directamente sin preguntar a los individuos."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un estudio distrital sobre reciclaje, la población es N = 500 viviendas y se encuesta a una muestra de n = 75 viviendas. ¿Qué porcentaje de la población representa la muestra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "20%"
+        },
+        {
+          "id": "D",
+          "text": "25%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos P = (n / N) × 100% = (75 / 500) × 100% = 15%."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al organizar los datos de una encuesta aplicada a una muestra de 50 estudiantes, la suma de las frecuencias absolutas de todas las categorías siempre debe ser igual a 50.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. La suma de todas las frecuencias absolutas (f₁ + f₂ + ... + fₖ) debe coincidir siempre con el tamaño total de la muestra n."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un colegio de N = 600 estudiantes se aplicará una encuesta al 15% de la población sobre el menú del quiosco. ¿Cuántos estudiantes deben conformar la muestra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "60 estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "75 estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "120 estudiantes"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos n = (P / 100) × N = (15 / 100) × 600 = 90 estudiantes."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "De cada estudiante de 2.° de secundaria se registra la cantidad de goles anotados en el campeonato y el gasto semanal en movilidad escolar (por ejemplo, S/ 24,50). ¿Cómo se clasifican ambas variables, respectivamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuantitativa continua y cuantitativa discreta"
+        },
+        {
+          "id": "B",
+          "text": "Cualitativa nominal y cuantitativa continua"
+        },
+        {
+          "id": "C",
+          "text": "Cuantitativa discreta y cualitativa ordinal"
+        },
+        {
+          "id": "D",
+          "text": "Cuantitativa discreta y cuantitativa continua"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La cantidad de goles se obtiene por conteo con valores enteros (cuantitativa discreta), mientras que el gasto en soles admite decimales (cuantitativa continua)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un colegio tiene 360 estudiantes distribuidos en tres grados: 150 en 1.°, 120 en 2.° y 90 en 3.° de secundaria. Si se elige una muestra estratificada proporcional de n = 60 estudiantes, ¿cuántos deben seleccionarse de 2.° grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "25 estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "20 estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "30 estudiantes"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El total es N = 150 + 120 + 90 = 360. Para 2.° grado aplicamos n₂ = (N₂ / N) × n = (120 / 360) × 60 = (1/3) × 60 = 20 estudiantes."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una encuesta a n = 80 clientes de una cafetería escolar, 28 prefieren jugo de papaya, 32 prefieren chicha morada y el resto prefiere emoliente. ¿Qué porcentaje de la muestra prefiere emoliente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La frecuencia absoluta de emoliente es 80 - (28 + 32) = 20. Luego, P = (20 / 80) × 100% = (1/4) × 100% = 25%."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

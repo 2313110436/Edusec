@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G2T8",
+    "grade": 2,
+    "topic_number": 8,
+    "title": "Patrones",
+    "description": "Identificación de núcleos de repetición, giros, patrones gráficos compuestos y reglas numéricas de crecimiento en situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un patrón gráfico de repetición, ¿qué es el núcleo del patrón?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La última figura de toda la secuencia"
+        },
+        {
+          "id": "B",
+          "text": "El bloque mínimo de figuras que se repite ordenadamente sin cambiar"
+        },
+        {
+          "id": "C",
+          "text": "La diferencia constante entre dos figuras consecutivas"
+        },
+        {
+          "id": "D",
+          "text": "El ángulo total de rotación después de una vuelta completa"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El núcleo del patrón es el bloque mínimo de figuras ordenadas que se repite una y otra vez sin cambiar en una secuencia periódica."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al dividir una posición n entre la longitud k del núcleo, si el residuo es 0, la figura corresponde a la última posición del núcleo (posición k).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando la división es exacta (residuo 0), la posición n completa un número exacto de núcleos, por lo que coincide con la última figura del núcleo (posición k)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un patrón gráfico tiene un núcleo de 5 figuras en este orden: círculo, triángulo, cuadrado, rombo y pentágono. ¿Qué figura ocupa la posición 18?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Triángulo"
+        },
+        {
+          "id": "B",
+          "text": "Cuadrado"
+        },
+        {
+          "id": "C",
+          "text": "Rombo"
+        },
+        {
+          "id": "D",
+          "text": "Pentágono"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dividimos 18 entre 5: 18 = 5 × 3 + 3. Como el residuo es 3, la posición 18 corresponde a la tercera figura del núcleo, que es el cuadrado."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Una flor de 8 pétalos gira 45° en sentido antihorario en cada paso de una secuencia. ¿Después de cuántos giros vuelve exactamente a su orientación inicial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 giros"
+        },
+        {
+          "id": "B",
+          "text": "6 giros"
+        },
+        {
+          "id": "C",
+          "text": "8 giros"
+        },
+        {
+          "id": "D",
+          "text": "9 giros"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una vuelta completa mide 360°. Dividimos 360° ÷ 45° = 8 giros para que la figura regrese por primera vez a su posición inicial."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En un diseño textil compuesto, el color se repite cada 4 figuras y la forma cada 6 figuras; por lo tanto, la combinación completa se repite cada 10 figuras.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un patrón compuesto no se suman las longitudes de los ciclos (4 + 6 = 10). Se calcula el mínimo común múltiplo: MCM(4, 6) = 12 figuras."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una cenefa repite un bloque de 4 símbolos andinos en orden: chacana, ave, ola y sol. ¿Qué símbolo ocupa la posición 54?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chacana"
+        },
+        {
+          "id": "B",
+          "text": "Ave"
+        },
+        {
+          "id": "C",
+          "text": "Ola"
+        },
+        {
+          "id": "D",
+          "text": "Sol"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dividimos 54 entre la longitud del núcleo (k = 4): 54 = 4 × 13 + 2. Como el residuo es 2, ocupa el segundo lugar del núcleo, que es el símbolo ave."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una flor geométrica inicia con un pétalo apuntando hacia arriba (0°) y gira 60° en sentido horario en cada nueva figura. ¿Cuál será su ángulo equivalente dentro de la primera vuelta en la figura 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60°"
+        },
+        {
+          "id": "B",
+          "text": "120°"
+        },
+        {
+          "id": "C",
+          "text": "180°"
+        },
+        {
+          "id": "D",
+          "text": "240°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Desde la figura 1 hasta la figura 9 realiza 9 - 1 = 8 giros. El ángulo total es 8 × 60° = 480°. Al restar una vuelta completa (360°), obtenemos 480° - 360° = 120°."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "En un mural cultural, las losetas varían según dos ciclos: el motivo sigue el orden escalonado, ave, ola, sol (ciclo de 4) y el color de fondo sigue el orden terracota, crema, ocre (ciclo de 3). ¿Qué loseta estará en la posición 29?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalonado terracota"
+        },
+        {
+          "id": "B",
+          "text": "Ave crema"
+        },
+        {
+          "id": "C",
+          "text": "Escalonado crema"
+        },
+        {
+          "id": "D",
+          "text": "Ola ocre"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para el motivo (k = 4): 29 = 4 × 7 + 1, residuo 1 (escalonado). Para el color (k = 3): 29 = 3 × 9 + 2, residuo 2 (crema). La loseta 29 es escalonado crema."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Una secuencia forma hexágonos regulares unidos en fila compartiendo un lado entre dos consecutivos: la Figura 1 usa 6 palitos, la Figura 2 usa 11 palitos y la Figura 3 usa 16 palitos. ¿Cuántos palitos requiere la Figura 14?",
+      "options": [
+        {
+          "id": "A",
+          "text": "66 palitos"
+        },
+        {
+          "id": "B",
+          "text": "71 palitos"
+        },
+        {
+          "id": "C",
+          "text": "76 palitos"
+        },
+        {
+          "id": "D",
+          "text": "84 palitos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El primer término es 6 y la diferencia constante es 5. La regla general es 6 + (n - 1) × 5 = 5n + 1. Para n = 14: 5(14) + 1 = 70 + 1 = 71 palitos."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Para un pasadizo se colocarán 38 losetas en línea siguiendo un núcleo de 4 piezas: la primera es una loseta central decorada de S/ 12 y las tres siguientes son losetas de borde de S/ 7 cada una. ¿Cuál será el costo total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 297"
+        },
+        {
+          "id": "B",
+          "text": "S/ 311"
+        },
+        {
+          "id": "C",
+          "text": "S/ 316"
+        },
+        {
+          "id": "D",
+          "text": "S/ 321"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dividimos 38 entre 4: 38 = 4 × 9 + 2 (9 núcleos completos y posiciones 1 y 2 adicionales). Hay 9 × 1 + 1 = 10 losetas centrales y 9 × 3 + 1 = 28 de borde. Costo: (10 × 12) + (28 × 7) = 120 + 196 = S/ 316."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

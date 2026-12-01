@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T22",
+    "grade": 2,
+    "topic_number": 22,
+    "title": "Medidas estadísticas",
+    "description": "Cálculo e interpretación de la moda, la mediana y la media aritmética para datos no agrupados.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un aula se preguntó por la fruta favorita de 7 estudiantes y se obtuvo: mango, manzana, mango, plátano, mango, uva, manzana. ¿Cuál es la moda (Mo)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Manzana"
+        },
+        {
+          "id": "B",
+          "text": "Mango"
+        },
+        {
+          "id": "C",
+          "text": "Plátano"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La moda (Mo) es el dato o categoría que aparece con mayor frecuencia. Como mango se repite 3 veces, Mo = mango."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La moda es la única medida de tendencia central que se puede determinar para datos cualitativos, como el color o sabor favorito.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La moda se puede usar tanto en datos numéricos como cualitativos. La mediana requiere orden numérico y la media aritmética requiere sumar y dividir."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cómo se clasifica el conjunto de datos 4, 7, 9, 12, 15 según su cantidad de modas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unimodal"
+        },
+        {
+          "id": "B",
+          "text": "Bimodal"
+        },
+        {
+          "id": "C",
+          "text": "Amodal"
+        },
+        {
+          "id": "D",
+          "text": "Multimodal"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el conjunto 4, 7, 9, 12, 15 ningún dato se repite; todos tienen frecuencia 1. Por lo tanto, no tiene moda y es amodal."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Las calificaciones de 11 estudiantes fueron: 14, 16, 12, 16, 15, 16, 14, 18, 15, 16, 13. ¿Cuál es la moda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La calificación 16 es la que aparece con mayor frecuencia (4 veces). La moda es el valor del dato (16), no su frecuencia (4)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para calcular correctamente la mediana de un conjunto de datos numéricos, primero es obligatorio ordenar los datos de menor a mayor o de mayor a menor.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La mediana es el valor que ocupa la posición central cuando los datos están ordenados. Si la lista está desordenada, el resultado será incorrecto."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Las edades de 7 integrantes de un club de ajedrez son: 13, 15, 12, 14, 16, 12, 14. ¿Cuál es la mediana (Me) de sus edades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 años"
+        },
+        {
+          "id": "B",
+          "text": "13 años"
+        },
+        {
+          "id": "C",
+          "text": "14 años"
+        },
+        {
+          "id": "D",
+          "text": "15 años"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Ordenamos los 7 datos: 12, 12, 13, 14, 14, 15, 16. La posición central es (7 + 1) / 2 = 4, donde se ubica el valor 14 años."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Durante 8 días en Cusco se registraron estas temperaturas máximas (en °C): 18, 21, 19, 20, 17, 22, 19, 20. ¿Cuál es la mediana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 °C"
+        },
+        {
+          "id": "B",
+          "text": "19,5 °C"
+        },
+        {
+          "id": "C",
+          "text": "20 °C"
+        },
+        {
+          "id": "D",
+          "text": "39 °C"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Ordenamos las 8 temperaturas: 17, 18, 19, 19, 20, 20, 21, 22. Los dos valores centrales (posiciones 4 y 5) son 19 y 20, y su promedio es (19 + 20) / 2 = 19,5 °C."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula la media aritmética de los siguientes ahorros semanales (en soles): S/ 15, S/ 20, S/ 12, S/ 18 y S/ 25.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 15"
+        },
+        {
+          "id": "B",
+          "text": "S/ 18"
+        },
+        {
+          "id": "C",
+          "text": "S/ 20"
+        },
+        {
+          "id": "D",
+          "text": "S/ 90"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sumamos todos los ahorros (15 + 20 + 12 + 18 + 25 = 90) y dividimos entre la cantidad total de datos (5): 90 / 5 = S/ 18."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "En el conjunto de propinas semanales S/ 20, S/ 25, S/ 20, S/ 25 y S/ 110, la media aritmética (S/ 40) representa mejor a la mayoría que la mediana (S/ 25).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Como S/ 110 es un valor extremo muy alto, desplaza el promedio a S/ 40 aunque cuatro de los cinco amigos reciben S/ 25 o menos. Por ello, la mediana (S/ 25) representa mejor al grupo."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Lucía obtuvo 14, 16 y 13 en sus tres primeras evaluaciones de Matemática. ¿Qué nota debe obtener en la cuarta evaluación para alcanzar una media aritmética exacta de 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para lograr un promedio de 15 en 4 evaluaciones necesita acumular 4 × 15 = 60 puntos. Como ya suma 14 + 16 + 13 = 43, debe obtener 60 - 43 = 17."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

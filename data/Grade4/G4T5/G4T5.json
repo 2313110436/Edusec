@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T5",
+    "grade": 4,
+    "topic_number": 5,
+    "title": "Variación porcentual, interés, amortización y términos financieros",
+    "description": "Evaluación sobre tasas de variación porcentual, términos financieros peruanos, interés simple y compuesto, y amortización en el sistema francés.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué indicador financiero muestra el costo total real de un préstamo, incluyendo intereses, seguros y comisiones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TREA"
+        },
+        {
+          "id": "B",
+          "text": "IGV"
+        },
+        {
+          "id": "C",
+          "text": "TCEA"
+        },
+        {
+          "id": "D",
+          "text": "Inflación"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La TCEA (Tasa de Costo Efectivo Anual) muestra el costo total real de un préstamo (intereses, seguros y comisiones), mientras que la TREA mide el rendimiento neto de un ahorro."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al calcular la tasa de variación relativa o la variación porcentual de una magnitud, la diferencia (Vf − Vi) siempre se divide entre el valor inicial Vi.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La variación relativa es TV = (Vf − Vi) / Vi, porque el valor inicial Vi constituye siempre la referencia original del cambio y nunca se divide entre el valor final."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "El pasaje interprovincial en una ruta subió de S/ 40 a S/ 46. ¿Cuál fue su variación porcentual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6%"
+        },
+        {
+          "id": "B",
+          "text": "13%"
+        },
+        {
+          "id": "C",
+          "text": "15%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La variación absoluta es ΔV = 46 − 40 = S/ 6. Dividiendo entre el valor inicial: Δ% = (6 / 40) × 100% = 15%."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una casaca cuesta S/ 300. Primero se le aplica un descuento del 20% y luego un descuento adicional del 10% por pago con tarjeta. ¿Cuál es el precio final y el descuento único equivalente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 210 y 30%"
+        },
+        {
+          "id": "B",
+          "text": "S/ 216 y 28%"
+        },
+        {
+          "id": "C",
+          "text": "S/ 220 y 26%"
+        },
+        {
+          "id": "D",
+          "text": "S/ 216 y 30%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos los factores de descuento: 0,80 × 0,90 = 0,72. El precio final es 300 × 0,72 = S/ 216 y el descuento único equivalente es (1 − 0,72) × 100% = 28%."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una boleta por la compra de una impresora muestra un importe total de S/ 826, que ya incluye el 18% de IGV. ¿Cuál es el valor de venta base sin IGV?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 677,32"
+        },
+        {
+          "id": "B",
+          "text": "S/ 700,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 708,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 726,00"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para quitar el 18% de IGV a un precio que ya lo incluye se divide entre 1,18: P_base = 826 / 1,18 = S/ 700,00."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Qué capital debe depositarse a una tasa de interés simple del 1,2% mensual para obtener un interés de S/ 540 en 15 meses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 2 500"
+        },
+        {
+          "id": "B",
+          "text": "S/ 3 000"
+        },
+        {
+          "id": "C",
+          "text": "S/ 3 600"
+        },
+        {
+          "id": "D",
+          "text": "S/ 4 500"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como la tasa (1,2% mensual = 0,012) y el tiempo (15 meses) comparten la misma unidad, despejamos C de I = C · r · t: C = 540 / (0,012 × 15) = 540 / 0,18 = S/ 3 000."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para un mismo capital y una misma tasa efectiva anual, el monto obtenido al finalizar el primer año en interés simple es exactamente igual al obtenido en interés compuesto con capitalización anual.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En el primer periodo (t = 1), ambos regímenes coinciden exactamente porque aún no hay intereses previos capitalizados: C(1 + r·1) = C(1 + r)¹."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Una entidad financiera ofrece una tasa nominal anual del 16% capitalizable trimestralmente. Si inviertes S/ 5 000 durante 1 año, ¿cuál será el monto final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 5 800,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 5 832,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 5 849,29"
+        },
+        {
+          "id": "D",
+          "text": "S/ 5 920,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con capitalización trimestral (k = 4), la tasa por trimestre es i = 16% / 4 = 4% (0,04) y hay n = 4 trimestres en 1 año. Así, M = 5 000 × (1,04)⁴ ≈ S/ 5 849,29."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En el sistema de amortización francés (cuota constante), a medida que avanzan las cuotas, los intereses de cada periodo aumentan y las amortizaciones de capital disminuyen.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Ocurre lo contrario: como el saldo pendiente disminuye con cada pago, los intereses son decrecientes y la amortización de capital es creciente, manteniendo la cuota constante."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un préstamo de S/ 8 000 al 4% de tasa efectiva mensual se paga en 3 cuotas mensuales constantes de S/ 2 882,79 (sistema francés). ¿Cuál es el saldo pendiente luego de pagar la primera cuota?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 5 117,21"
+        },
+        {
+          "id": "B",
+          "text": "S/ 5 437,21"
+        },
+        {
+          "id": "C",
+          "text": "S/ 5 757,21"
+        },
+        {
+          "id": "D",
+          "text": "S/ 2 562,79"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la primera cuota: I₁ = 8 000 × 0,04 = S/ 320,00; la amortización es A₁ = 2 882,79 − 320,00 = S/ 2 562,79; y el saldo final es S₁ = 8 000,00 − 2 562,79 = S/ 5 437,21."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

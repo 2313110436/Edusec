@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T15",
+    "grade": 2,
+    "topic_number": 15,
+    "title": "Formas bidimensionales",
+    "description": "Clasificación de triángulos y cuadriláteros, propiedades de sus ángulos, lados y diagonales, desigualdad triangular y criterios de congruencia.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una escuadra escolar tiene dos lados de igual medida y sus ángulos interiores miden 45°, 45° y 90°. ¿Cómo se clasifica según sus lados y sus ángulos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Equilátero y acutángulo"
+        },
+        {
+          "id": "B",
+          "text": "Isósceles y rectángulo"
+        },
+        {
+          "id": "C",
+          "text": "Escaleno y rectángulo"
+        },
+        {
+          "id": "D",
+          "text": "Isósceles y obtusángulo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al tener dos lados de igual medida es un triángulo isósceles, y al tener un ángulo recto de 90° es un triángulo rectángulo."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Es posible construir un triángulo cuyos tres lados midan 3 cm, 4 cm y 8 cm.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "No satisface la desigualdad triangular porque 3 + 4 = 7, que es menor que 8; los segmentos no logran cerrarse para formar el triángulo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Los ángulos interiores de un triángulo miden x + 20°, 2x + 10° y 2x. ¿Cuál es el valor de x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25°"
+        },
+        {
+          "id": "B",
+          "text": "30°"
+        },
+        {
+          "id": "C",
+          "text": "36°"
+        },
+        {
+          "id": "D",
+          "text": "40°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La suma de los ángulos interiores de todo triángulo es 180°: (x + 20°) + (2x + 10°) + 2x = 180°. Entonces 5x + 30° = 180°, 5x = 150° y x = 30°."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un triángulo △ABC, los ángulos interiores en los vértices A y B miden 48° y 64°, respectivamente. ¿Cuánto mide el ángulo exterior en el vértice C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "68°"
+        },
+        {
+          "id": "B",
+          "text": "102°"
+        },
+        {
+          "id": "C",
+          "text": "112°"
+        },
+        {
+          "id": "D",
+          "text": "132°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por el teorema del ángulo exterior, la medida del ángulo exterior en C es igual a la suma de los dos ángulos interiores no adyacentes: 48° + 64° = 112°."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos triángulos tienen sus tres ángulos interiores respectivamente iguales (AAA), entonces siempre son congruentes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Tener tres ángulos iguales (AAA) no garantiza congruencia, pues los triángulos pueden tener la misma forma pero distinto tamaño (como dos triángulos equiláteros de lados 2 cm y 5 cm)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En dos triángulos △ABC y △DEF se sabe que ∠A = ∠D = 50°, AB = DE = 9 cm y ∠B = ∠E = 65°. ¿Qué criterio confirma que △ABC ≅ △DEF?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LAL"
+        },
+        {
+          "id": "B",
+          "text": "ALA"
+        },
+        {
+          "id": "C",
+          "text": "LLL"
+        },
+        {
+          "id": "D",
+          "text": "AAA"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Se cumplen dos pares de ángulos iguales (∠A = ∠D y ∠B = ∠E) y el lado comprendido entre ellos (AB = DE), lo que corresponde al criterio Ángulo - Lado - Ángulo (ALA)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Qué cuadrilátero convexo tiene sus cuatro lados de igual medida y ángulos opuestos iguales, pero sus ángulos interiores no son de 90°?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rectángulo"
+        },
+        {
+          "id": "B",
+          "text": "Romboide"
+        },
+        {
+          "id": "C",
+          "text": "Rombo"
+        },
+        {
+          "id": "D",
+          "text": "Trapecio isósceles"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El rombo posee cuatro lados de igual medida y ángulos opuestos iguales (no necesariamente rectos de 90°)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En todo rombo, las diagonales son perpendiculares entre sí y siempre tienen exactamente la misma longitud.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En todo rombo las diagonales son perpendiculares y se bisecan, pero solo tienen igual longitud cuando el rombo es también un cuadrado."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Se desea cercar un terreno triangular donde dos lados miden 6 m y 10 m, y el tercer lado debe tener la mayor longitud entera posible. Si cada metro de malla cuesta S/ 12, ¿cuánto se pagará por cercar todo el terreno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 252"
+        },
+        {
+          "id": "B",
+          "text": "S/ 360"
+        },
+        {
+          "id": "C",
+          "text": "S/ 372"
+        },
+        {
+          "id": "D",
+          "text": "S/ 384"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por la desigualdad triangular: 10 - 6 < c < 10 + 6, es decir, 4 < c < 16. El mayor entero posible es c = 15 m. El perímetro es 6 + 10 + 15 = 31 m y el costo es 31 × 12 = S/ 372."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un trapecio, la base media mide 25 cm y el segmento que une los puntos medios de sus diagonales mide 7 cm. ¿Cuánto miden la base mayor (B) y la base menor (b)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B = 32 cm y b = 18 cm"
+        },
+        {
+          "id": "B",
+          "text": "B = 30 cm y b = 20 cm"
+        },
+        {
+          "id": "C",
+          "text": "B = 28 cm y b = 14 cm"
+        },
+        {
+          "id": "D",
+          "text": "B = 36 cm y b = 14 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Como M = (B + b)/2 = 25, entonces B + b = 50. Como s = (B - b)/2 = 7, entonces B - b = 14. Al sumar ambas ecuaciones obtenemos 2B = 64, por lo que B = 32 cm y b = 18 cm."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

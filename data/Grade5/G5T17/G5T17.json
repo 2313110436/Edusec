@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T17",
+    "grade": 5,
+    "topic_number": 17,
+    "title": "Conceptos básicos de estadística",
+    "description": "Diferenciación entre población, muestra, parámetro y estadístico, y aplicación de métodos de muestreo probabilístico y no probabilístico.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un colegio de 800 alumnos, el gasto semanal real promedio de todos es S/ 85, pero en 50 alumnos encuestados resultó S/ 83,40. ¿Qué representa S/ 83,40?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un parámetro poblacional"
+        },
+        {
+          "id": "B",
+          "text": "Un estadístico muestral"
+        },
+        {
+          "id": "C",
+          "text": "Un marco muestral"
+        },
+        {
+          "id": "D",
+          "text": "Una unidad elemental"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un estadístico es una medida numérica descriptiva calculada a partir de los datos de una muestra (los 50 alumnos), mientras que el parámetro corresponde a toda la población."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una encuesta voluntaria respondida por 4500 seguidores de una red social elimina automáticamente el sesgo de selección gracias a su gran tamaño muestral.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Una muestra grande reduce el error aleatorio, pero no corrige el sesgo de selección si el método excluye a parte de la población."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un concurso participan N = 250 proyectos y se elige una muestra aleatoria simple de n = 20 proyectos. ¿Cuál es la probabilidad de que un proyecto específico sea seleccionado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4%"
+        },
+        {
+          "id": "B",
+          "text": "8%"
+        },
+        {
+          "id": "C",
+          "text": "12,5%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el muestreo aleatorio simple, la probabilidad de inclusión es P = n / N = 20 / 250 = 2 / 25 = 0,08, que equivale al 8%."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "De un lote de N = 600 botellas numeradas del 1 al 600 se toma una muestra sistemática de n = 12 botellas con arranque aleatorio r = 18. ¿Qué número corresponde a la quinta botella elegida?",
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "218"
+        },
+        {
+          "id": "C",
+          "text": "250"
+        },
+        {
+          "id": "D",
+          "text": "268"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El intervalo de salto es k = 600 / 12 = 50. Para la quinta botella (m = 5), aplicamos r + (m - 1)·k = 18 + 4 × 50 = 218."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En el muestreo por conglomerados, la población se divide en grupos internamente heterogéneos y similares entre sí, y se sortean solo algunos grupos para evaluarlos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. Cada conglomerado refleja la diversidad de la población (es heterogéneo por dentro y similar a los demás), por lo que basta sortear algunos conglomerados."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una empresa tiene N = 600 trabajadores: 360 en Producción, 150 en Logística y 90 en Administración. Si se toma una muestra estratificada proporcional de n = 60 trabajadores, ¿cuántos serán de Logística?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La fracción de muestreo es n / N = 60 / 600 = 0,10. En Logística corresponden 150 × 0,10 = 15 trabajadores."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para estudiar estrategias exitosas en Olimpiadas de Matemática, un investigador entrevista únicamente a los 8 docentes cuyos alumnos ganaron medallas nacionales. ¿Qué muestreo aplicó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestreo por conveniencia"
+        },
+        {
+          "id": "B",
+          "text": "Muestreo por cuotas"
+        },
+        {
+          "id": "C",
+          "text": "Muestreo intencional o por juicio"
+        },
+        {
+          "id": "D",
+          "text": "Muestreo por conglomerados"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Se seleccionó deliberadamente a los participantes según el criterio experto del investigador por aportar información crítica sobre casos exitosos."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En el muestreo por cuotas es válido calcular el margen de error inferencial clásico porque las cuotas respetan los porcentajes de la población.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. El muestreo por cuotas es no probabilístico porque la selección dentro de cada grupo no es aleatoria; al desconocerse la probabilidad de inclusión, no aplica el margen de error inferencial."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un muestreo en bola de nieve, se inicia con 3 participantes semilla; cada uno refiere a 3 colegas nuevos (primera oleada) y cada uno de estos refiere a otros 3 (segunda oleada). ¿Cuántas personas integran la muestra total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sumamos las semillas más las dos oleadas: 3 + (3 × 3) + (9 × 3) = 3 + 9 + 27 = 39 participantes en total."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un instituto tiene N = 1000 alumnos: 450 en Computación, 350 en Administración y 200 en Contabilidad. Con un presupuesto de S/ 1800 y encuestas de S/ 15 cada una, ¿cuántos alumnos de Computación entran en una muestra estratificada proporcional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El presupuesto permite encuestar a n = 1800 / 15 = 120 alumnos. La fracción de muestreo es 120 / 1000 = 0,12, así que en Computación se sortean 450 × 0,12 = 54 alumnos."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

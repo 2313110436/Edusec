@@ -1,0 +1,345 @@
+{
+  "metadata": {
+    "id": "G1T8",
+    "grade": 1,
+    "topic_number": 8,
+    "title": "Aproximación en expresiones decimales (hasta la centésima)",
+    "description": "Aproximación de números decimales hasta la centésima mediante redondeo por defecto, por exceso y truncamiento.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para redondear un número decimal hasta la centésima, ¿qué cifra decimal se debe observar para decidir si sube o se mantiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La décima (1.ª cifra decimal)"
+        },
+        {
+          "id": "B",
+          "text": "La centésima (2.ª cifra decimal)"
+        },
+        {
+          "id": "C",
+          "text": "La milésima (3.ª cifra decimal)"
+        },
+        {
+          "id": "D",
+          "text": "La diezmilésima (4.ª cifra decimal)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para aproximar hasta la centésima, identificamos la centésima (2.ª cifra decimal) y observamos la cifra siguiente, que es la milésima (3.ª cifra decimal)."
+    },
+
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Cuando un número se aproxima hasta la centésima, el resultado debe escribirse con dos cifras decimales, incluso si la última es cero.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al aproximar hasta la centésima se deben conservar exactamente dos cifras decimales (por ejemplo, 4,30 o 10,00) para expresar ese nivel de precisión."
+    },
+
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al redondear 6,4738 hasta la centésima, ¿qué resultado se obtiene y qué tipo de redondeo es?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6,47 (redondeo por defecto)"
+        },
+        {
+          "id": "B",
+          "text": "6,48 (redondeo por exceso)"
+        },
+        {
+          "id": "C",
+          "text": "6,47 (redondeo por exceso)"
+        },
+        {
+          "id": "D",
+          "text": "6,50 (redondeo por defecto)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La cifra de las milésimas es 3, que es menor que 5. La centésima (7) se mantiene igual y se obtiene 6,47. Como 6,47 < 6,4738, es un redondeo por defecto."
+    },
+
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el resultado de redondear 0,5351 hasta la centésima?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,53"
+        },
+        {
+          "id": "B",
+          "text": "0,54"
+        },
+        {
+          "id": "C",
+          "text": "0,55"
+        },
+        {
+          "id": "D",
+          "text": "0,50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La cifra de las milésimas es 5 (5 ≥ 5), por lo que corresponde un redondeo por exceso: sumamos 1 a la centésima (3 + 1 = 4) y obtenemos 0,54."
+    },
+
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al redondear el número 3,4249 hasta la centésima se obtiene 3,43 porque su última cifra es 9.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para redondear hasta la centésima solo se observa la cifra de las milésimas (4 < 5), no la última cifra (9). Por lo tanto, el resultado correcto es 3,42."
+    },
+
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Qué resultado se obtiene al redondear 9,996 hasta la centésima?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9,99"
+        },
+        {
+          "id": "B",
+          "text": "9,910"
+        },
+        {
+          "id": "C",
+          "text": "10,00"
+        },
+        {
+          "id": "D",
+          "text": "10,0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como la milésima es 6 ≥ 5, sumamos 0,01 a 9,99 y se produce acarreo: 9,99 + 0,01 = 10,00, manteniendo dos cifras decimales."
+    },
+
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si truncamos el número 19,0987 hasta la centésima, ¿qué resultado obtenemos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19,10"
+        },
+        {
+          "id": "B",
+          "text": "19,09"
+        },
+        {
+          "id": "C",
+          "text": "19,00"
+        },
+        {
+          "id": "D",
+          "text": "19,1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para truncar hasta la centésima cortamos después de la segunda cifra decimal (9) y eliminamos las cifras restantes (87) sin modificar las anteriores, obteniendo 19,09."
+    },
+
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para todo número decimal positivo, el truncamiento hasta la centésima siempre produce una aproximación por defecto.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al truncar un número decimal positivo simplemente se eliminan las cifras posteriores al orden indicado, por lo que el resultado siempre es menor o igual que el original (aproximación por defecto)."
+    },
+
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Al aproximar 11,647 hasta la centésima, ¿qué método genera menor error de aproximación y cuál es ese error?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El redondeo (11,65), con un error de 0,003"
+        },
+        {
+          "id": "B",
+          "text": "El truncamiento (11,64), con un error de 0,003"
+        },
+        {
+          "id": "C",
+          "text": "El redondeo (11,65), con un error de 0,007"
+        },
+        {
+          "id": "D",
+          "text": "Ambos métodos tienen el mismo error de 0,005"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El redondeo da 11,65 con error |11,647 - 11,65| = 0,003. El truncamiento da 11,64 con error |11,647 - 11,64| = 0,007. Como 0,003 < 0,007, el redondeo tiene menor error."
+    },
+
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En una librería, Mateo compra 1,75 m de papel lustre a S/ 2,35 el metro. Si redondea el costo exacto hasta la centésima, ¿cuánto pagará?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 4,10"
+        },
+        {
+          "id": "B",
+          "text": "S/ 4,11"
+        },
+        {
+          "id": "C",
+          "text": "S/ 4,12"
+        },
+        {
+          "id": "D",
+          "text": "S/ 4,15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El costo exacto es 1,75 × 2,35 = 4,1125. Como la cifra de las milésimas es 2 (menor que 5), aplicamos redondeo por defecto hasta la centésima y pagará S/ 4,11."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

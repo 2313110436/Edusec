@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T20",
+    "grade": 1,
+    "topic_number": 20,
+    "title": "Escala",
+    "description": "Concepto de escala, tipos numérica y gráfica, clasificación según valores e interpretación de medidas en mapas y planos.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué expresa correctamente la fórmula matemática de la escala?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Longitud real ÷ Longitud en el dibujo"
+        },
+        {
+          "id": "B",
+          "text": "Longitud en el dibujo ÷ Longitud real"
+        },
+        {
+          "id": "C",
+          "text": "Longitud en el dibujo × Longitud real"
+        },
+        {
+          "id": "D",
+          "text": "Longitud real − Longitud en el dibujo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La escala es la razón o cociente entre la longitud en el dibujo y la longitud real del objeto, expresadas en la misma unidad de medida."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al fotocopiar un mapa en un tamaño más grande o más pequeño, la escala gráfica sigue siendo válida porque cambia en la misma proporción que el dibujo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La escala gráfica es una barra graduada impresa en el mapa; cuando se amplía o reduce la imagen, la barra se ajusta en la misma proporción, a diferencia de la escala numérica."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si el dibujo de un engranaje de reloj está hecho a escala 5 : 1, ¿qué tipo de escala se utilizó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escala de reducción"
+        },
+        {
+          "id": "B",
+          "text": "Escala natural"
+        },
+        {
+          "id": "C",
+          "text": "Escala de ampliación"
+        },
+        {
+          "id": "D",
+          "text": "Escala gráfica"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando el primer número es mayor que el segundo (n : 1 con n > 1), el cociente es mayor que 1 y el dibujo es más grande que el objeto real: es una escala de ampliación."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Para expresar o calcular una escala numérica, la longitud en el dibujo y la longitud real deben estar expresadas en la misma unidad de medida.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Ambos términos de la escala deben estar en la misma unidad (por ejemplo, ambos en centímetros o ambos en metros) antes de plantear la razón."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En el plano de una vivienda a escala 1 : 50, el largo de una sala mide 8 cm. ¿Cuál es el largo real de la sala en metros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 m"
+        },
+        {
+          "id": "B",
+          "text": "40 m"
+        },
+        {
+          "id": "C",
+          "text": "0,4 m"
+        },
+        {
+          "id": "D",
+          "text": "6,25 m"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multiplicamos 8 cm × 50 = 400 cm. Luego convertimos centímetros a metros dividiendo entre 100: 400 cm ÷ 100 = 4 m."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una cancha deportiva mide 36 m de largo en la realidad. Si se dibuja en un plano escolar a escala 1 : 300, ¿cuántos centímetros medirá su largo en el plano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,2 cm"
+        },
+        {
+          "id": "B",
+          "text": "12 cm"
+        },
+        {
+          "id": "C",
+          "text": "18 cm"
+        },
+        {
+          "id": "D",
+          "text": "108 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos la medida real a centímetros: 36 m = 36 × 100 cm = 3600 cm. Luego dividimos entre 300: 3600 cm ÷ 300 = 12 cm."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un mapa regional, la distancia real de 15 km entre dos pueblos está representada por 5 cm. ¿Cuál es la escala numérica del mapa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 : 30 000"
+        },
+        {
+          "id": "B",
+          "text": "1 : 300 000"
+        },
+        {
+          "id": "C",
+          "text": "1 : 3 000 000"
+        },
+        {
+          "id": "D",
+          "text": "1 : 750 000"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 15 km a centímetros: 15 × 100 000 = 1 500 000 cm. Simplificando la fracción 5 / 1 500 000 entre 5 obtenemos 1/300 000, es decir, escala 1 : 300 000."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En una escala de ampliación 10 : 1, si el dibujo de un microchip mide 4 cm de lado, entonces el lado real del microchip mide 40 cm.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es falso. En la escala de ampliación 10 : 1 el dibujo es 10 veces más grande que el objeto real, por lo que debemos dividir entre 10: 4 cm ÷ 10 = 0,4 cm (4 mm)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un plano urbano tiene una escala gráfica donde 4 cm equivalen a 200 m reales. Si una avenida mide 9 cm en el plano, ¿qué escala numérica corresponde al plano y cuántos metros mide la avenida?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escala 1 : 500 y 45 m"
+        },
+        {
+          "id": "B",
+          "text": "Escala 1 : 5000 y 450 m"
+        },
+        {
+          "id": "C",
+          "text": "Escala 1 : 50 000 y 4500 m"
+        },
+        {
+          "id": "D",
+          "text": "Escala 1 : 2000 y 450 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Convertimos 200 m = 20 000 cm y simplificamos 4 / 20 000 = 1/5000 (escala 1 : 5000). Para la avenida: 9 cm × 5000 = 45 000 cm = 450 m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En el plano de un departamento a escala 1 : 100, un dormitorio rectangular mide 5 cm de largo por 3 cm de ancho. Si colocar cerámica cuesta S/ 40,00 por metro cuadrado, ¿cuál será el costo total para el dormitorio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 150,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 320,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 600,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 1500,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Convertimos cada dimensión lineal a medida real: 5 cm × 100 = 5 m y 3 cm × 100 = 3 m. El área real es 5 m × 3 m = 15 m². Multiplicando por S/ 40,00 el costo total es S/ 600,00."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

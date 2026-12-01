@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T23",
+    "grade": 1,
+    "topic_number": 23,
+    "title": "Figuras bidimensionales",
+    "description": "Clasificación y propiedades de triángulos y cuadriláteros, cálculo de ángulos, lados, diagonales y resolución de situaciones geométricas cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un triángulo equilátero, sus tres lados tienen igual longitud. ¿Cuánto mide cada uno de sus ángulos interiores?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "180°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un triángulo equilátero tiene sus tres lados de igual longitud y sus tres ángulos interiores iguales, cada uno de 60° (60° + 60° + 60° = 180°)."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un triángulo, dos de sus ángulos interiores miden 72° y 43°. ¿Cuánto mide el tercer ángulo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55°"
+        },
+        {
+          "id": "B",
+          "text": "65°"
+        },
+        {
+          "id": "C",
+          "text": "75°"
+        },
+        {
+          "id": "D",
+          "text": "115°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La suma de los ángulos interiores de todo triángulo es 180°. Como 72° + 43° = 115°, el tercer ángulo mide 180° - 115° = 65°."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Todo cuadrado cumple con las condiciones para ser también un rectángulo y un rombo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El cuadrado tiene cuatro ángulos rectos (propiedad del rectángulo) y cuatro lados iguales (propiedad del rombo), por lo que es un caso especial de ambos."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es el cuadrilátero que tiene únicamente un par de lados opuestos paralelos, llamados bases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paralelogramo"
+        },
+        {
+          "id": "B",
+          "text": "Romboide"
+        },
+        {
+          "id": "C",
+          "text": "Trapecio"
+        },
+        {
+          "id": "D",
+          "text": "Trapezoide"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un trapecio es un cuadrilátero con solo un par de lados opuestos paralelos (base mayor y base menor). Los paralelogramos tienen dos pares y los trapezoides ninguno."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Dos ángulos interiores de un triángulo miden 48° y 67°. ¿Cuánto mide el ángulo exterior ubicado en el tercer vértice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "65°"
+        },
+        {
+          "id": "B",
+          "text": "105°"
+        },
+        {
+          "id": "C",
+          "text": "115°"
+        },
+        {
+          "id": "D",
+          "text": "132°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por la propiedad del ángulo exterior, su medida es igual a la suma de los dos ángulos interiores no adyacentes a él: 48° + 67° = 115°."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Es posible construir un triángulo utilizando varillas de 4 cm, 5 cm y 10 cm de longitud.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Por la desigualdad triangular, la suma de los dos lados menores debe ser mayor que el tercer lado. Aquí 4 + 5 = 9, que es menor que 10, por lo que no puede cerrarse."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un triángulo isósceles, el ángulo desigual (opuesto a la base) mide 40°. ¿Cuánto mide cada uno de los dos ángulos iguales de la base?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40°"
+        },
+        {
+          "id": "B",
+          "text": "50°"
+        },
+        {
+          "id": "C",
+          "text": "70°"
+        },
+        {
+          "id": "D",
+          "text": "140°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si cada ángulo de la base mide x, entonces x + x + 40° = 180°, de donde 2x = 140° y x = 70°."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un paralelogramo PQRS, el ángulo P mide 125°. ¿Cuánto mide su ángulo consecutivo Q?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55°"
+        },
+        {
+          "id": "B",
+          "text": "65°"
+        },
+        {
+          "id": "C",
+          "text": "125°"
+        },
+        {
+          "id": "D",
+          "text": "235°"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "En todo paralelogramo, dos ángulos consecutivos son suplementarios (suman 180°). Por lo tanto, el ángulo Q mide 180° - 125° = 55°."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Todo rombo tiene cuatro lados iguales y sus cuatro ángulos interiores siempre miden 90°.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El rombo tiene cuatro lados iguales y ángulos opuestos iguales (dos agudos y dos obtusos); solo cuando sus ángulos miden 90° se convierte en cuadrado."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Lucía quiere bordear un mantel rectangular de 2,5 m de largo y 1,5 m de ancho con una cinta decorativa. Si cada metro de cinta cuesta S/ 6, ¿cuánto gastará en total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 24"
+        },
+        {
+          "id": "B",
+          "text": "S/ 36"
+        },
+        {
+          "id": "C",
+          "text": "S/ 48"
+        },
+        {
+          "id": "D",
+          "text": "S/ 60"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El perímetro del mantel rectangular es 2 × (2,5 + 1,5) = 2 × 4 = 8 m. Multiplicando por el costo por metro: 8 × 6 = S/ 48."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

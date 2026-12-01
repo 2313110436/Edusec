@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T12",
+    "grade": 3,
+    "topic_number": 12,
+    "title": "Función lineal y lineal afín",
+    "description": "Identificación, representación gráfica y análisis de la función lineal y lineal afín, pendiente, interceptos y modelado con pendiente positiva y negativa.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones corresponde a una función lineal (no afín)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = 3x - 1"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = x²"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = 6x"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una función lineal tiene la forma f(x) = mx con m ≠ 0 y sin término independiente (b = 0). Por eso f(x) = 6x es una función lineal con pendiente m = 6."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La gráfica de toda función lineal de la forma f(x) = mx (con m ≠ 0) pasa obligatoriamente por el origen de coordenadas (0, 0).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al evaluar x = 0 en f(x) = mx se obtiene f(0) = m(0) = 0, lo que demuestra que su recta siempre pasa por el origen (0, 0)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una librería, cada cuaderno cuadriculado cuesta S/ 7. ¿Qué función lineal modela el costo total C(x) por x cuadernos y cuánto se pagará por 8 cuadernos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C(x) = 7x + 8; S/ 64"
+        },
+        {
+          "id": "B",
+          "text": "C(x) = 7x; S/ 56"
+        },
+        {
+          "id": "C",
+          "text": "C(x) = x + 7; S/ 15"
+        },
+        {
+          "id": "D",
+          "text": "C(x) = 8x; S/ 56"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La constante de proporcionalidad es el precio unitario m = 7, así que C(x) = 7x. Al evaluar x = 8, se obtiene C(8) = 7(8) = S/ 56."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En la función lineal afín f(x) = 10 - 3x, ¿cuáles son los valores de la pendiente (m) y de la ordenada al origen (b)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = 10 y b = -3"
+        },
+        {
+          "id": "B",
+          "text": "m = 3 y b = 10"
+        },
+        {
+          "id": "C",
+          "text": "m = -3 y b = 10"
+        },
+        {
+          "id": "D",
+          "text": "m = -10 y b = 3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En f(x) = mx + b, la pendiente m es siempre el coeficiente que multiplica a x (m = -3) y b es el término independiente (b = 10), sin importar el orden en que aparezcan."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Toda función lineal afín f(x) = mx + b (con b ≠ 0) representa una relación de proporcionalidad directa entre x e y.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Solo la función lineal (b = 0) cumple y/x = m constante. En la función lineal afín existe un término independiente b ≠ 0, por lo que no hay proporcionalidad directa."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuáles son los puntos de corte con los ejes Y y X de la función lineal afín f(x) = 4x - 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eje Y: (0, 12) y Eje X: (-3, 0)"
+        },
+        {
+          "id": "B",
+          "text": "Eje Y: (-12, 0) y Eje X: (0, 3)"
+        },
+        {
+          "id": "C",
+          "text": "Eje Y: (0, -12) y Eje X: (3, 0)"
+        },
+        {
+          "id": "D",
+          "text": "Eje Y: (0, 4) y Eje X: (12, 0)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para x = 0, f(0) = -12, por lo que el corte con el eje Y es (0, -12). Igualando 4x - 12 = 0 se obtiene x = 3, así que el corte con el eje X es (3, 0)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un reservorio contiene 120 litros de agua y se abre una llave que lo vacía a razón constante de 15 litros por minuto. ¿Qué función modela el volumen V(t) luego de t minutos y en cuántos minutos quedará vacío?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V(t) = 15t + 120; en 8 minutos"
+        },
+        {
+          "id": "B",
+          "text": "V(t) = -15t + 120; en 8 minutos"
+        },
+        {
+          "id": "C",
+          "text": "V(t) = -120t + 15; en 6 minutos"
+        },
+        {
+          "id": "D",
+          "text": "V(t) = -15t; en 12 minutos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El volumen inicial es b = 120 y disminuye 15 litros por minuto (m = -15), por lo que V(t) = -15t + 120. Igualando -15t + 120 = 0 se obtiene t = 120/15 = 8 minutos."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La gráfica de la función lineal f(x) = -3x es decreciente, pasa por el origen (0, 0) y se ubica en el segundo cuadrante (II) y cuarto cuadrante (IV).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como m = -3 < 0, f(x) = -3x es decreciente, pasa por (0, 0) y sus pares ordenados tienen signos opuestos en x e y, ubicándose en los cuadrantes II y IV."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Halla la regla de correspondencia de la función lineal afín cuya gráfica pasa por los puntos (1, 9) y (4, -3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = -4x + 13"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = 4x + 5"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = -4x + 5"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = -3x + 12"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos la pendiente: m = (-3 - 9) / (4 - 1) = -12 / 3 = -4. Luego sustituimos (1, 9) en y = mx + b: 9 = -4(1) + b, de donde b = 13. La función es f(x) = -4x + 13."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un gimnasio ofrece dos planes mensuales: el Plan A cobra S/ 15 por cada clase sin matrícula, y el Plan B cobra S/ 60 de matrícula fija más S/ 10 por cada clase. ¿Con cuántas clases al mes ambos planes cuestan lo mismo y cuál es ese monto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con 10 clases; S/ 150"
+        },
+        {
+          "id": "B",
+          "text": "Con 12 clases; S/ 180"
+        },
+        {
+          "id": "C",
+          "text": "Con 6 clases; S/ 90"
+        },
+        {
+          "id": "D",
+          "text": "Con 15 clases; S/ 210"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos A(x) = 15x y B(x) = 10x + 60. Igualando 15x = 10x + 60 obtenemos 5x = 60, es decir, x = 12 clases. El costo para 12 clases es A(12) = 15(12) = S/ 180."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T13",
+    "grade": 2,
+    "topic_number": 13,
+    "title": "Función lineal",
+    "description": "Identificación, representación, cálculo de pendiente e interpretación de funciones lineales y funciones lineales afines en situaciones cotidianas.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones representa una función lineal cuya gráfica pasa por el origen (0; 0)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = 3x + 5"
+        },
+        {
+          "id": "B",
+          "text": "f(x) = 4,5x"
+        },
+        {
+          "id": "C",
+          "text": "f(x) = -2x + 1"
+        },
+        {
+          "id": "D",
+          "text": "f(x) = 7"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una función lineal tiene la forma f(x) = mx (con m ≠ 0) y su gráfica siempre pasa por el origen (0; 0). Por ello, f(x) = 4,5x es una función lineal."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Al graficar una función y = f(x) en el plano cartesiano, la variable independiente x se ubica en el eje horizontal (eje X) y la variable dependiente y en el eje vertical (eje Y).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En todo par ordenado (x; y), la variable independiente x se ubica sobre el eje horizontal (eje X o de abscisas) y la variable dependiente y sobre el eje vertical (eje Y o de ordenadas)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si la pendiente m de una recta es negativa (m < 0), ¿cómo se comporta la función al leer su gráfica de izquierda a derecha?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es creciente y la recta sube"
+        },
+        {
+          "id": "B",
+          "text": "Es constante y la recta es horizontal"
+        },
+        {
+          "id": "C",
+          "text": "Es decreciente y la recta baja"
+        },
+        {
+          "id": "D",
+          "text": "Pasa obligatoriamente por el origen"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando m < 0, al aumentar x el valor de y disminuye; por lo tanto, la función es decreciente y la recta baja de izquierda a derecha."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La gráfica de la función lineal afín f(x) = 2x + 6 pasa por el origen de coordenadas (0; 0).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al evaluar x = 0 se obtiene f(0) = 2(0) + 6 = 6. La recta corta al eje Y en el punto (0; 6) y no pasa por el origen (0; 0)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una tienda, 1 kg de quinua cuesta S/ 9,50 y el pago total sigue la función lineal P(x) = 9,5x. ¿Cuánto se pagará por 4 kg de quinua?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 36,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 38,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 39,50"
+        },
+        {
+          "id": "D",
+          "text": "S/ 42,00"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Evaluamos la función lineal P(x) = 9,5x para x = 4: P(4) = 9,5 × 4 = 38. Por 4 kg de quinua se pagará S/ 38,00."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es la pendiente m de la recta que pasa por los puntos A(1; 4) y B(5; 20)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = 4"
+        },
+        {
+          "id": "B",
+          "text": "m = 1/4"
+        },
+        {
+          "id": "C",
+          "text": "m = 5"
+        },
+        {
+          "id": "D",
+          "text": "m = -4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicamos la fórmula de la pendiente: m = (y2 - y1) / (x2 - x1) = (20 - 4) / (5 - 1) = 16 / 4 = 4."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En la función lineal afín h(x) = 12 - 2,5x, ¿cuáles son la pendiente (m) y el intercepto con el eje Y (b)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = 12 y b = -2,5"
+        },
+        {
+          "id": "B",
+          "text": "m = 2,5 y b = 12"
+        },
+        {
+          "id": "C",
+          "text": "m = -2,5 y b = 12"
+        },
+        {
+          "id": "D",
+          "text": "m = -2,5 y b = -12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al escribir la función en la forma h(x) = mx + b resulta h(x) = -2,5x + 12. Por lo tanto, la pendiente es m = -2,5 y el intercepto con el eje Y es b = 12."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si el ciclista A avanza 50 km en 2 horas a velocidad constante y el ciclista B avanza 60 km en 3 horas, entonces la gráfica distancia vs. tiempo del ciclista B tiene mayor pendiente que la del ciclista A.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La pendiente del ciclista A es 50 / 2 = 25 km/h y la del ciclista B es 60 / 3 = 20 km/h. Como 25 > 20, el ciclista A tiene mayor pendiente."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un taxi cobra una tarifa base de S/ 4,50 más S/ 1,60 por cada kilómetro recorrido, según C(d) = 1,6d + 4,5. Si un pasajero pagó S/ 30,10, ¿cuántos kilómetros recorrió?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 km"
+        },
+        {
+          "id": "B",
+          "text": "16 km"
+        },
+        {
+          "id": "C",
+          "text": "18 km"
+        },
+        {
+          "id": "D",
+          "text": "19 km"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Igualamos C(d) = 30,1: 1,6d + 4,5 = 30,1. Restamos 4,5 y queda 1,6d = 25,6; luego d = 25,6 / 1,6 = 16 km."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un gimnasio ofrece la Modalidad 1 (cuota fija de S/ 40,00 más S/ 5,00 por clase) y la Modalidad 2 (sin cuota fija, S/ 10,00 por clase). ¿A cuántas clases al mes debes asistir para pagar exactamente lo mismo en ambas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 clases"
+        },
+        {
+          "id": "B",
+          "text": "6 clases"
+        },
+        {
+          "id": "C",
+          "text": "8 clases"
+        },
+        {
+          "id": "D",
+          "text": "10 clases"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Igualamos ambas funciones de costo: 40 + 5x = 10x. Al despejar tenemos 40 = 5x, por lo tanto x = 8 clases (en ambas se paga S/ 80,00)."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

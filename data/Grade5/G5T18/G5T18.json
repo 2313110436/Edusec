@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T18",
+    "grade": 5,
+    "topic_number": 18,
+    "title": "Recolección de datos",
+    "description": "Diseño de encuestas y guías de observación, cálculo de tamaño de muestra, tasas de respuesta, afijación proporcional, concordancia Kappa y control de sesgos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué tipo de variable estadística es el tiempo exacto (en minutos) que tarda un estudiante en viajar de su casa al colegio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cualitativa nominal"
+        },
+        {
+          "id": "B",
+          "text": "Cualitativa ordinal"
+        },
+        {
+          "id": "C",
+          "text": "Cuantitativa discreta"
+        },
+        {
+          "id": "D",
+          "text": "Cuantitativa continua"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "El tiempo de viaje se obtiene por medición y puede tomar cualquier valor real dentro de un intervalo, por lo que es una variable cuantitativa continua."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si se estudia el gasto en alimentación de todas las familias de una ciudad usando como marco muestral solo un directorio de usuarios con internet fijo, se genera un sesgo de cobertura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Confundir el marco muestral con la población objetivo excluye a los hogares sin conectividad, introduciendo un sesgo de cobertura desde el inicio."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una encuesta sobre el gasto diario (en soles), ¿qué par de intervalos cumple con ser mutuamente excluyente y sin vacíos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De S/ 0 a S/ 10 y de S/ 10 a S/ 20"
+        },
+        {
+          "id": "B",
+          "text": "[0; 10⟩ y [10; 20⟩"
+        },
+        {
+          "id": "C",
+          "text": "De S/ 0 a S/ 9 y de S/ 11 a S/ 20"
+        },
+        {
+          "id": "D",
+          "text": "[0; 10] y [10; 20]"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los intervalos semiabiertos [0; 10⟩ y [10; 20⟩ evitan que un valor exacto como S/ 10 pertenezca a dos opciones a la vez o quede sin categoría."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Se invitó a 200 estudiantes a una encuesta y respondieron válidamente 160. En una escala de Likert del 1 al 5, 40 marcaron 3, 80 marcaron 4 y 40 marcaron 5. ¿Cuál es la tasa de respuesta (TR) y el puntaje promedio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TR = 80% y promedio = 4,00"
+        },
+        {
+          "id": "B",
+          "text": "TR = 80% y promedio = 3,20"
+        },
+        {
+          "id": "C",
+          "text": "TR = 20% y promedio = 4,00"
+        },
+        {
+          "id": "D",
+          "text": "TR = 75% y promedio = 3,80"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "TR = (160 / 200) × 100% = 80%. El puntaje promedio ponderado es (40×3 + 80×4 + 40×5) / 160 = 640 / 160 = 4,00 puntos."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si la fórmula del tamaño de muestra arroja n = 291,18, se debe redondear hacia abajo a 291 porque es el entero más cercano.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Siempre se debe redondear al entero inmediatamente superior (292), ya que redondear hacia abajo haría que el margen de error real supere el límite máximo permitido E."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Para estimar una proporción en una población muy grande (N desconocido) con 95% de confianza (Z² = 3,8416), margen de error E = 0,05 y varianza máxima (p = q = 0,5), ¿qué tamaño de muestra n se necesita?",
+      "options": [
+        {
+          "id": "A",
+          "text": "384"
+        },
+        {
+          "id": "B",
+          "text": "385"
+        },
+        {
+          "id": "C",
+          "text": "196"
+        },
+        {
+          "id": "D",
+          "text": "400"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "n₀ = (3,8416 × 0,5 × 0,5) / 0,05² = 0,9604 / 0,0025 = 384,16. Redondeando al entero inmediatamente superior, se requieren n = 385 encuestas."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se encuestará a n = 300 usuarios de transporte divididos en tres rutas con poblaciones N₁ = 1800, N₂ = 2700 y N₃ = 1500. Por afijación proporcional, ¿cuántas encuestas corresponden a cada ruta (n₁, n₂, n₃)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100, 100 y 100"
+        },
+        {
+          "id": "B",
+          "text": "90, 135 y 75"
+        },
+        {
+          "id": "C",
+          "text": "80, 140 y 80"
+        },
+        {
+          "id": "D",
+          "text": "95, 130 y 75"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La población total es N = 6000. Aplicando n_h = n × (N_h / N): n₁ = 300 × (1800/6000) = 90, n₂ = 300 × (2700/6000) = 135 y n₃ = 300 × (1500/6000) = 75."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Durante 3 horas de observación no participante en una farmacia ingresan 108 personas y 81 de ellas realizan una compra. ¿Cuál es la tasa de llegada por hora (λ) y el porcentaje de conversión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "λ = 27 personas/h y 75%"
+        },
+        {
+          "id": "B",
+          "text": "λ = 36 personas/h y 81%"
+        },
+        {
+          "id": "C",
+          "text": "λ = 36 personas/h y 75%"
+        },
+        {
+          "id": "D",
+          "text": "λ = 32 personas/h y 70%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La tasa de llegada es λ = 108 / 3 = 36 personas/hora, y el porcentaje de conversión es (81 / 108) × 100% = 75%."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Dos observadores evalúan 100 casos («Sí» o «No»): ambos marcan «Sí» en 45, ambos «No» en 35, solo el Obs. 1 marca «Sí» en 15 y solo el Obs. 2 marca «Sí» en 5. ¿Cuál es el coeficiente Kappa (κ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,80"
+        },
+        {
+          "id": "B",
+          "text": "0,50"
+        },
+        {
+          "id": "C",
+          "text": "0,60"
+        },
+        {
+          "id": "D",
+          "text": "0,30"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "P_o = (45 + 35) / 100 = 0,80. Con totales marginales (60 y 40 para Obs. 1; 50 y 50 para Obs. 2), P_e = (0,60)(0,50) + (0,40)(0,50) = 0,50. Entonces κ = (0,80 - 0,50) / (1 - 0,50) = 0,60."
+    },
+    {
+      "id": "Q010",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Se envía una encuesta a 500 socios; responden 300 y 210 dicen «Sí» (70% aparente). Por el posible sesgo de los 200 que no respondieron, la aprobación real sobre los 500 invitados está entre 42% y 82%.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En el escenario mínimo (los 200 no respondientes dicen No): 210 / 500 = 42%. En el escenario máximo (todos dicen Sí): (210 + 200) / 500 = 410 / 500 = 82%."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

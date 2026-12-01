@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T20",
+    "grade": 5,
+    "topic_number": 20,
+    "title": "Medidas estadísticas",
+    "description": "Cálculo e interpretación de medidas de tendencia central, cuantiles, correlación lineal y medidas de dispersión para datos agrupados y no agrupados.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al calcular la media aritmética (x̄) para datos agrupados en intervalos, ¿qué valor representa a todos los datos de cada clase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El límite inferior Lᵢ"
+        },
+        {
+          "id": "B",
+          "text": "La marca de clase xᵢ = (Lᵢ + Lₛ)/2"
+        },
+        {
+          "id": "C",
+          "text": "La amplitud A del intervalo"
+        },
+        {
+          "id": "D",
+          "text": "La frecuencia acumulada Fᵢ"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando los datos están agrupados en intervalos, desconocemos los valores individuales exactos y representamos cada clase mediante su marca de clase xᵢ = (Lᵢ + Lₛ)/2."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una distribución de datos ordenados, se cumple siempre la equivalencia Q₂ = D₅ = P₅₀ = Me.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El segundo cuartil (Q₂), el quinto decil (D₅) y el percentil 50 (P₅₀) dejan exactamente el 50 % de los datos por debajo, por lo que todos equivalen a la mediana (Me)."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un diagrama de dispersión que relaciona la velocidad de viaje (X) con el tiempo de recorrido (Y), a mayor velocidad corresponde menor tiempo. ¿Qué tipo de correlación lineal y signo de r presentan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Correlación positiva, con r > 0"
+        },
+        {
+          "id": "B",
+          "text": "Correlación nula, con r ≈ 0"
+        },
+        {
+          "id": "C",
+          "text": "Correlación negativa, con r < 0"
+        },
+        {
+          "id": "D",
+          "text": "Correlación directa, con r > 1"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando al aumentar una variable la otra disminuye, la nube de puntos desciende de izquierda a derecha: hay correlación negativa (inversa) y el coeficiente de Pearson cumple r < 0."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Si dos aulas tienen medias aritméticas distintas en un examen, siempre es más homogénea aquella que tiene menor desviación estándar (σ).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Cuando dos conjuntos tienen promedios distintos o unidades diferentes, se debe comparar su dispersión relativa mediante el coeficiente de variación (CV = (σ / x̄) × 100 %), no solo con σ."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Se registró la masa (en kg) de n = 40 paquetes: [2; 6[ (f = 6), [6; 10[ (f = 14), [10; 14[ (f = 12) y [14; 18] (f = 8). ¿Cuál es la media aritmética (x̄)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8,2 kg"
+        },
+        {
+          "id": "B",
+          "text": "10,0 kg"
+        },
+        {
+          "id": "C",
+          "text": "10,2 kg"
+        },
+        {
+          "id": "D",
+          "text": "12,2 kg"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las marcas de clase son 4, 8, 12 y 16. Luego, x̄ = (4×6 + 8×14 + 12×12 + 16×8) / 40 = (24 + 112 + 144 + 128) / 40 = 408 / 40 = 10,2 kg."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Con la misma tabla de masas (en kg): [2; 6[ (f = 6), [6; 10[ (f = 14), [10; 14[ (f = 12) y [14; 18] (f = 8), ¿cuál es el valor de la moda (Mo)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6,8 kg"
+        },
+        {
+          "id": "B",
+          "text": "8,0 kg"
+        },
+        {
+          "id": "C",
+          "text": "9,2 kg"
+        },
+        {
+          "id": "D",
+          "text": "9,5 kg"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La clase modal es [6; 10[ (mayor frecuencia f = 14, Lᵢ = 6, A = 4). Con d₁ = 14 - 6 = 8 y d₂ = 14 - 12 = 2, resulta Mo = 6 + (8 / (8 + 2)) × 4 = 6 + 3,2 = 9,2 kg."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si la covarianza entre dos variables es S_xy = 18, con desviaciones estándar σ_x = 5 y σ_y = 4,5, ¿cuál es el coeficiente de correlación de Pearson (r) y su interpretación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "r = 0,80 (correlación positiva fuerte)"
+        },
+        {
+          "id": "B",
+          "text": "r = 0,60 (correlación positiva moderada)"
+        },
+        {
+          "id": "C",
+          "text": "r = 1,25 (correlación positiva perfecta)"
+        },
+        {
+          "id": "D",
+          "text": "r = -0,80 (correlación negativa fuerte)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicando r = S_xy / (σ_x × σ_y) = 18 / (5 × 4,5) = 18 / 22,5 = 0,80. Como 0,70 ≤ |r| < 1 y es positivo, indica una correlación positiva fuerte."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si en una convocatoria de becas el puntaje de un postulante equivale al percentil 85 (P₈₅), significa que respondió correctamente el 85 % de las preguntas del examen.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El percentil 85 (P₈₅) indica una posición relativa: su puntaje supera o iguala al 85 % de todos los postulantes y solo queda por debajo del 15 % superior, no representa el porcentaje de aciertos."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En la distribución de gastos semanales (en S/) de n = 40 estudiantes: [10; 20[ (f = 6), [20; 30[ (f = 10), [30; 40[ (f = 16) y [40; 50] (f = 8), ¿cuál es el séptimo decil (D₇)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 37,50"
+        },
+        {
+          "id": "B",
+          "text": "S/ 32,50"
+        },
+        {
+          "id": "C",
+          "text": "S/ 27,50"
+        },
+        {
+          "id": "D",
+          "text": "S/ 38,75"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La posición es Pos = (7 × 40) / 10 = 28. Como F₂ = 16 < 28 ≤ F₃ = 32, cae en [30; 40[ (Lᵢ = 30, f₃ = 16, A = 10). Así, D₇ = 30 + ((28 - 16) / 16) × 10 = 30 + 7,50 = S/ 37,50."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En un estudio sobre minutos de lectura diaria de n = 25 estudiantes: [5; 15[ (f = 8), [15; 25[ (f = 9) y [25; 35] (f = 8), ¿cuáles son la varianza poblacional (σ²) y la desviación estándar (σ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "σ² = 64 min² y σ = 8 min"
+        },
+        {
+          "id": "B",
+          "text": "σ² = 8 min² y σ = 64 min"
+        },
+        {
+          "id": "C",
+          "text": "σ² = 32 min² y σ = 5,66 min"
+        },
+        {
+          "id": "D",
+          "text": "σ² = 66,67 min² y σ = 8,16 min"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Las marcas de clase son 10, 20 y 30, con media x̄ = (80 + 180 + 240) / 25 = 20 min. Luego, σ² = [8(10 - 20)² + 9(20 - 20)² + 8(30 - 20)²] / 25 = 1600 / 25 = 64 min², y σ = √64 = 8 min."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

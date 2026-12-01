@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T9",
+    "grade": 4,
+    "topic_number": 9,
+    "title": "Sistema de inecuaciones y región factible",
+    "description": "Resolución de sistemas de inecuaciones lineales con dos incógnitas, identificación de tipos de solución y optimización mediante la región factible.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo se traza gráficamente la recta frontera de la inecuación 3x - 2y < 6 y qué indica sobre los puntos de esa recta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Línea continua; sí incluye a los puntos de la recta"
+        },
+        {
+          "id": "B",
+          "text": "Línea discontinua; no incluye a los puntos de la recta"
+        },
+        {
+          "id": "C",
+          "text": "Línea continua; no incluye a los puntos de la recta"
+        },
+        {
+          "id": "D",
+          "text": "Línea discontinua; sí incluye a los puntos de la recta"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las desigualdades estrictas (< o >) representan fronteras abiertas: se trazan con línea discontinua y no incluyen a los puntos ubicados sobre la recta frontera."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La solución gráfica de un sistema de inecuaciones lineales corresponde a la intersección de los semiplanos que satisfacen cada desigualdad.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En un sistema de inecuaciones todas las condiciones deben cumplirse de manera simultánea, por lo que el conjunto solución es la intersección de todos los semiplanos."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En problemas reales, ¿qué garantizan las restricciones de no negatividad x ≥ 0 e y ≥ 0 en el plano cartesiano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que la región solución permanezca dentro del primer cuadrante"
+        },
+        {
+          "id": "B",
+          "text": "Que el sistema sea siempre incompatible"
+        },
+        {
+          "id": "C",
+          "text": "Que todas las rectas frontera pasen por el origen"
+        },
+        {
+          "id": "D",
+          "text": "Que la región factible sea siempre no acotada"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Las restricciones de no negatividad x ≥ 0 e y ≥ 0 garantizan que la representación gráfica permanezca siempre dentro del primer cuadrante, incluyendo los semiejes positivos."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si la recta frontera de una inecuación pasa exactamente por el origen (0, 0), igualmente se puede usar (0, 0) como punto de prueba para sombrear el semiplano.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si la recta pasa por (0, 0), ese punto pertenece a la recta frontera y no a ninguno de los dos semiplanos; se debe elegir otro punto externo, como (1, 0) o (0, 1)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Dado el sistema formado por x + 2y ≤ 6 y 2x - y > 1, ¿cuál de los siguientes puntos es solución del sistema?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(3, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(4, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(0, 3)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al evaluar (3, 1) en ambas inecuaciones se cumple 3 + 2(1) = 5 ≤ 6 y 2(3) - 1 = 5 > 1. Los otros puntos incumplen al menos una de las dos desigualdades."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Qué tipo de solución presenta el sistema formado por 2x + y ≤ 4 y 2x + y ≥ 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solución acotada en forma triangular"
+        },
+        {
+          "id": "B",
+          "text": "Solución degenerada reducida a una recta"
+        },
+        {
+          "id": "C",
+          "text": "Sistema incompatible (conjunto vacío ∅)"
+        },
+        {
+          "id": "D",
+          "text": "Solución no acotada en el primer cuadrante"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las rectas 2x + y = 4 y 2x + y = 7 son paralelas y ningún par (x, y) puede hacer que 2x + y sea menor o igual que 4 y mayor o igual que 7 al mismo tiempo; por eso S = ∅."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si una región factible es acotada, la función objetivo lineal Z = px + qy siempre alcanza su valor máximo y su valor mínimo en al menos uno de los vértices de la región.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El teorema fundamental de la programación lineal establece que, cuando la región factible es acotada, la función objetivo Z = px + qy alcanza sus valores máximo y mínimo en al menos uno de sus vértices."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "En el sistema formado por x + y ≤ 5, y ≥ x - 1, x ≥ 0 e y ≥ 0, ¿cuáles son las coordenadas del vértice donde se intersecan las rectas x + y = 5 e y = x - 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, 3)"
+        },
+        {
+          "id": "B",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(4, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 0)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al sustituir y = x - 1 en x + y = 5 resulta x + (x - 1) = 5, entonces 2x = 6 y x = 3. Luego y = 3 - 1 = 2, por lo que el vértice es (3, 2)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Halla el valor máximo de la función objetivo Z = 40x + 30y sujeta a las restricciones: x + y ≤ 7, 2x + y ≤ 10, x ≥ 0 e y ≥ 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "210"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "280"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Los vértices de la región factible son (0, 0), (5, 0), (3, 4) y (0, 7). Evaluando Z = 40x + 30y se obtiene 0, 200, 240 y 210 respectivamente; el máximo es 240 en (3, 4)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "Un nutricionista combina x kg de mezcla A (S/ 6/kg) e y kg de mezcla B (S/ 10/kg) para minimizar el costo C = 6x + 10y, sujeto a 2x + y ≥ 8, x + 2y ≥ 10, x ≥ 0 e y ≥ 0. ¿Cuál es el costo mínimo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 48"
+        },
+        {
+          "id": "B",
+          "text": "S/ 52"
+        },
+        {
+          "id": "C",
+          "text": "S/ 60"
+        },
+        {
+          "id": "D",
+          "text": "S/ 80"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los vértices de la región factible son (0, 8), (2, 4) y (10, 0). Al evaluar C = 6x + 10y se obtiene S/ 80, S/ 52 y S/ 60 respectivamente; el costo mínimo es S/ 52 en (2, 4)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T29",
+    "grade": 1,
+    "topic_number": 29,
+    "title": "Variables estadísticas",
+    "description": "Identificación y clasificación de variables cuantitativas discretas y variables cualitativas nominales y ordinales, junto con el cálculo de rango y frecuencias.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un colegio de 450 alumnos se encuesta a 30 estudiantes sobre la cantidad de libros que leyeron en el año y uno responde '4 libros'. ¿Qué representa '4 libros'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La población"
+        },
+        {
+          "id": "B",
+          "text": "La muestra"
+        },
+        {
+          "id": "C",
+          "text": "La variable estadística"
+        },
+        {
+          "id": "D",
+          "text": "Un dato estadístico"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Un dato estadístico es el valor o respuesta particular que toma la variable en cada elemento observado, en este caso '4 libros'."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes opciones es una variable cuantitativa discreta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El color de mochila de cada estudiante"
+        },
+        {
+          "id": "B",
+          "text": "La cantidad de hermanos que tiene un estudiante"
+        },
+        {
+          "id": "C",
+          "text": "El nivel de satisfacción con el comedor"
+        },
+        {
+          "id": "D",
+          "text": "El distrito donde vive cada familia"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La cantidad de hermanos se obtiene mediante el conteo y toma valores enteros aislados (0, 1, 2, 3, ...), por lo que es cuantitativa discreta."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El número de DNI de una persona es una variable cuantitativa discreta porque se escribe usando dígitos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Aunque el DNI usa dígitos, solo sirve para identificar a la persona y no representa una cantidad contable ni permite operaciones aritméticas; es una variable cualitativa nominal."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes variables es cualitativa ordinal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El plato típico favorito (ceviche, lomo saltado, causa)"
+        },
+        {
+          "id": "B",
+          "text": "La talla de polo escolar (S, M, L, XL)"
+        },
+        {
+          "id": "C",
+          "text": "El idioma que se habla en casa"
+        },
+        {
+          "id": "D",
+          "text": "El tipo de sangre (A, B, AB, O)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las tallas de polo (S, M, L, XL) son categorías que poseen un orden lógico de menor a mayor tamaño, por lo que forman una variable cualitativa ordinal."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Con las categorías de una variable cualitativa ordinal, como 'malo, regular, bueno', se pueden calcular sumas y promedios numéricos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Las variables cualitativas describen cualidades o categorías no numéricas; no tiene sentido sumarlas ni promediarlas, solo se cuentan sus frecuencias y porcentajes."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una encuesta sobre el número de mascotas en casa se obtuvieron los datos: 1, 0, 2, 1, 3, 0, 1, 2, 1, 0, 2 y 1. ¿Cuál es el rango (R) de estos datos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El rango es la diferencia entre el valor máximo y el valor mínimo: R = 3 - 0 = 3."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se encuestó a 20 estudiantes sobre su fruta favorita y 7 eligieron la manzana. ¿Qué porcentaje de estudiantes prefiere la manzana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "70%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos el porcentaje dividiendo la frecuencia absoluta entre el total de datos y multiplicando por 100%: (7 / 20) × 100% = 0,35 × 100% = 35%."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un vendedor de helados cobra S/ 3 por unidad. Si 6 amigos compraron 2, 1, 3, 2, 1 y 3 helados respectivamente, pagaron S/ 36 en total.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al sumar las cantidades discretas obtenemos 2 + 1 + 3 + 2 + 1 + 3 = 12 helados. Multiplicando por S/ 3 cada uno resulta 12 × 3 = S/ 36."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Los talleres llevados por 10 estudiantes este año fueron: 1, 0, 2, 1, 3, 1, 0, 2, 1 y 2. ¿Cuál es el valor más frecuente y cuál es su frecuencia relativa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 taller, con frecuencia relativa 0,40"
+        },
+        {
+          "id": "B",
+          "text": "2 talleres, con frecuencia relativa 0,30"
+        },
+        {
+          "id": "C",
+          "text": "1 taller, con frecuencia relativa 0,30"
+        },
+        {
+          "id": "D",
+          "text": "3 talleres, con frecuencia relativa 0,10"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El valor 1 aparece 4 veces (es el más frecuente) de un total de n = 10 datos. Su frecuencia relativa es h = 4 / 10 = 0,40."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una evaluación aplicada a 25 estudiantes, 5 obtuvieron 'En inicio', 8 'En proceso', 9 'Logro esperado' y 3 'Logro destacado'. ¿Qué tipo de variable es y qué porcentaje alcanzó al menos 'Logro esperado'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cualitativa nominal; 36%"
+        },
+        {
+          "id": "B",
+          "text": "Cualitativa ordinal; 48%"
+        },
+        {
+          "id": "C",
+          "text": "Cuantitativa discreta; 48%"
+        },
+        {
+          "id": "D",
+          "text": "Cualitativa ordinal; 36%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los niveles de logro siguen una jerarquía de menor a mayor, por lo que es una variable cualitativa ordinal. Quienes alcanzaron al menos 'Logro esperado' son 9 + 3 = 12 estudiantes de 25, es decir (12 / 25) × 100% = 48%."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

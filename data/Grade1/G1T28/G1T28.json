@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T28",
+    "grade": 1,
+    "topic_number": 28,
+    "title": "Conceptos básicos de estadística",
+    "description": "Identificación de población, individuo y muestra, diferenciación entre censo y muestreo, análisis de representatividad y sesgo, y aplicación de técnicas de muestreo.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un estudio estadístico, ¿cómo se llama al conjunto completo de todos los elementos sobre los cuales deseamos obtener información?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestra"
+        },
+        {
+          "id": "B",
+          "text": "Población"
+        },
+        {
+          "id": "C",
+          "text": "Individuo"
+        },
+        {
+          "id": "D",
+          "text": "Sesgo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La población es el conjunto completo de todos los elementos, individuos u objetos que comparten características comunes y sobre los cuales se desea sacar conclusiones."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Cada unidad estadística o individuo de una población siempre tiene que ser una persona.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un individuo o unidad estadística no necesariamente es una persona; también puede ser un objeto, una vivienda, una pila, una botella o una institución."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un colegio de 900 estudiantes se entrevista a 125 alumnos de primer grado para saber qué medio de transporte usan todos los alumnos del colegio. ¿Cuál es el tamaño de la población (N)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125 estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "775 estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "900 estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "1025 estudiantes"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La población siempre se define por el objetivo completo de la investigación (todos los 900 estudiantes del colegio), no por la cantidad de personas encuestadas."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes poblaciones es un ejemplo de población infinita?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los 32 estudiantes del 1.° A de secundaria"
+        },
+        {
+          "id": "B",
+          "text": "Los 1200 libros de una biblioteca escolar"
+        },
+        {
+          "id": "C",
+          "text": "Las 18 500 viviendas de un distrito"
+        },
+        {
+          "id": "D",
+          "text": "Todos los posibles resultados al lanzar una moneda infinitas veces"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Una población infinita es aquella cuyo número de elementos es ilimitado o imposible de contar en su totalidad, como los resultados al lanzar una moneda infinitas veces."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Una muestra con muchos integrantes siempre es representativa, sin importar cómo haya sido seleccionada.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El tamaño grande de una muestra no garantiza por sí solo que sea representativa; si la forma de selección excluye sistemáticamente a otros grupos, se produce sesgo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un instituto de 1200 estudiantes se encuesta a una muestra de 180 alumnos. ¿Qué fracción irreducible y qué porcentaje de la población representa esta muestra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/20 y 15%"
+        },
+        {
+          "id": "B",
+          "text": "1/5 y 20%"
+        },
+        {
+          "id": "C",
+          "text": "3/10 y 30%"
+        },
+        {
+          "id": "D",
+          "text": "1/8 y 12,5%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La fracción de la muestra es 180/1200, que al simplificarse entre 60 resulta 3/20. Luego, (3/20) × 100% = 15%."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Se coloca el nombre de todos los trabajadores de una empresa en una urna y se extraen 30 nombres al azar. ¿A qué tipo de muestreo corresponde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestreo por conveniencia"
+        },
+        {
+          "id": "B",
+          "text": "Muestreo estratificado"
+        },
+        {
+          "id": "C",
+          "text": "Muestreo aleatorio simple"
+        },
+        {
+          "id": "D",
+          "text": "Estudio censal"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el muestreo aleatorio simple todos los elementos de la población tienen exactamente la misma probabilidad de ser elegidos, como en un sorteo."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para reportar las notas finales en la libreta de sus 90 estudiantes, un docente puede evaluar únicamente a una muestra de 30 alumnos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Cuando se necesita conocer información individual indispensable de cada integrante (como las notas finales), no se debe usar una muestra, sino evaluar a toda la población (censo)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En un taller deportivo participan 300 estudiantes: 90 en natación, 120 en fútbol y 90 en vóley. Si se elige una muestra estratificada proporcional de 50 estudiantes, ¿cuántos se deben seleccionar de cada categoría?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 de natación, 20 de fútbol y 15 de vóley"
+        },
+        {
+          "id": "B",
+          "text": "10 de natación, 25 de fútbol y 15 de vóley"
+        },
+        {
+          "id": "C",
+          "text": "16 de natación, 18 de fútbol y 16 de vóley"
+        },
+        {
+          "id": "D",
+          "text": "20 de natación, 15 de fútbol y 15 de vóley"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicamos la fórmula nᵢ = (Nᵢ/N) × n: en natación (90/300) × 50 = 15, en fútbol (120/300) × 50 = 20 y en vóley (90/300) × 50 = 15. La suma es 15 + 20 + 15 = 50."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una empresa con 600 empleados realiza una encuesta que cuesta S/ 4,00 por persona. Si aplica un muestreo aleatorio simple al 15% de la población en lugar de hacer un censo, ¿cuánto dinero ahorrará?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 360,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 1800,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 2040,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 2400,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El censo cuesta 600 × 4,00 = S/ 2400,00. El 15% de 600 es 90 empleados, por lo que la muestra cuesta 90 × 4,00 = S/ 360,00. El ahorro es 2400,00 - 360,00 = S/ 2040,00."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

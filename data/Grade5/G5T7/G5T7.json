@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G5T7",
+    "grade": 5,
+    "topic_number": 7,
+    "title": "Sistema de ecuaciones lineales",
+    "description": "Comprensión, clasificación gráfica y algebraica, modelamiento y resolución de sistemas de ecuaciones lineales con dos incógnitas mediante igualación, sustitución y reducción.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de los siguientes pares ordenados (x; y) es solución del sistema formado por x + y = 5 y x + 2y = 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4; 1)"
+        },
+        {
+          "id": "B",
+          "text": "(3; 2)"
+        },
+        {
+          "id": "C",
+          "text": "(2; 3)"
+        },
+        {
+          "id": "D",
+          "text": "(1; 4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al reemplazar x = 3 e y = 2 en ambas ecuaciones se cumple: 3 + 2 = 5 y 3 + 2(2) = 7. Los demás pares solo cumplen la primera ecuación."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Un sistema de ecuaciones lineales incompatible corresponde gráficamente a dos rectas paralelas que no tienen ningún punto en común.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Un sistema incompatible carece de solución (C.S. = ∅), lo que significa geométricamente que sus rectas son paralelas distintas y nunca se intersecan."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Dado el sistema en forma canónica a₁x + b₁y = c₁ y a₂x + b₂y = c₂ (con coeficientes no nulos), ¿qué condición indica que es compatible determinado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a₁/a₂ = b₁/b₂ = c₁/c₂"
+        },
+        {
+          "id": "B",
+          "text": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂"
+        },
+        {
+          "id": "C",
+          "text": "a₁/a₂ ≠ b₁/b₂"
+        },
+        {
+          "id": "D",
+          "text": "a₁/a₂ ≠ c₁/c₂"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un sistema es compatible determinado (rectas secantes con una única solución) cuando las razones de los coeficientes de x e y son diferentes: a₁/a₂ ≠ b₁/b₂."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Sin resolver paso a paso, clasifica el sistema formado por 4x + 5y = 12 y 8x + 10y = 15 según su número de soluciones.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compatible determinado (una única solución)"
+        },
+        {
+          "id": "B",
+          "text": "Compatible indeterminado (infinitas soluciones)"
+        },
+        {
+          "id": "C",
+          "text": "Incompatible (sin solución)"
+        },
+        {
+          "id": "D",
+          "text": "Compatible con dos soluciones"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Comparamos las razones: 4/8 = 1/2 y 5/10 = 1/2, pero 12/15 = 4/5 ≠ 1/2. Como a₁/a₂ = b₁/b₂ ≠ c₁/c₂, el sistema es incompatible."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al aplicar el método de igualación, es válido igualar directamente los lados derechos de las dos ecuaciones aunque no se haya despejado la misma incógnita en ambas.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En el método de igualación es indispensable aislar exactamente la misma incógnita (con coeficiente +1) en ambas ecuaciones antes de igualar sus expresiones."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una delegación escolar de 30 personas asistió al teatro pagando S/ 790 en total. Si la entrada de docente (x) costó S/ 35 y la de estudiante (y) S/ 22, ¿qué sistema modela la situación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x + y = 790 ; 35x + 22y = 30"
+        },
+        {
+          "id": "B",
+          "text": "x + y = 30 ; 35x + 22y = 790"
+        },
+        {
+          "id": "C",
+          "text": "x + y = 30 ; 22x + 35y = 790"
+        },
+        {
+          "id": "D",
+          "text": "35x - 22y = 790 ; x + y = 30"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El total de personas se expresa con x + y = 30, y el gasto total según los precios por entrada es 35x + 22y = 790."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "¿Cuál es el conjunto solución del sistema formado por 3x - y = 7 y 2x + 3y = 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{(2; 3)}"
+        },
+        {
+          "id": "B",
+          "text": "{(3; 2)}"
+        },
+        {
+          "id": "C",
+          "text": "{(3; -2)}"
+        },
+        {
+          "id": "D",
+          "text": "{(4; 5)}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "De la primera ecuación, y = 3x - 7. Al sustituir en la segunda: 2x + 3(3x - 7) = 12, de donde 11x = 33 y x = 3. Luego, y = 3(3) - 7 = 2. Por tanto, C.S. = {(3; 2)}."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Resuelve el siguiente sistema con fracciones: x/2 + y/3 = 4 y x - y = 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "C.S. = {(3; 6)}"
+        },
+        {
+          "id": "B",
+          "text": "C.S. = {(6; 3)}"
+        },
+        {
+          "id": "C",
+          "text": "C.S. = {(4; 1)}"
+        },
+        {
+          "id": "D",
+          "text": "C.S. = {(8; 5)}"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicando la primera ecuación por MCM(2; 3) = 6 se obtiene 3x + 2y = 24. De la segunda, x = y + 3. Sustituyendo: 3(y + 3) + 2y = 24, entonces 5y = 15, y = 3, y x = 6."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Determina el valor del parámetro m para que el sistema (m + 2)x - 6y = 9 y 2x - 3y = 5 sea incompatible.",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = 4"
+        },
+        {
+          "id": "B",
+          "text": "m = 2"
+        },
+        {
+          "id": "C",
+          "text": "m = -2"
+        },
+        {
+          "id": "D",
+          "text": "m = 6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para que sea incompatible debe cumplirse (m + 2)/2 = (-6)/(-3) ≠ 9/5. Como (-6)/(-3) = 2 ≠ 9/5, igualamos (m + 2)/2 = 2, obteniendo m + 2 = 4, por lo que m = 2."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una cooperativa mezcla café de S/ 24/kg con café de S/ 36/kg para obtener 60 kg de mezcla a S/ 29/kg. ¿Cuántos kilogramos de cada tipo utilizó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 kg de S/ 24 y 35 kg de S/ 36"
+        },
+        {
+          "id": "B",
+          "text": "35 kg de S/ 24 y 25 kg de S/ 36"
+        },
+        {
+          "id": "C",
+          "text": "30 kg de S/ 24 y 30 kg de S/ 36"
+        },
+        {
+          "id": "D",
+          "text": "40 kg de S/ 24 y 20 kg de S/ 36"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El sistema es x + y = 60 y 24x + 36y = 29(60) = 1740. Simplificando la segunda ecuación entre 12 queda 2x + 3y = 145. Al restar 2x + 2y = 120 se obtiene y = 25 kg (S/ 36) y x = 35 kg (S/ 24)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

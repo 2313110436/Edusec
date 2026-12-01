@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T33",
+    "grade": 1,
+    "topic_number": 33,
+    "title": "Sucesos",
+    "description": "Diferenciación entre experimentos y sucesos aleatorios y deterministas, clasificación en seguros, probables e imposibles y cálculo de probabilidad en escalas cualitativa y cuantitativa.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes situaciones corresponde a un experimento aleatorio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sumar 12 + 8 en una calculadora"
+        },
+        {
+          "id": "B",
+          "text": "Soltar un lápiz en el aire y observar si cae"
+        },
+        {
+          "id": "C",
+          "text": "Extraer sin mirar una bolilla de una urna con bolillas de distintos colores"
+        },
+        {
+          "id": "D",
+          "text": "Calentar agua pura a nivel del mar hasta alcanzar 100 °C"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al extraer una bolilla sin mirar de una urna con distintos colores interviene el azar y no se puede predecir el resultado con certeza antes de hacerlo."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El espacio muestral (Ω) de un experimento aleatorio es el conjunto formado por todos sus resultados posibles.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por definición, el espacio muestral (Ω o E) reúne todos los resultados posibles de un experimento aleatorio, mientras que un suceso es un subconjunto de ese espacio."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al lanzar un dado común de seis caras, ¿cuántos elementos tiene su espacio muestral Ω?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al lanzar un dado común de seis caras, los resultados posibles son Ω = {1, 2, 3, 4, 5, 6}, es decir, tiene 6 elementos."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una bolsa opaca se colocan 4 plumones azules y 2 plumones verdes. Si se extrae un plumón sin mirar, ¿cómo se clasifica el suceso 'sacar un plumón rojo'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suceso seguro"
+        },
+        {
+          "id": "B",
+          "text": "Suceso probable"
+        },
+        {
+          "id": "C",
+          "text": "Suceso imposible"
+        },
+        {
+          "id": "D",
+          "text": "Suceso determinista"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "No hay ningún plumón rojo en la bolsa, por lo que no existe ningún caso favorable (conjunto vacío ∅) y el suceso es imposible."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si un boleto participa en una rifa de 40 boletos y solo hay 1 boleto ganador, el suceso de ganar se clasifica como 'suceso imposible' porque la probabilidad es muy baja.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un suceso imposible tiene probabilidad exactamente igual a 0 (ningún caso favorable). Como hay 1 caso favorable de 40 (P = 1/40 = 2,5%), es un suceso poco probable, no imposible."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una caja hay 10 fichas iguales numeradas del 1 al 10. Si se saca una ficha al azar, ¿cuál es la probabilidad de obtener un número múltiplo de 3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/10 (20%)"
+        },
+        {
+          "id": "B",
+          "text": "3/10 (30%)"
+        },
+        {
+          "id": "C",
+          "text": "4/10 (40%)"
+        },
+        {
+          "id": "D",
+          "text": "1/3 (33,3%)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los casos posibles son 10 y los múltiplos de 3 entre 1 y 10 son {3, 6, 9}, es decir, 3 casos favorables. Por la regla de Laplace, P = 3/10 = 0,3 = 30%."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una ruleta está dividida en 8 sectores iguales: 5 amarillos, 2 rojos y 1 azul. Al girarla una vez, ¿qué categoría de la escala cualitativa describe mejor al suceso 'obtener color amarillo'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Imposible"
+        },
+        {
+          "id": "B",
+          "text": "Poco probable"
+        },
+        {
+          "id": "C",
+          "text": "Igualmente probable"
+        },
+        {
+          "id": "D",
+          "text": "Muy probable"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Hay 5 casos favorables de 8 posibles (5/8 = 0,625). Como es mayor que 1/2 (la mitad) y menor que 1, el suceso es muy probable."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En la escala cuantitativa, un suceso 'igualmente probable' tiene probabilidad 1/2 (0,5 o 50%), mientras que un suceso seguro tiene probabilidad 1 (100%).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Igualmente probable significa que ocurre en la mitad de los casos (1/2 = 0,5 = 50%), mientras que un suceso seguro abarca todos los casos posibles (1 = 100%)."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "En una caja de útiles hay 25 lapiceros: 15 de tinta azul y 10 de tinta negra. Si se toma uno al azar, ¿cuál es la probabilidad de sacar un lapicero de tinta azul expresada como fracción irreducible y porcentaje?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/5 y 60%"
+        },
+        {
+          "id": "B",
+          "text": "2/5 y 40%"
+        },
+        {
+          "id": "C",
+          "text": "3/5 y 35%"
+        },
+        {
+          "id": "D",
+          "text": "15/25 y 50%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicando la regla de Laplace, P(azul) = 15/25. Al simplificar entre 5 se obtiene 3/5, que equivale a 0,6 = 60%."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En una feria hay dos ruletas de igual tamaño: la ruleta X tiene 5 sectores iguales (2 ganadores y 3 sin premio) y la ruleta Y tiene 8 sectores iguales (3 ganadores y 5 sin premio). ¿En cuál conviene participar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En la ruleta Y, porque tiene 3 sectores ganadores y 3 es mayor que 2"
+        },
+        {
+          "id": "B",
+          "text": "En cualquiera, porque ambas tienen exactamente la misma probabilidad"
+        },
+        {
+          "id": "C",
+          "text": "En la ruleta X, porque 2/5 (40%) es mayor que 3/8 (37,5%)"
+        },
+        {
+          "id": "D",
+          "text": "En la ruleta Y, porque 8 sectores son más que 5 sectores"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al tener distinto total de casos posibles, comparamos sus probabilidades: en X es 2/5 = 0,40 = 40% y en Y es 3/8 = 0,375 = 37,5%. Como 40% > 37,5%, conviene la ruleta X."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T21",
+    "grade": 3,
+    "topic_number": 21,
+    "title": "Conceptos básicos de estadística",
+    "description": "Comprensión de población, muestra, unidad estadística, censo, muestreo y cálculo en métodos de muestreo probabilístico.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un colegio de 640 estudiantes, se selecciona al azar a 80 alumnos para conocer su gasto semanal en refrigerio. ¿Cuál es la unidad estadística?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Los 640 estudiantes del colegio"
+        },
+        {
+          "id": "B",
+          "text": "Los 80 alumnos seleccionados"
+        },
+        {
+          "id": "C",
+          "text": "Cada estudiante del colegio"
+        },
+        {
+          "id": "D",
+          "text": "El gasto promedio en refrigerio"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La unidad estadística o individuo es cada elemento individual que conforma la población; en este estudio, es cada estudiante del colegio."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si una encuestadora entrevista a 1200 ciudadanos del país para estimar el gasto mensual promedio en alimentación (S/ 980), el valor S/ 980 es un parámetro.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un parámetro se calcula a partir de toda la población mediante un censo. Como S/ 980 proviene de una muestra de 1200 ciudadanos, es un estadístico."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En un taller de robótica participan N = 160 estudiantes y se elige una muestra de n = 24 participantes. ¿Qué porcentaje de la población representa la muestra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "20%"
+        },
+        {
+          "id": "D",
+          "text": "24%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La fracción de muestreo es f = 24/160 = 3/20 = 0,15. Al multiplicar 0,15 por 100%, obtenemos 15%."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En un aula de N = 40 estudiantes, se sortean n = 5 alumnos mediante muestreo aleatorio simple. ¿Cuál es la probabilidad de que un estudiante específico sea elegido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/5 (20%)"
+        },
+        {
+          "id": "B",
+          "text": "1/8 (12,5%)"
+        },
+        {
+          "id": "C",
+          "text": "1/10 (10%)"
+        },
+        {
+          "id": "D",
+          "text": "1/40 (2,5%)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En el muestreo aleatorio simple, la probabilidad de selección individual es P = n/N = 5/40 = 1/8, que equivale a 12,5%."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Una muestra de gran tamaño, como encuestar a 500 personas únicamente en la puerta de un centro comercial, siempre garantiza representatividad para toda la ciudad.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Un tamaño grande no elimina el sesgo muestral. Encuestar solo en un centro comercial excluye al resto de la ciudad y distorsiona las conclusiones."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para evaluar la comprensión lectora en 30 colegios de una región, se eligen al azar 4 colegios completos y se evalúa a todos sus estudiantes. ¿Qué tipo de muestreo se utilizó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestreo estratificado"
+        },
+        {
+          "id": "B",
+          "text": "Muestreo sistemático"
+        },
+        {
+          "id": "C",
+          "text": "Muestreo por conglomerados"
+        },
+        {
+          "id": "D",
+          "text": "Muestreo por conveniencia"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el muestreo por conglomerados se sortean grupos naturales completos (como colegios, aulas o manzanas) y se estudia a todos los elementos dentro de ellos."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una fábrica se producen N = 400 polos numerados del 1 al 400 y se revisa una muestra sistemática de n = 20 polos. Si el primer polo elegido es el 7, ¿cuáles son las tres primeras posiciones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7, 20 y 40"
+        },
+        {
+          "id": "B",
+          "text": "7, 17 y 27"
+        },
+        {
+          "id": "C",
+          "text": "7, 27 y 47"
+        },
+        {
+          "id": "D",
+          "text": "7, 28 y 49"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El intervalo de selección es k = N/n = 400/20 = 20. Desde el arranque a = 7, sumamos 20 sucesivamente y obtenemos las posiciones 7, 27 y 47."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Un colegio tiene N = 800 estudiantes: 480 en el turno mañana y 320 en el turno tarde. Si se toma una muestra estratificada proporcional de n = 50 alumnos, ¿cuántos corresponden a cada turno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 de mañana y 25 de tarde"
+        },
+        {
+          "id": "B",
+          "text": "30 de mañana y 20 de tarde"
+        },
+        {
+          "id": "C",
+          "text": "32 de mañana y 18 de tarde"
+        },
+        {
+          "id": "D",
+          "text": "35 de mañana y 15 de tarde"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Calculamos proporcionalmente: en el turno mañana son 50 × (480/800) = 30 alumnos, y en el turno tarde son 50 × (320/800) = 20 alumnos."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "El muestreo por cuotas pertenece al muestreo probabilístico porque fija cantidades exactas por categorías (por ejemplo, 25 varones y 25 mujeres).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En el muestreo por cuotas la elección final de las personas queda a criterio del encuestador y no al azar; por eso es un muestreo no probabilístico."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En una planta embotelladora salen N = 1500 botellas numeradas del 1 al 1500. Si se aplica un muestreo sistemático con intervalo k = 25 e inicio en la botella a = 9, ¿cuál es la posición de la última botella revisada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1475"
+        },
+        {
+          "id": "B",
+          "text": "1484"
+        },
+        {
+          "id": "C",
+          "text": "1491"
+        },
+        {
+          "id": "D",
+          "text": "1500"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El tamaño de la muestra es n = N/k = 1500/25 = 60. La última posición se calcula con a + (n - 1) × k = 9 + 59 × 25 = 9 + 1475 = 1484."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

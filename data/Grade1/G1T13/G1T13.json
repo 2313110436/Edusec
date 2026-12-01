@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T13",
+    "grade": 1,
+    "topic_number": 13,
+    "title": "Ecuaciones de la forma: ax+b=0, a y b ∈ Q, a ≠ 0",
+    "description": "Identificación y resolución paso a paso de ecuaciones lineales de la forma ax + b = 0 con coeficientes racionales aplicando las propiedades de la adición y de la multiplicación.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la ecuación 3x - 15 = 0, ¿cuáles son los valores del coeficiente a y del término independiente b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 3 y b = 15"
+        },
+        {
+          "id": "B",
+          "text": "a = 3 y b = -15"
+        },
+        {
+          "id": "C",
+          "text": "a = -15 y b = 3"
+        },
+        {
+          "id": "D",
+          "text": "a = 15 y b = 3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Podemos reescribir 3x - 15 = 0 como 3x + (-15) = 0. Por lo tanto, el coeficiente es a = 3 y el término independiente es b = -15."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una ecuación de la forma ax + b = 0, la condición a ≠ 0 es obligatoria porque si a fuera 0, el término ax se anularía y desaparecería la incógnita.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Si a = 0, entonces ax = 0 · x = 0, por lo que la incógnita x desaparecería y ya no tendríamos una ecuación con una incógnita para resolver."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Para aislar la incógnita en la ecuación x + 14 = 0 aplicando la propiedad de la adición, ¿qué número debemos sumar a ambos miembros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "1/14"
+        },
+        {
+          "id": "C",
+          "text": "-14"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para eliminar el término independiente 14, sumamos su inverso aditivo (opuesto), que es -14, a ambos miembros: x + 14 + (-14) = 0 + (-14)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Por qué número debes multiplicar ambos miembros de la ecuación (2/3)x = 8 para despejar x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "-2/3"
+        },
+        {
+          "id": "C",
+          "text": "3/2"
+        },
+        {
+          "id": "D",
+          "text": "-3/2"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para convertir el coeficiente 2/3 en 1, multiplicamos ambos miembros por su inverso multiplicativo (recíproco), que es 3/2, ya que (3/2) · (2/3) = 1."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La ecuación 4x + 10 = 0 tiene como solución x = 5/2.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al sumar -10 a ambos miembros obtenemos 4x = -10, y al multiplicar por 1/4 resulta x = -10/4 = -5/2. Al comprobar con 5/2: 4(5/2) + 10 = 20 ≠ 0."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Resuelve la ecuación 8x - 32 = 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = -4"
+        },
+        {
+          "id": "B",
+          "text": "x = 4"
+        },
+        {
+          "id": "C",
+          "text": "x = 24"
+        },
+        {
+          "id": "D",
+          "text": "x = 1/4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sumamos 32 a ambos miembros para obtener 8x = 32. Luego multiplicamos ambos miembros por 1/8 y obtenemos x = 32/8 = 4."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "¿Cuál es la solución de la ecuación 5x - 12 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = -12/5"
+        },
+        {
+          "id": "B",
+          "text": "x = 5/12"
+        },
+        {
+          "id": "C",
+          "text": "x = 12/5"
+        },
+        {
+          "id": "D",
+          "text": "x = 7"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sumamos 12 a ambos miembros para obtener 5x = 12. Luego multiplicamos por 1/5 (inverso multiplicativo de 5), obteniendo x = 12/5."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al resolver 0,5x - 3,5 = 0, podemos expresar 0,5 como 1/2 y multiplicar ambos miembros de 0,5x = 3,5 por 2 para obtener x = 7.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como 0,5 = 1/2, su inverso multiplicativo es 2. Al multiplicar ambos miembros de 0,5x = 3,5 por 2 obtenemos x = 7, y al comprobar: 0,5(7) - 3,5 = 0."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Resuelve la ecuación -(3/4)x + 1/2 = 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = -2/3"
+        },
+        {
+          "id": "B",
+          "text": "x = 3/8"
+        },
+        {
+          "id": "C",
+          "text": "x = 2/3"
+        },
+        {
+          "id": "D",
+          "text": "x = -3/2"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sumamos -1/2 a ambos miembros: -(3/4)x = -1/2. Multiplicamos ambos miembros por -4/3 (inverso multiplicativo de -3/4): x = (-4/3) · (-1/2) = 4/6 = 2/3."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Diego compra 4 cuadernos del mismo precio y paga exactamente el total con una tarjeta de regalo de S/ 26, quedando un saldo de S/ 0. ¿Cuál es la ecuación y el precio de cada cuaderno?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4x + 26 = 0; S/ 6,50"
+        },
+        {
+          "id": "B",
+          "text": "4x - 26 = 0; S/ 6,50"
+        },
+        {
+          "id": "C",
+          "text": "4x - 26 = 0; S/ 5,50"
+        },
+        {
+          "id": "D",
+          "text": "26x - 4 = 0; S/ 6,50"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Si x es el precio de cada cuaderno, la ecuación es 4x - 26 = 0. Sumando 26 a ambos miembros queda 4x = 26, y al multiplicar por 1/4 obtenemos x = 26/4 = 6,50 soles."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

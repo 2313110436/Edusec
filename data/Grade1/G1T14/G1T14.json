@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T14",
+    "grade": 1,
+    "topic_number": 14,
+    "title": "Resolución de problemas de ecuaciones de primer grado",
+    "description": "Planteamiento y resolución de ecuaciones de primer grado aplicadas a problemas cotidianos de edades y repartos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si la edad actual de una persona es x, ¿cómo se representa el triple de la edad que tenía hace 4 años?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3x - 4"
+        },
+        {
+          "id": "B",
+          "text": "3(x - 4)"
+        },
+        {
+          "id": "C",
+          "text": "3(x + 4)"
+        },
+        {
+          "id": "D",
+          "text": "x - 12"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La edad hace 4 años es (x - 4). Como se pide el triple de esa edad pasada, el 3 multiplica a toda la expresión: 3(x - 4)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La diferencia entre las edades de dos personas siempre se mantiene constante a lo largo del tiempo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Para todas las personas transcurre exactamente la misma cantidad de años, por lo que la diferencia entre sus edades no cambia en el pasado, presente ni futuro."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "El triple de la edad que tenía Fernanda hace 3 años es igual a 36 años. ¿Qué edad tiene Fernanda actualmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 años"
+        },
+        {
+          "id": "B",
+          "text": "12 años"
+        },
+        {
+          "id": "C",
+          "text": "15 años"
+        },
+        {
+          "id": "D",
+          "text": "18 años"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Planteamos 3(x - 3) = 36. Dividimos entre 3 y obtenemos x - 3 = 12, por lo que x = 15 años."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si Ana recibe 2x soles y Carlos recibe S/ 30 más que Ana, la cantidad que recibe Carlos se expresa como x + 30.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Como la comparación se hace respecto a Ana (2x) y no respecto a x, la expresión correcta para Carlos es 2x + 30."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Se reparten S/ 96 entre dos hermanos de modo que el mayor recibe S/ 16 más que el menor. ¿Cuánto dinero recibe el hermano mayor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 40"
+        },
+        {
+          "id": "B",
+          "text": "S/ 48"
+        },
+        {
+          "id": "C",
+          "text": "S/ 56"
+        },
+        {
+          "id": "D",
+          "text": "S/ 64"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si el menor recibe x y el mayor x + 16, entonces x + (x + 16) = 96, de donde 2x = 80 y x = 40. El hermano mayor recibe 40 + 16 = S/ 56."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Dentro de 10 años, Lucía tendrá el triple de la edad que tenía hace 6 años. ¿Cuál es la edad actual de Lucía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 años"
+        },
+        {
+          "id": "B",
+          "text": "14 años"
+        },
+        {
+          "id": "C",
+          "text": "16 años"
+        },
+        {
+          "id": "D",
+          "text": "18 años"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos x + 10 = 3(x - 6). Al aplicar la propiedad distributiva resulta x + 10 = 3x - 18, entonces 28 = 2x y x = 14 años."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Se reparten S/ 240 entre Ana, Beto y Carla. Beto recibe el doble que Ana, y Carla recibe el triple que Ana. ¿Cuánto recibe Carla?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 40"
+        },
+        {
+          "id": "B",
+          "text": "S/ 80"
+        },
+        {
+          "id": "C",
+          "text": "S/ 100"
+        },
+        {
+          "id": "D",
+          "text": "S/ 120"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Si Ana recibe x, Beto recibe 2x y Carla 3x. Sumando: x + 2x + 3x = 240, es decir 6x = 240 y x = 40. Por lo tanto, Carla recibe 3 × 40 = S/ 120."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si un padre tiene hoy 38 años y su hijo tiene 10 años, dentro de 18 años la edad del padre será el doble de la edad de su hijo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Dentro de 18 años el padre tendrá 38 + 18 = 56 años y el hijo 10 + 18 = 28 años. Como 56 es el doble de 28, la afirmación es verdadera."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "La edad actual de Rodrigo es el doble de la edad de su prima Elena. Hace 6 años, la suma de sus edades era 30 años. ¿Cuál es la edad actual de Rodrigo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 años"
+        },
+        {
+          "id": "B",
+          "text": "22 años"
+        },
+        {
+          "id": "C",
+          "text": "28 años"
+        },
+        {
+          "id": "D",
+          "text": "34 años"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si Elena tiene x años y Rodrigo 2x, hace 6 años tenían (x - 6) y (2x - 6). Resolviendo (x - 6) + (2x - 6) = 30 resulta 3x = 42 y x = 14. Luego, Rodrigo tiene 2 × 14 = 28 años."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Tres amigas reúnen S/ 275 para comprar una bicicleta. Daniela aporta el doble que Luciana, y Sofía aporta S/ 25 menos que Daniela. ¿Cuánto dinero aporta Sofía?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 60"
+        },
+        {
+          "id": "B",
+          "text": "S/ 85"
+        },
+        {
+          "id": "C",
+          "text": "S/ 95"
+        },
+        {
+          "id": "D",
+          "text": "S/ 120"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si Luciana aporta x, Daniela aporta 2x y Sofía aporta 2x - 25. Planteamos x + 2x + (2x - 25) = 275, entonces 5x = 300 y x = 60. Daniela aporta S/ 120 y Sofía aporta 120 - 25 = S/ 95."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

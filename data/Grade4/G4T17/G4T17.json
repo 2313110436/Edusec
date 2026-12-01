@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G4T17",
+    "grade": 4,
+    "topic_number": 17,
+    "title": "Transformaciones geométricas isométricas",
+    "description": "Evaluación sobre propiedades invariantes, simetrías axial y central, traslaciones mediante vectores y rotaciones en el plano cartesiano.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si a un triángulo de perímetro 18 cm y área 15 cm² se le aplica una transformación isométrica, ¿qué ocurre con sus medidas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Su perímetro se duplica y su área se mantiene igual."
+        },
+        {
+          "id": "B",
+          "text": "Tanto su perímetro como su área se conservan iguales."
+        },
+        {
+          "id": "C",
+          "text": "Su área cambia dependiendo del ángulo de giro."
+        },
+        {
+          "id": "D",
+          "text": "Solo conserva la medida de sus ángulos, pero no sus lados."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Toda transformación isométrica es un movimiento rígido que conserva las distancias, los ángulos, el perímetro y el área, produciendo una figura congruente."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La simetría axial es una isometría directa porque conserva la orientación de los vértices de la figura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La simetría axial es una isometría inversa porque invierte la orientación de la figura (como un reflejo en el espejo). Las isometrías directas son la traslación, la rotación y la simetría central."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuáles son las coordenadas de la imagen del punto P(-4, 7) al aplicarle una simetría axial respecto a la recta y = -x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-7, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(7, -4)"
+        },
+        {
+          "id": "C",
+          "text": "(4, -7)"
+        },
+        {
+          "id": "D",
+          "text": "(-4, -7)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La regla de simetría axial respecto a la recta y = -x es (x, y) → (-y, -x). Al aplicarla a P(-4, 7) se intercambian las coordenadas y cambian de signo, resultando (-7, 4)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Determina las coordenadas de la imagen del punto A(-1, 4) al aplicarle una simetría axial respecto a la recta vertical x = 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(-1, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(7, 4)"
+        },
+        {
+          "id": "D",
+          "text": "(5, 4)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para una recta vertical x = a se aplica la regla (x, y) → (2a - x, y). Con a = 3, tenemos x' = 2(3) - (-1) = 7 y y' = 4, por lo que A'(7, 4)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La simetría central respecto a un punto C(h, k) equivale a una rotación de 180° alrededor de C y tiene únicamente a C como punto fijo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La simetría central respecto al centro C equivale exactamente a una rotación de 180° alrededor de C (es una isometría directa) y su único punto fijo es el propio centro C."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una simetría central, la imagen del punto M(1, 6) es M'(9, -4). ¿Cuáles son las coordenadas del centro de simetría C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, -5)"
+        },
+        {
+          "id": "B",
+          "text": "(5, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(10, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(8, -10)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El centro de simetría C es el punto medio del segmento MM': h = (1 + 9)/2 = 5 y k = (6 + (-4))/2 = 1. Por tanto, el centro es C(5, 1)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "A una figura se le aplica la traslación u = (5, -1) y luego la traslación w = (-2, 5). ¿Cuál es el vector equivalente y la distancia total desplazada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vector (3, 4) y distancia 5 u"
+        },
+        {
+          "id": "B",
+          "text": "Vector (7, -4) y distancia 7 u"
+        },
+        {
+          "id": "C",
+          "text": "Vector (3, 4) y distancia 7 u"
+        },
+        {
+          "id": "D",
+          "text": "Vector (5, 1) y distancia 5 u"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La composición de traslaciones suma los vectores: v = (5 + (-2), -1 + 5) = (3, 4). La distancia recorrida es su módulo: √(3² + 4²) = √25 = 5 unidades."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "Reflejar un polígono primero respecto a la recta x = 1 y luego respecto a la recta paralela x = 4 equivale a una traslación horizontal de 6 unidades hacia la derecha.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La composición de dos simetrías axiales respecto a ejes paralelos separados d = 4 - 1 = 3 unidades equivale a una traslación perpendicular de módulo 2d = 6 unidades. Analíticamente: x'' = 2(4) - (2(1) - x) = x + 6."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Calcula las coordenadas de la imagen del punto P(6, 5) al rotarlo 90° en sentido antihorario alrededor del punto C(2, 3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, -1)"
+        },
+        {
+          "id": "B",
+          "text": "(0, 7)"
+        },
+        {
+          "id": "C",
+          "text": "(-5, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(-2, 4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Restamos el centro C(2, 3): (u, v) = (6 - 2, 5 - 3) = (4, 2). Rotamos 90° antihorario con (-v, u) para obtener (-2, 4) y sumamos C(2, 3): P' = (2 - 2, 3 + 4) = (0, 7)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "En un diseño textil de Chinchero (1 u = 10 cm), el triángulo ABC tiene vértices A(1, 2), B(5, 2) y C(1, 5). Si primero se traslada según v = (-3, 4) y luego se rota 90° antihorario respecto al origen, ¿cuál es la posición final C'' y el área del triángulo en cm²?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C''(-9, -2) y área 600 cm²"
+        },
+        {
+          "id": "B",
+          "text": "C''(9, -2) y área 600 cm²"
+        },
+        {
+          "id": "C",
+          "text": "C''(-9, -2) y área 60 cm²"
+        },
+        {
+          "id": "D",
+          "text": "C''(-8, 5) y área 600 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Al trasladar C(1, 5) con (-3, 4) obtenemos C'(-2, 9); al rotarlo 90° antihorario respecto al origen (-y, x) resulta C''(-9, -2). El área de ABC es (4 × 3)/2 = 6 u², y como 1 u² = 100 cm², su área invariante es 600 cm²."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

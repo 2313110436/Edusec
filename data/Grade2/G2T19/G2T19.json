@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T19",
+    "grade": 2,
+    "topic_number": 19,
+    "title": "Transformaciones geométricas",
+    "description": "Aplicación de ampliación, reducción, traslación, rotación, simetría axial y composición de transformaciones en el plano cartesiano.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes transformaciones geométricas modifica el tamaño de una figura conservando su forma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traslación"
+        },
+        {
+          "id": "B",
+          "text": "Rotación"
+        },
+        {
+          "id": "C",
+          "text": "Ampliación o reducción (homotecia)"
+        },
+        {
+          "id": "D",
+          "text": "Simetría axial"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La ampliación y la reducción modifican el tamaño manteniendo la forma (semejanza), mientras que la traslación, rotación y simetría axial son isometrías que conservan forma y tamaño."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si ampliamos un cuadrado en el plano cartesiano con un factor de escala k = 3, su área se multiplica por 9.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando una figura cambia de escala con factor k, su perímetro se multiplica por k y su área se multiplica por k². Como k = 3, el área se multiplica por 3² = 9."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Si el punto M(-3, 5) se traslada 6 unidades hacia la derecha y 4 unidades hacia abajo, ¿cuáles son sus nuevas coordenadas M'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(-9, 9)"
+        },
+        {
+          "id": "C",
+          "text": "(3, 9)"
+        },
+        {
+          "id": "D",
+          "text": "(-9, 1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Moverse 6 unidades a la derecha y 4 hacia abajo corresponde al vector v = (6, -4). Aplicando (x + a, y + b): M'(-3 + 6, 5 - 4) = M'(3, 1)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Luego de aplicar una traslación, el punto A(2, -1) queda ubicado en A'(-3, 4). ¿Cuál fue el vector de traslación v aplicado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1, 3)"
+        },
+        {
+          "id": "B",
+          "text": "(5, -5)"
+        },
+        {
+          "id": "C",
+          "text": "(-5, 5)"
+        },
+        {
+          "id": "D",
+          "text": "(-5, 3)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos v = (x' - x, y' - y): a = -3 - 2 = -5 y b = 4 - (-1) = 5. Por lo tanto, el vector es v = (-5, 5)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Al reflejar el punto P(4, -7) respecto al eje X, se obtiene el punto P'(-4, -7).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al reflejar un punto respecto al eje X, la coordenada que cambia de signo es y (no x), según la regla (x, y) → (x, -y). Así, P(4, -7) se transforma en P'(4, 7)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuáles son las coordenadas del punto P(3, -5) luego de rotarlo 90° en sentido antihorario respecto al origen O(0, 0)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-5, -3)"
+        },
+        {
+          "id": "B",
+          "text": "(5, 3)"
+        },
+        {
+          "id": "C",
+          "text": "(-3, 5)"
+        },
+        {
+          "id": "D",
+          "text": "(-5, 3)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Una rotación de 90° en sentido antihorario respecto al origen sigue la regla (x, y) → (-y, x). Para P(3, -5), se obtiene (-(-5), 3) = (5, 3)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es la imagen del punto K(-3, 5) al reflejarlo respecto a la recta vertical x = 2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(-3, -1)"
+        },
+        {
+          "id": "C",
+          "text": "(7, 5)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 5)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al reflejar respecto a la recta vertical x = a, se conserva y y se aplica x' = 2a - x. Con a = 2 y x = -3: x' = 2(2) - (-3) = 4 + 3 = 7, por lo que K'(7, 5)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al componer dos transformaciones de distinto tipo (como una traslación y una reflexión), siempre se obtiene el mismo resultado sin importar el orden en que se apliquen.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En la composición de transformaciones de distinto tipo, el orden en que se aplican sí importa y generalmente cambia el resultado final."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Se amplía el punto A(5, 4) con un factor de escala k = 2 tomando como centro el punto C(2, 1). ¿Cuáles son las coordenadas de A'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(10, 8)"
+        },
+        {
+          "id": "B",
+          "text": "(8, 7)"
+        },
+        {
+          "id": "C",
+          "text": "(7, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(6, 5)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Usamos P'(h + k(x - h), m + k(y - m)) con C(2, 1), A(5, 4) y k = 2: x' = 2 + 2(5 - 2) = 8 y y' = 1 + 2(4 - 1) = 7. El punto resulta A'(8, 7)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Al punto P(4, -2) se le aplica en orden estricto: 1) rotación de 90° en sentido horario respecto al origen, 2) traslación según v = (3, 5), y 3) reflexión respecto al eje Y. ¿Cuáles son sus coordenadas finales P'''?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(1, -1)"
+        },
+        {
+          "id": "C",
+          "text": "(-5, 9)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "1) Rotación de 90° horario (x, y) → (y, -x): P(4, -2) → P'(-2, -4). 2) Traslación con v = (3, 5): P''(-2 + 3, -4 + 5) = P''(1, 1). 3) Reflexión respecto al eje Y (x, y) → (-x, y): P'''(-1, 1)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T22",
+    "grade": 3,
+    "topic_number": 22,
+    "title": "Recolección de datos",
+    "description": "Fundamentos de recolección de datos estadísticos, clasificación de variables, diseño de encuestas, muestreo proporcional, frecuencias y técnicas de observación.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo se denomina el procedimiento estadístico en el que se recoge información de absolutamente todos los elementos de la población (n = N)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestreo"
+        },
+        {
+          "id": "B",
+          "text": "Censo"
+        },
+        {
+          "id": "C",
+          "text": "Observación"
+        },
+        {
+          "id": "D",
+          "text": "Sesgo"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando se recoge información de todos los elementos de la población (n = N), el procedimiento se llama censo; cuando se estudia solo una parte (n < N), se denomina muestreo."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El gasto diario en soles (S/) de un estudiante en el quiosco es una variable cuantitativa continua porque puede tomar valores decimales dentro de un intervalo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El gasto en soles se expresa numéricamente y puede tomar cualquier valor dentro de un intervalo, incluyendo decimales como S/ 4,50; por ello es una variable cuantitativa continua."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes variables estadísticas es cualitativa ordinal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deporte favorito de los estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "Número de hermanos en una familia"
+        },
+        {
+          "id": "C",
+          "text": "Nivel de satisfacción con el comedor (bajo, medio, alto)"
+        },
+        {
+          "id": "D",
+          "text": "Estatura en metros de los alumnos"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las variables cualitativas ordinales expresan categorías que siguen un orden o jerarquía natural, como el nivel de satisfacción (bajo, medio, alto)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una institución educativa estudian N = 800 alumnos de secundaria. Para conocer sus hábitos de estudio, se encuesta a una muestra de n = 120 estudiantes. ¿Qué porcentaje de la población representa la muestra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "18%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la fórmula de porcentaje muestral: (120 / 800) × 100% = 0,15 × 100% = 15%."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una pregunta cerrada de opción múltiple, usar las alternativas «de S/ 0 a S/ 5» y «de S/ 5 a S/ 10» es correcto porque cubre todos los precios posibles.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es incorrecto porque las categorías se superponen: el valor S/ 5 aparece en dos opciones. Los intervalos deben ser mutuamente excluyentes, como [0; 5[ y [5; 10]."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un estudiante observa desde la vereda, sin intervenir, y registra en una tabla con categorías fijas cuántos ciclistas usan casco en una ciclovía. ¿Qué modalidad de observación está aplicando?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encuesta presencial con cuestionario"
+        },
+        {
+          "id": "B",
+          "text": "Observación participante y no estructurada"
+        },
+        {
+          "id": "C",
+          "text": "Observación no participante y estructurada"
+        },
+        {
+          "id": "D",
+          "text": "Observación indirecta mediante bitácoras"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al permanecer externo sin intervenir es observación no participante, y al usar una tabla cerrada con categorías definidas previamente es observación estructurada."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una encuesta a n = 80 vecinos sobre su medio de transporte principal, 28 respondieron bus, 32 mototaxi, 12 bicicleta y 8 a pie. ¿Qué porcentaje de los encuestados utiliza bus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28%"
+        },
+        {
+          "id": "B",
+          "text": "32%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La frecuencia porcentual se obtiene dividiendo la frecuencia del grupo entre el total de la muestra: (28 / 80) × 100% = 0,35 × 100% = 35%."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la dirección de un colegio desea conocer las razones o motivos por los cuales algunos estudiantes no separan sus residuos en los tachos de reciclaje, conviene aplicar una encuesta en lugar de una observación.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La observación permite medir conductas reales, pero no explica las razones internas o motivaciones; para conocer motivos, dificultades u opiniones conviene usar la encuesta."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un colegio tiene 500 estudiantes: 200 en 1.° grado, 175 en 2.° grado y 125 en 3.° grado. Si se aplicará una encuesta a una muestra proporcional de n = 80 alumnos, ¿cuántos estudiantes se deben encuestar en 2.° grado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Usamos la fórmula de muestreo proporcional: n₂ = (N₂ / N) × n = (175 / 500) × 80 = 0,35 × 80 = 28 estudiantes."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Durante 25 minutos de observación directa en la biblioteca, se registró el ingreso de 45 estudiantes para préstamo de libros, 35 para lectura en sala y 20 para uso de computadora. ¿Cuál fue la tasa de ingreso total por minuto y qué porcentaje acudió para préstamo de libros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 estudiantes/min y 45%"
+        },
+        {
+          "id": "B",
+          "text": "4 estudiantes/min y 35%"
+        },
+        {
+          "id": "C",
+          "text": "2,5 estudiantes/min y 45%"
+        },
+        {
+          "id": "D",
+          "text": "5 estudiantes/min y 40%"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El total observado es k = 45 + 35 + 20 = 100 estudiantes. La tasa de ingreso es r = 100 / 25 = 4 estudiantes/min, y el porcentaje por préstamo de libros es (45 / 100) × 100% = 45%."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

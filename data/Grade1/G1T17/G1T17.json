@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T17",
+    "grade": 1,
+    "topic_number": 17,
+    "title": "Magnitudes directamente proporcionales",
+    "description": "Identificación de magnitudes directamente proporcionales, cálculo de la constante de proporcionalidad directa y uso de la razón proporcional.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes opciones representa una magnitud matemática?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La alegría"
+        },
+        {
+          "id": "B",
+          "text": "El color favorito"
+        },
+        {
+          "id": "C",
+          "text": "La masa en kilogramos"
+        },
+        {
+          "id": "D",
+          "text": "La belleza"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una magnitud es todo aquello que se puede medir o contar mediante un número y una unidad de medida, como la masa en kilogramos (kg)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La edad de una persona y su estatura son magnitudes directamente proporcionales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Aunque ambas aumentan con los años, no lo hacen en la misma proporción: al duplicar la edad (por ejemplo, de 10 a 20 años), una persona no mide el doble."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una panadería cada empanada cuesta S/ 4. Si se compra el triple de empanadas, ¿qué ocurre con el precio total a pagar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aumenta en S/ 3"
+        },
+        {
+          "id": "B",
+          "text": "Se multiplica por 3"
+        },
+        {
+          "id": "C",
+          "text": "Se divide entre 3"
+        },
+        {
+          "id": "D",
+          "text": "Se mantiene igual"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La cantidad de empanadas y el precio total son directamente proporcionales; si una magnitud se multiplica por 3, la otra también se multiplica por 3."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Un ciclista avanza a velocidad constante y en 3 horas recorre 54 km. ¿Cuál es la constante de proporcionalidad directa k entre la distancia y el tiempo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 km/h"
+        },
+        {
+          "id": "B",
+          "text": "51 km/h"
+        },
+        {
+          "id": "C",
+          "text": "57 km/h"
+        },
+        {
+          "id": "D",
+          "text": "162 km/h"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La constante de proporcionalidad directa es el cociente entre la distancia y el tiempo: k = 54 / 3 = 18 km/h."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si la gráfica de dos magnitudes en el plano cartesiano es una línea recta que no pasa por el origen (0, 0), las magnitudes igual son directamente proporcionales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para que dos magnitudes sean directamente proporcionales, todos los puntos deben formar una línea recta que pase necesariamente por el origen (0, 0)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La magnitud A es directamente proporcional a B. Si cuando A = 35 se tiene que B = 5, ¿cuál es el valor de A cuando B = 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "39"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "63"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos primero la constante k = A / B = 35 / 5 = 7. Luego aplicamos A = k × B = 7 × 9 = 63."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una feria escolar, 5 plumones gruesos cuestan S/ 17,50. ¿Cuánto deberá pagar Camila por 8 de esos mismos plumones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 20,50"
+        },
+        {
+          "id": "B",
+          "text": "S/ 24,00"
+        },
+        {
+          "id": "C",
+          "text": "S/ 28,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 35,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Planteamos la razón proporcional 17,50 / 5 = x / 8. Con el producto cruzado obtenemos 5 × x = 140, por lo que x = 140 / 5 = S/ 28,00."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La constante de proporcionalidad directa k puede ser una fracción o un número decimal, como 3/4 o 1,5.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La constante de proporcionalidad directa k no tiene que ser necesariamente un número entero; también puede ser una fracción o un decimal."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Si M es directamente proporcional a N, calcula x + y sabiendo que cuando M = 15, N = 6; cuando M = x, N = 10; y cuando M = 45, N = y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "38"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "43"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hallamos la constante k = M / N = 15 / 6 = 5/2 = 2,5. Luego x = 2,5 × 10 = 25 y y = 45 / 2,5 = 18. Finalmente, x + y = 25 + 18 = 43."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un taller confecciona polos a ritmo constante: en 3 horas hace 21 polos. Si hace b polos en 6 horas y tarda a horas en hacer 70 polos, ¿cuánto vale a + b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "56"
+        },
+        {
+          "id": "D",
+          "text": "63"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La constante es k = 21 / 3 = 7 polos por hora. Entonces b = 7 × 6 = 42 polos y a = 70 / 7 = 10 horas. Sumando ambos valores: a + b = 10 + 42 = 52."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

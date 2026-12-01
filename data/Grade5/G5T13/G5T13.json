@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "id": "G5T13",
+    "grade": 5,
+    "topic_number": 13,
+    "title": "Medidas de formas bidimensionales",
+    "description": "Cuestionario sobre razones trigonométricas de ángulos agudos y notables, ángulos complementarios y recíprocos, ángulos verticales, triángulos oblicuángulos e identidades trigonométricas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Respecto a un ángulo agudo θ en un triángulo rectángulo, ¿cómo se define la razón trigonométrica secante (sec θ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cateto adyacente / hipotenusa"
+        },
+        {
+          "id": "B",
+          "text": "Hipotenusa / cateto opuesto"
+        },
+        {
+          "id": "C",
+          "text": "Hipotenusa / cateto adyacente"
+        },
+        {
+          "id": "D",
+          "text": "Cateto opuesto / cateto adyacente"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La secante de un ángulo agudo θ se define como el cociente entre la hipotenusa y el cateto adyacente (h / CA)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Todo ángulo de elevación o de depresión se mide siempre respecto a la línea horizontal que pasa por el punto de observación.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Tanto el ángulo de elevación como el ángulo de depresión se forman siempre entre la línea horizontal del observador y la línea visual, jamás respecto a la línea vertical."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En el triángulo rectángulo notable aproximado de 37° y 53°, ¿cuál es el valor de tan 37°?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/5"
+        },
+        {
+          "id": "B",
+          "text": "4/5"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "4/3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el triángulo notable de 37° y 53°, al ángulo de 37° se opone 3k y su cateto adyacente mide 4k, por lo que tan 37° = 3/4."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Si θ es un ángulo agudo tal que sen θ = 8/17, ¿cuál es el valor de E = 15 tan θ + 17 cos θ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "23"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con CO = 8k y h = 17k, por Pitágoras CA = √(17² - 8²)k = 15k. Luego tan θ = 8/15 y cos θ = 15/17, por lo que E = 15(8/15) + 17(15/17) = 8 + 15 = 23."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Si sen(3x - 12°) = cos(2x + 7°), donde ambos ángulos son agudos, ¿cuál es el valor de x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15°"
+        },
+        {
+          "id": "B",
+          "text": "17°"
+        },
+        {
+          "id": "C",
+          "text": "19°"
+        },
+        {
+          "id": "D",
+          "text": "21°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como el seno y el coseno son co-razones y los ángulos son agudos, suman 90°: (3x - 12°) + (2x + 7°) = 90°, de donde 5x = 95° y x = 19°."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si α y β son ángulos agudos que cumplen cos α · sec β = 1, entonces necesariamente se cumple que α + β = 90°.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El coseno y la secante son razones recíprocas. Cuando su producto es 1 para ángulos agudos, los ángulos son iguales (α = β), no complementarios."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Un topógrafo cuya vista está a 1,60 m del suelo observa la cima de una colina con un ángulo de elevación de 30°. Si se encuentra a 60√3 m de distancia horizontal de la vertical de la cima, ¿cuál es la altura total de la colina?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60,00 m"
+        },
+        {
+          "id": "B",
+          "text": "61,60 m"
+        },
+        {
+          "id": "C",
+          "text": "31,60 m"
+        },
+        {
+          "id": "D",
+          "text": "63,20 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La altura sobre la línea horizontal es 60√3 · tan 30° = 60√3 · (√3/3) = 60 m. Al sumar 1,60 m de altura de la vista, la altura total de la colina es 61,60 m."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "En un triángulo ABC se conocen los ángulos A = 30°, B = 45° y el lado a = 10 cm. Aplicando la ley de senos, ¿cuánto mide el lado b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5√2 cm"
+        },
+        {
+          "id": "B",
+          "text": "10 cm"
+        },
+        {
+          "id": "C",
+          "text": "10√2 cm"
+        },
+        {
+          "id": "D",
+          "text": "20√2 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por ley de senos: b / sen 45° = 10 / sen 30°. Reemplazando sen 30° = 1/2 y sen 45° = √2/2, se obtiene b = 20 · (√2/2) = 10√2 cm."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un terreno triangular ABC tiene dos lados que miden a = 12 m y b = 20 m, formando un ángulo obtuso C = 120°. Aplicando la ley de cosenos, ¿cuál es la longitud del tercer lado c?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 m"
+        },
+        {
+          "id": "B",
+          "text": "24 m"
+        },
+        {
+          "id": "C",
+          "text": "28 m"
+        },
+        {
+          "id": "D",
+          "text": "32 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como cos 120° = -cos 60° = -1/2, aplicamos c² = 12² + 20² - 2(12)(20)(-1/2) = 144 + 400 + 240 = 784, de modo que c = √784 = 28 m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Al simplificar la expresión trigonométrica R = (sec x - cos x)(csc x - sen x)(tan x + cot x) para los valores admisibles de x, ¿qué resultado se obtiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "sen x · cos x"
+        },
+        {
+          "id": "D",
+          "text": "sec x · csc x"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Pasando a senos y cosenos: (1 - cos² x)/cos x = sen² x / cos x, (1 - sen² x)/sen x = cos² x / sen x, y tan x + cot x = 1 / (sen x · cos x). Al multiplicar los tres factores se simplifica todo a 1."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

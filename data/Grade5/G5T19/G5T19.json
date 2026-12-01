@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T19",
+    "grade": 5,
+    "topic_number": 19,
+    "title": "Organización y presentación de datos",
+    "description": "Organización de datos no agrupados y agrupados en tablas de frecuencias, cálculo de marcas de clase, gráficos de barras, circulares, histogramas y polígonos de frecuencias.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de frecuencias, si se conocen las frecuencias absolutas acumuladas consecutivas F₂ = 14 y F₃ = 23, ¿cuál es el valor de la frecuencia absoluta f₃?",
+      "options": [
+        {
+          "id": "A",
+          "text": "37"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La frecuencia absoluta de una fila se obtiene restando frecuencias acumuladas consecutivas: fᵢ = Fᵢ - Fᵢ₋₁. Por lo tanto, f₃ = 23 - 14 = 9."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En un histograma para datos agrupados en intervalos continuos, las barras deben dibujarse separadas entre sí para distinguir cada clase.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En un histograma los rectángulos son adyacentes (sin separación entre ellos) porque representan intervalos continuos; las barras separadas corresponden al gráfico de barras para datos no agrupados."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En un gráfico circular sobre los pasatiempos de un grupo de estudiantes, la categoría «Lectura» representa el 35% del total. ¿Cuánto mide su ángulo central?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35°"
+        },
+        {
+          "id": "B",
+          "text": "105°"
+        },
+        {
+          "id": "C",
+          "text": "140°"
+        },
+        {
+          "id": "D",
+          "text": "126°"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Cada 1% equivale a 3,6° en la circunferencia. Multiplicando 35 × 3,6° se obtiene un ángulo central de 126°."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Se tienen n = 36 datos cuantitativos con valor mínimo 18 y valor máximo 67. Si se usa el criterio k ≈ √n para determinar el número de intervalos, ¿cuál debe ser la amplitud A redondeada por exceso al entero más cercano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El rango es R = 67 - 18 = 49 y el número de intervalos es k = √36 = 6. Al dividir R/k = 49/6 ≈ 8,17 y redondear por exceso para que k · A ≥ R, se obtiene A = 9."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si una tabla de frecuencias tiene los intervalos [20; 30[ y [30; 40[, un dato exactamente igual a 30 debe contabilizarse únicamente en el segundo intervalo [30; 40[.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por convención, el límite inferior es cerrado (incluido) y el límite superior es abierto (excluido), de modo que el valor 30 pertenece únicamente a [30; 40[ y se evita el doble conteo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Las marcas de clase de cuatro intervalos consecutivos de igual amplitud son x₁ = 15, x₂ = 23, x₃ = 31 y x₄ = 39. ¿Cuál es el tercer intervalo de clase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "[27; 35["
+        },
+        {
+          "id": "B",
+          "text": "[25; 37["
+        },
+        {
+          "id": "C",
+          "text": "[26; 36["
+        },
+        {
+          "id": "D",
+          "text": "[28; 34["
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "La amplitud es la distancia entre dos marcas de clase consecutivas: A = 23 - 15 = 8, cuya mitad es 4. Restando y sumando 4 a x₃ = 31 se obtiene el intervalo [27; 35[."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "En una tabla agrupada de n = 50 datos con cuatro intervalos, se sabe que f₁ = 8, F₂ = 21 y h₃ = 0,34. ¿Qué porcentaje de los datos corresponde al cuarto intervalo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "24%"
+        },
+        {
+          "id": "D",
+          "text": "28%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos f₃ = h₃ × n = 0,34 × 50 = 17, luego F₃ = F₂ + f₃ = 21 + 17 = 38. Así, f₄ = 50 - 38 = 12, lo que representa (12/50) × 100% = 24%."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al cerrar un polígono de frecuencias en el eje horizontal con las marcas ficticias (x₁ - A; 0) y (xₖ + A; 0), el área encerrada bajo el polígono es menor que el área total del histograma correspondiente.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El área encerrada entre el polígono de frecuencias y el eje horizontal es exactamente igual al área total del histograma (A · n), porque los triángulos que se añaden y se quitan al unir los puntos medios son congruentes."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un polígono de frecuencias tiene los vértices interiores (15; 5), (25; 11), (35; 14) y (45; 10). ¿Cuáles son sus puntos de cierre en el eje horizontal y cuál es el área total bajo el polígono?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cierre en (10; 0) y (50; 0); Área = 400 u²"
+        },
+        {
+          "id": "B",
+          "text": "Cierre en (5; 0) y (55; 0); Área = 200 u²"
+        },
+        {
+          "id": "C",
+          "text": "Cierre en (0; 0) y (60; 0); Área = 350 u²"
+        },
+        {
+          "id": "D",
+          "text": "Cierre en (5; 0) y (55; 0); Área = 400 u²"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "La amplitud es A = 25 - 15 = 10, por lo que los puntos de cierre son (15 - 10; 0) = (5; 0) y (45 + 10; 0) = (55; 0). Sumando frecuencias, n = 5 + 11 + 14 + 10 = 40, así que el área total es A × n = 10 × 40 = 400 u²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En un histograma de 4 intervalos de amplitud A = 6, las frecuencias relativas son h₁ = 0,15, h₂ = 0,35, h₃ = 0,30 y h₄. Si el cuarto intervalo tiene exactamente 16 datos, ¿cuál es el total de datos n y el área total del histograma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "n = 64 y Área = 384 u²"
+        },
+        {
+          "id": "B",
+          "text": "n = 80 y Área = 480 u²"
+        },
+        {
+          "id": "C",
+          "text": "n = 80 y Área = 240 u²"
+        },
+        {
+          "id": "D",
+          "text": "n = 100 y Área = 600 u²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como ∑hᵢ = 1, hallamos h₄ = 1 - (0,15 + 0,35 + 0,30) = 0,20. Entonces n = f₄ / h₄ = 16 / 0,20 = 80. El área total del histograma es A × n = 6 × 80 = 480 u²."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

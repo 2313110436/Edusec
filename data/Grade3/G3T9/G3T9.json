@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T9",
+    "grade": 3,
+    "topic_number": 9,
+    "title": "Inecuaciones lineales",
+    "description": "Identificación de inecuaciones lineales, propiedades de las desigualdades, intervalos y resolución de problemas contextualizados.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones representa una inecuación lineal con una incógnita?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3x - 12 = 0"
+        },
+        {
+          "id": "B",
+          "text": "2x² + 5 > 0"
+        },
+        {
+          "id": "C",
+          "text": "4x + 8 ≤ 0"
+        },
+        {
+          "id": "D",
+          "text": "9 > 4"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una inecuación lineal con una incógnita es una desigualdad algebraica con una sola variable cuyo mayor exponente es 1. La opción 4x + 8 ≤ 0 cumple esa condición."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En el conjunto solución de una inecuación en ℝ, los extremos -∞ y +∞ siempre llevan paréntesis porque el infinito no es un número real que pueda incluirse.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El infinito no es un número concreto, por lo que nunca puede incluirse en el intervalo; los extremos -∞ y +∞ siempre se escriben con paréntesis."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál es la notación de intervalo que corresponde a la desigualdad x ≥ -2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-∞; -2]"
+        },
+        {
+          "id": "B",
+          "text": "[-2; +∞)"
+        },
+        {
+          "id": "C",
+          "text": "(-2; +∞)"
+        },
+        {
+          "id": "D",
+          "text": "[-2; +∞]"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como el signo es ≥ (no estricto), el extremo -2 sí se incluye con corchete y la flecha se extiende hacia +∞ con paréntesis: [-2; +∞)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Resuelve en ℝ la siguiente inecuación: 3x + 12 < 0",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-∞; -4)"
+        },
+        {
+          "id": "B",
+          "text": "(-∞; -4]"
+        },
+        {
+          "id": "C",
+          "text": "(-4; +∞)"
+        },
+        {
+          "id": "D",
+          "text": "(4; +∞)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Restamos 12 en ambos miembros: 3x < -12. Luego dividimos entre 3 (positivo, por lo que se mantiene el signo): x < -4. Así, C.S. = (-∞; -4)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al resolver la inecuación 4x ≤ -12, se debe invertir el signo ≤ a ≥ porque -12 es un número negativo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En 4x ≤ -12 dividimos ambos miembros entre +4, que es positivo. Por ello el sentido de la desigualdad se mantiene: x ≤ -3. Solo se invierte cuando se multiplica o divide por un número negativo."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Halla el conjunto solución en ℝ de la inecuación: (3x)/4 - 5 ≤ 4",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-∞; 12)"
+        },
+        {
+          "id": "B",
+          "text": "[12; +∞)"
+        },
+        {
+          "id": "C",
+          "text": "(-∞; 3]"
+        },
+        {
+          "id": "D",
+          "text": "(-∞; 12]"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sumamos 5 a ambos miembros: (3x)/4 ≤ 9. Multiplicamos por 4 (> 0): 3x ≤ 36. Dividimos entre 3 (> 0): x ≤ 12. Por lo tanto, C.S. = (-∞; 12]."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Resuelve en ℝ la inecuación: 18 - 3x > 6",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4; +∞)"
+        },
+        {
+          "id": "B",
+          "text": "(-∞; 4]"
+        },
+        {
+          "id": "C",
+          "text": "(-∞; 4)"
+        },
+        {
+          "id": "D",
+          "text": "(-4; +∞)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Restamos 18 en ambos miembros: -3x > -12. Al dividir ambos miembros entre -3 (< 0), invertimos el signo > a <: x < 4. El conjunto solución es (-∞; 4)."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si a < b, al multiplicar ambos miembros de la desigualdad por -2 se obtiene -2a > -2b.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Por la propiedad multiplicativa con números negativos, al multiplicar ambos miembros de a < b por -2 (< 0), el sentido de la desigualdad se invierte y resulta -2a > -2b."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Determina el mayor número entero x que satisface la inecuación: 19 - 3x > 2",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Restamos 19: -3x > -17. Dividimos entre -3 e invertimos el signo: x < 17/3 (aproximadamente 5,67). El mayor número entero menor que 5,67 es 5."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un club estudiantil vende boletos de una rifa a S/ 8 cada uno y tiene gastos fijos de S/ 120. ¿Cuántos boletos como mínimo debe vender para obtener una ganancia mayor que S/ 200?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Planteamos 8x - 120 > 200, entonces 8x > 320 y x > 40. Como x debe ser estrictamente mayor que 40 y representa una cantidad entera de boletos, el mínimo es 41."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

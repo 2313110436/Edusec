@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T15",
+    "grade": 5,
+    "topic_number": 15,
+    "title": "Transformaciones geométricas isométricas",
+    "description": "Composición de traslaciones, rotaciones y reflexiones en el plano cartesiano, transformación equivalente y análisis de orientación.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la notación de composición de isometrías (g ∘ f)(P), ¿qué transformación se aplica primero sobre el punto P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La transformación g (de la izquierda)"
+        },
+        {
+          "id": "B",
+          "text": "La transformación f (de la derecha)"
+        },
+        {
+          "id": "C",
+          "text": "Ambas se aplican simultáneamente"
+        },
+        {
+          "id": "D",
+          "text": "Depende de si son traslaciones o rotaciones"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la composición (g ∘ f)(P) = g(f(P)), las transformaciones se leen y ejecutan de derecha a izquierda: primero se aplica f y luego g."
+    },
+    {
+      "id": "Q002",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al punto A(-4, 7) se le aplica la traslación de vector u = (6, -3) y luego la traslación de vector v = (-5, 4). ¿Cuáles son las coordenadas finales de A''?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-3, 8)"
+        },
+        {
+          "id": "B",
+          "text": "(-5, 6)"
+        },
+        {
+          "id": "C",
+          "text": "(3, -8)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El vector de traslación equivalente es w = u + v = (6 - 5, -3 + 4) = (1, 1). Al aplicarlo a A(-4, 7), obtenemos A''(-4 + 1, 7 + 1) = (-3, 8)."
+    },
+    {
+      "id": "Q003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La composición de dos reflexiones axiales sucesivas siempre invierte la orientación de la figura original.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Una reflexión axial individual es una isometría inversa, pero al componer dos reflexiones (número par) las inversiones se cancelan y se conserva la orientación (isometría directa)."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al punto P(4, -1) se le aplica una rotación de +180° alrededor del origen O(0, 0) y luego una rotación de 90° en sentido horario (-90°) alrededor del mismo origen. ¿Cuáles son las coordenadas de P''?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1, -4)"
+        },
+        {
+          "id": "B",
+          "text": "(1, -4)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 4)"
+        },
+        {
+          "id": "D",
+          "text": "(-4, 1)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como comparten el mismo centro O, sumamos los ángulos: 180° + (-90°) = +90°. Con la regla R(O, +90°)(x, y) = (-y, x), resulta P'' = (-(-1), 4) = (1, 4)."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Al componer dos rotaciones alrededor de centros distintos (A ≠ B), el orden en que se aplican no altera el resultado final.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Solo las rotaciones con el mismo centro son conmutativas. Cuando los centros son distintos (A ≠ B), en general el orden sí altera el resultado."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "El punto P(2, 4) se refleja primero respecto a la recta vertical L₁: x = 1 y luego respecto a la recta paralela L₂: x = 5. ¿A qué transformación única equivale esta composición y cuál es la imagen P''?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traslación de vector (4, 0) y P''(6, 4)"
+        },
+        {
+          "id": "B",
+          "text": "Traslación de vector (8, 0) y P''(10, 4)"
+        },
+        {
+          "id": "C",
+          "text": "Traslación de vector (-8, 0) y P''(-6, 4)"
+        },
+        {
+          "id": "D",
+          "text": "Rotación de 180° y P''(-2, -4)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dos reflexiones sobre rectas verticales paralelas x = a y x = b equivalen a una traslación de vector (2(b - a), 0) = (2(5 - 1), 0) = (8, 0). Por ello, P'' = (2 + 8, 4) = (10, 4)."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Si una figura se refleja primero respecto al eje Y (x = 0) y luego respecto al eje X (y = 0), ¿qué transformación única equivale a esa composición?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una traslación de vector (0, 0)"
+        },
+        {
+          "id": "B",
+          "text": "Una reflexión respecto a la recta y = x"
+        },
+        {
+          "id": "C",
+          "text": "Una rotación de 90° respecto al origen"
+        },
+        {
+          "id": "D",
+          "text": "Una simetría central (rotación de 180°) respecto al origen"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Los ejes Y y X son perpendiculares (θ = 90°) y se cortan en O(0, 0). Componer sus reflexiones equivale a una rotación de 2θ = 180° alrededor de O, es decir, una simetría central."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "La composición de dos rotaciones de ángulos opuestos (+90° y -90°) alrededor de centros distintos equivale siempre a una traslación.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Cuando la suma α + β es múltiplo de 360° (en este caso +90° + (-90°) = 0°) y los centros son distintos, los giros se compensan angularmente y la composición resulta en una traslación."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Dados los centros C₁(2, 1) y C₂(-1, 3), ¿cuáles son las coordenadas finales del punto P(4, 3) tras aplicarle la composición R(C₂, +90°) ∘ R(C₁, +90°)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(-5, -2)"
+        },
+        {
+          "id": "C",
+          "text": "(0, 3)"
+        },
+        {
+          "id": "D",
+          "text": "(-4, -3)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero rotamos P(4, 3) +90° alrededor de C₁(2, 1): (4 - 2, 3 - 1) = (2, 2) → (-2, 2), sumando C₁ da P'(0, 3). Luego rotamos P'(0, 3) +90° alrededor de C₂(-1, 3): (0 - (-1), 3 - 3) = (1, 0) → (0, 1), sumando C₂ da P''(-1, 4)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un artesano diseña un tapiz cuyo patrón tiene un vértice en V(2, 1). Si aplica la secuencia T(3, -2) ∘ S_Y ∘ R(O, 180°), ¿cuáles son las coordenadas finales de V''' y qué ocurre con la orientación?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V'''(5, -3) y conserva la orientación"
+        },
+        {
+          "id": "B",
+          "text": "V'''(5, -3) e invierte la orientación"
+        },
+        {
+          "id": "C",
+          "text": "V'''(5, 1) e invierte la orientación"
+        },
+        {
+          "id": "D",
+          "text": "V'''(1, -1) y conserva la orientación"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Se aplica de derecha a izquierda: R(O, 180°)(2, 1) = (-2, -1); luego S_Y(-2, -1) = (2, -1); finalmente T(3, -2)(2, -1) = (5, -3). Como interviene una sola reflexión axial (número impar), la composición invierte la orientación."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

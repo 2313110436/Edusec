@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T30",
+    "grade": 1,
+    "topic_number": 30,
+    "title": "Recolección de datos",
+    "description": "Diseño de cuestionarios simples, formulación de preguntas cerradas y selección de muestras aleatorias simples.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes preguntas está redactada sin sesgo, con claridad y con precisión?",
+      "options": [
+        {
+          "id": "A",
+          "text": "¿No crees que el excelente taller de ajedrez debería ampliarse?"
+        },
+        {
+          "id": "B",
+          "text": "¿Cuántos libros completos leíste durante el último mes?"
+        },
+        {
+          "id": "C",
+          "text": "¿Lees libros frecuentemente?"
+        },
+        {
+          "id": "D",
+          "text": "¿Cuál es tu percepción sobre el costo unitario del refrigerio?"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La pregunta sobre cuántos libros completos se leyeron en el último mes es clara, objetiva y usa una referencia concreta de tiempo y cantidad."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La pregunta \"¿Te gusta el fútbol y el básquet?\" es un ejemplo correcto de pregunta dicotómica (Sí/No).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Es incorrecta porque combina dos preguntas en un mismo enunciado. Alguien que disfruta solo de uno de los dos deportes no sabrá si marcar Sí o No."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Cuando recolectamos datos de absolutamente todos los elementos de la población (n = N), el estudio se llama:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muestra aleatoria simple"
+        },
+        {
+          "id": "B",
+          "text": "Marco muestral"
+        },
+        {
+          "id": "C",
+          "text": "Censo"
+        },
+        {
+          "id": "D",
+          "text": "Muestreo por conveniencia"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cuando se estudia a toda la población completa (n = N) se realiza un censo; cuando se estudia solo una parte (n < N), se realiza un muestreo."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En una pregunta de opción múltiple sobre el gasto diario en soles, ¿qué grupo de alternativas es correcto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De S/ 0 a S/ 5; de S/ 5 a S/ 10; más de S/ 10"
+        },
+        {
+          "id": "B",
+          "text": "De S/ 4 a S/ 6; de S/ 6 a S/ 8"
+        },
+        {
+          "id": "C",
+          "text": "Menos de S/ 5,00; de S/ 5,00 a S/ 10,00; más de S/ 10,00"
+        },
+        {
+          "id": "D",
+          "text": "Menos de S/ 5,00; más de S/ 5,00"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las opciones \"Menos de S/ 5,00; de S/ 5,00 a S/ 10,00; más de S/ 10,00\" son mutuamente excluyentes (no se superponen en S/ 5,00) y colectivamente exhaustivas."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Encuestar únicamente a los 30 estudiantes de tu propio salón porque están más cerca es un ejemplo válido de muestra aleatoria simple para todo el colegio.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Elegir solo a estudiantes cercanos produce una muestra por conveniencia con sesgo, ya que otros grupos del colegio quedan excluidos y no tienen igual probabilidad 1/N de ser elegidos."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un cuestionario tiene 10 preguntas. Si cada pregunta tarda 12 segundos en responderse y las instrucciones toman 30 segundos adicionales, ¿cuántos minutos tarda en responderse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 minutos"
+        },
+        {
+          "id": "B",
+          "text": "2,5 minutos"
+        },
+        {
+          "id": "C",
+          "text": "3 minutos"
+        },
+        {
+          "id": "D",
+          "text": "1,5 minutos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Las 10 preguntas toman 10 × 12 = 120 segundos. Al sumar 30 segundos de instrucciones obtenemos 150 segundos, que equivalen a 150 / 60 = 2,5 minutos."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En una encuesta de selección única a 50 estudiantes sobre su taller artístico favorito, 18 eligieron música, 14 pintura, 10 teatro y el resto eligió \"Otro\". ¿Qué porcentaje eligió \"Otro\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8%"
+        },
+        {
+          "id": "B",
+          "text": "12%"
+        },
+        {
+          "id": "C",
+          "text": "16%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Quienes eligieron \"Otro\" son 50 - (18 + 14 + 10) = 8 estudiantes. La fracción es 8/50 = 4/25, que equivale a (4/25) × 100% = 16%."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "De N = 25 estudiantes numerados del 01 al 25, se busca una muestra aleatoria simple sin reemplazo de n = 4. Si el generador arroja 18, 05, 18, 27, 11, 02, ¿qué cuatro números forman la muestra válida?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18, 05, 18, 27"
+        },
+        {
+          "id": "B",
+          "text": "05, 11, 18, 27"
+        },
+        {
+          "id": "C",
+          "text": "02, 05, 11, 18"
+        },
+        {
+          "id": "D",
+          "text": "02, 11, 18, 27"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Se descarta el segundo 18 por repetido y el 27 por estar fuera del marco muestral (27 > 25). Los cuatro números válidos son 18, 05, 11 y 02 (ordenados: 02, 05, 11, 18)."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una población de N = 200 vecinos numerados del 1 al 200, la probabilidad p = 1/N de que un vecino sea elegido en la primera extracción de una muestra aleatoria simple es 0,005.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En una muestra aleatoria simple todos tienen la misma probabilidad: p = 1/N = 1/200 = 0,005."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un colegio con N = 500 estudiantes encuestará al 12% mediante una muestra aleatoria simple, usando un cuestionario de 2 preguntas dicotómicas y 4 de opción múltiple. ¿Cuántas respuestas R se obtendrán en total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 respuestas"
+        },
+        {
+          "id": "B",
+          "text": "240 respuestas"
+        },
+        {
+          "id": "C",
+          "text": "360 respuestas"
+        },
+        {
+          "id": "D",
+          "text": "300 respuestas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La muestra tiene n = (12/100) × 500 = 60 estudiantes. El cuestionario tiene p = 2 + 4 = 6 preguntas. Por lo tanto, el total de respuestas es R = 60 × 6 = 360 respuestas."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

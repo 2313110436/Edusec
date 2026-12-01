@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G3T25",
+    "grade": 3,
+    "topic_number": 25,
+    "title": "Eventos probabilísticos",
+    "description": "Cálculo de probabilidades de sucesos independientes y dependientes mediante la regla de la multiplicación, probabilidad condicional y diagramas de árbol.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuándo se dice que dos sucesos A y B son independientes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando no pueden ocurrir al mismo tiempo"
+        },
+        {
+          "id": "B",
+          "text": "Cuando la ocurrencia de uno no modifica la probabilidad del otro"
+        },
+        {
+          "id": "C",
+          "text": "Cuando ambos tienen exactamente la misma probabilidad"
+        },
+        {
+          "id": "D",
+          "text": "Cuando la suma de sus probabilidades es igual a 1"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dos sucesos son independientes cuando la ocurrencia (o no ocurrencia) de uno de ellos no altera la probabilidad de que ocurra el otro."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos sucesos son mutuamente excluyentes, entonces necesariamente son independientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Falso. Dos sucesos mutuamente excluyentes no pueden ocurrir simultáneamente (P(A ∩ B) = 0), mientras que dos sucesos independientes sí pueden ocurrir juntos sin influirse entre sí."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Se lanza una moneda equilibrada y un dado común de seis caras. ¿Cuál es la probabilidad de obtener cara en la moneda y el número 5 en el dado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "1/8"
+        },
+        {
+          "id": "C",
+          "text": "1/12"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como el resultado de la moneda y el dado son independientes, multiplicamos sus probabilidades: P(cara) = 1/2 y P(5) = 1/6, entonces (1/2) × (1/6) = 1/12."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Extraer dos cartas consecutivas de una baraja sin devolver la primera es un ejemplo de sucesos dependientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. Al realizar la extracción sin reposición, el total de cartas en la baraja se reduce después de la primera extracción y cambia la probabilidad de la segunda."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En una urna hay 5 bolillas blancas y 7 bolillas negras. Se extrae una bolilla, se anota su color, se devuelve a la urna y se extrae otra. ¿Cuál es la probabilidad de que ambas sean blancas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/33"
+        },
+        {
+          "id": "B",
+          "text": "25/144"
+        },
+        {
+          "id": "C",
+          "text": "5/6"
+        },
+        {
+          "id": "D",
+          "text": "25/132"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Al devolver la primera bolilla (con reposición), hay 12 bolillas en ambas extracciones. Por ser independientes: (5/12) × (5/12) = 25/144."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Una caja contiene 6 plumones verdes y 4 plumones anaranjados. Si se extraen 2 plumones al azar uno tras otro sin reposición, ¿cuál es la probabilidad de que ambos sean anaranjados?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/25"
+        },
+        {
+          "id": "B",
+          "text": "7/10"
+        },
+        {
+          "id": "C",
+          "text": "2/15"
+        },
+        {
+          "id": "D",
+          "text": "1/5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Son sucesos dependientes: en el primer intento hay 4 de 10 (4/10) y en el segundo quedan 3 anaranjados de 9 en total (3/9). Multiplicando: (4/10) × (3/9) = 12/90 = 2/15."
+    },
+    {
+      "id": "Q007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dos sucesos A y B son independientes, entonces la probabilidad condicional P(B | A) es igual a P(B).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Verdadero. Cuando A y B son independientes, saber que ocurrió A no modifica la probabilidad de que ocurra B, por lo que P(B | A) = P(B)."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "La probabilidad de que un autobús llegue puntual es 0,8 y la de que llueva mañana es 0,3. Suponiendo que son sucesos independientes, ¿cuál es la probabilidad de que mañana llegue puntual y NO llueva?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,24"
+        },
+        {
+          "id": "B",
+          "text": "0,50"
+        },
+        {
+          "id": "C",
+          "text": "0,56"
+        },
+        {
+          "id": "D",
+          "text": "0,14"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La probabilidad de que no llueva es 1 - 0,3 = 0,7. Por ser sucesos independientes, multiplicamos 0,8 × 0,7 = 0,56."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "En una bolsa hay 4 monedas de S/ 2 y 6 monedas de S/ 5. Si sacas 2 monedas al azar sin reposición, ¿cuál es la probabilidad de obtener una moneda de cada valor (sin importar el orden)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/15"
+        },
+        {
+          "id": "B",
+          "text": "8/15"
+        },
+        {
+          "id": "C",
+          "text": "12/25"
+        },
+        {
+          "id": "D",
+          "text": "2/15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Hay dos caminos favorables: primero S/ 2 y luego S/ 5 con probabilidad (4/10) × (6/9) = 4/15, o primero S/ 5 y luego S/ 2 con probabilidad (6/10) × (4/9) = 4/15. Sumando ambos caminos: 4/15 + 4/15 = 8/15."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "En una caja de 10 focos LED, 2 están defectuosos y 8 funcionan correctamente. Si se prueban 3 focos al azar uno tras otro sin reposición, ¿cuál es la probabilidad de que los 3 funcionen correctamente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "64/125"
+        },
+        {
+          "id": "B",
+          "text": "28/45"
+        },
+        {
+          "id": "C",
+          "text": "7/15"
+        },
+        {
+          "id": "D",
+          "text": "8/15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicamos la regla de la multiplicación para tres sucesos dependientes sin reposición: (8/10) × (7/9) × (6/8) = 42/90 = 7/15."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T2",
+    "grade": 4,
+    "topic_number": 2,
+    "title": "Operaciones con números racionales y notación científica",
+    "description": "Operaciones fundamentales y potenciación en el conjunto Q, además de conversión y cálculo con notación científica.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la fracción generatriz del decimal periódico puro 0,444... (de periodo 4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/10"
+        },
+        {
+          "id": "B",
+          "text": "4/9"
+        },
+        {
+          "id": "C",
+          "text": "4/90"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para un decimal periódico puro se coloca el periodo en el numerador y tantos 9 como cifras tenga el periodo en el denominador: 4/9."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La sustracción en el conjunto de los números racionales (Q) cumple la propiedad conmutativa, por lo que 3/4 - 1/2 es igual a 1/2 - 3/4.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La sustracción en Q no es conmutativa: 3/4 - 1/2 = 1/4, mientras que 1/2 - 3/4 = -1/4."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Resuelve y simplifica hasta obtener una fracción irreductible: -5/12 + 7/8 - 1/6",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/24"
+        },
+        {
+          "id": "B",
+          "text": "7/24"
+        },
+        {
+          "id": "C",
+          "text": "1/6"
+        },
+        {
+          "id": "D",
+          "text": "-7/24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El MCM(12, 8, 6) es 24. Convertimos las fracciones: -10/24 + 21/24 - 4/24 = (-10 + 21 - 4)/24 = 7/24."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "El número 0 no tiene inverso multiplicativo, por lo que la división entre cero no está definida en Q.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Ningún número racional multiplicado por 0 da 1; por ello, el 0 carece de inverso multiplicativo y no se puede dividir entre cero."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Calcula el resultado de (-8/15) ÷ (4/9).",
+      "options": [
+        {
+          "id": "A",
+          "text": "-6/5"
+        },
+        {
+          "id": "B",
+          "text": "6/5"
+        },
+        {
+          "id": "C",
+          "text": "-32/135"
+        },
+        {
+          "id": "D",
+          "text": "-5/6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multiplicamos por el inverso multiplicativo del divisor: (-8/15) × (9/4). Simplificando 8 con 4 y 9 con 15 obtenemos -(2 × 3)/(5 × 1) = -6/5."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Calcula el resultado respetando la jerarquía de operaciones: (3/5 - 1/2) ÷ (-3/10) + (4/9) × 1,5",
+      "options": [
+        {
+          "id": "A",
+          "text": "-1/3"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero resolvemos el paréntesis: 3/5 - 1/2 = 1/10. Luego dividimos: (1/10) ÷ (-3/10) = -1/3. Por otro lado, (4/9) × (3/2) = 2/3. Finalmente, -1/3 + 2/3 = 1/3."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Cuál es el valor de (-0,2)⁻³?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125"
+        },
+        {
+          "id": "B",
+          "text": "-1/125"
+        },
+        {
+          "id": "C",
+          "text": "-125"
+        },
+        {
+          "id": "D",
+          "text": "1/125"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Convertimos -0,2 = -1/5. Al tener exponente negativo, invertimos la base y el exponente pasa a positivo: (-5/1)³ = (-5)³ = -125."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Las expresiones (-2/3)² y -(2/3)² dan exactamente el mismo resultado positivo, igual a 4/9.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En (-2/3)² el signo menos forma parte de la base y el resultado es +4/9; en cambio, en -(2/3)² el exponente afecta solo a 2/3 y el signo queda delante, resultando -4/9."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cómo se expresa la longitud 0,000047 m en notación científica?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4,7 × 10⁵ m"
+        },
+        {
+          "id": "B",
+          "text": "47 × 10⁻⁶ m"
+        },
+        {
+          "id": "C",
+          "text": "0,47 × 10⁻⁴ m"
+        },
+        {
+          "id": "D",
+          "text": "4,7 × 10⁻⁵ m"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Movemos la coma decimal 5 lugares hacia la derecha para obtener una mantisa entre 1 y 10 (4,7), por lo que el exponente es -5: 4,7 × 10⁻⁵ m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Efectúa la operación y expresa el resultado final en notación científica: (2,8 × 10⁵) × (4,5 × 10⁻⁸)",
+      "options": [
+        {
+          "id": "A",
+          "text": "12,6 × 10⁻³"
+        },
+        {
+          "id": "B",
+          "text": "1,26 × 10⁻²"
+        },
+        {
+          "id": "C",
+          "text": "1,26 × 10⁻³"
+        },
+        {
+          "id": "D",
+          "text": "1,26 × 10⁻⁴"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos las mantisas (2,8 × 4,5 = 12,6) y sumamos los exponentes (5 + (-8) = -3), obteniendo 12,6 × 10⁻³. Al ajustar la mantisa a 1,26, sumamos 1 al exponente y resulta 1,26 × 10⁻²."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

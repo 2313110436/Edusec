@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T1",
+    "grade": 1,
+    "topic_number": 1,
+    "title": "Números enteros y sus operaciones",
+    "description": "Aprendizaje del conjunto de los números enteros, su representación y desplazamientos en la recta numérica, números opuestos, comparación y orden.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo está formado el conjunto de los números enteros (ℤ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solo por los números positivos y el cero"
+        },
+        {
+          "id": "B",
+          "text": "Por los enteros positivos, el cero y los enteros negativos"
+        },
+        {
+          "id": "C",
+          "text": "Únicamente por los números negativos"
+        },
+        {
+          "id": "D",
+          "text": "Por los números naturales sin incluir al cero"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El conjunto de los números enteros (ℤ) está compuesto por los enteros positivos (ℤ⁺), el cero ({0}) y los enteros negativos (ℤ⁻)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "El número cero (0) es un número entero positivo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El cero actúa como punto de origen o referencia en la recta numérica y no es positivo ni negativo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cómo se representa con un número entero una temperatura de 8 °C bajo cero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+8"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "-8"
+        },
+        {
+          "id": "D",
+          "text": "+18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Las temperaturas sobre cero se representan con signo positivo (+) y las temperaturas bajo cero se representan con signo negativo (-), por lo tanto es -8."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es el opuesto del número entero -14?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-14"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "-4"
+        },
+        {
+          "id": "D",
+          "text": "+14"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Dos números enteros son opuestos cuando están a la misma distancia del cero en lados contrarios. Para -14, cambiamos el signo negativo por positivo y obtenemos +14."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En la recta numérica, el número -10 es mayor que el número -2 porque 10 es mayor que 2.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En los números negativos ocurre lo contrario: -10 está más a la izquierda que -2 en la recta numérica (más lejos del cero), por lo tanto -10 < -2."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "¿Qué signo de comparación debe ir entre -15 y -9? (-15 ___ -9)",
+      "options": [
+        {
+          "id": "A",
+          "text": ">"
+        },
+        {
+          "id": "B",
+          "text": "<"
+        },
+        {
+          "id": "C",
+          "text": "="
+        },
+        {
+          "id": "D",
+          "text": "No se pueden comparar"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Entre dos enteros negativos, es mayor el que está más cerca del cero. Como -15 está más a la izquierda que -9 en la recta numérica, entonces -15 < -9."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un ascensor parte de la planta baja (0), sube 6 pisos, luego baja 8 pisos y finalmente sube 3 pisos. ¿En qué piso se detiene al final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+1"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "+3"
+        },
+        {
+          "id": "D",
+          "text": "-5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos los desplazamientos paso a paso desde 0: 0 + 6 = +6; luego +6 - 8 = -2; finalmente -2 + 3 = +1. El ascensor se detiene en el piso +1."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si comparamos el opuesto de +6 con el número -8, se cumple que el opuesto de +6 es mayor que -8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El opuesto de +6 es -6. En la recta numérica, -6 está a la derecha de -8 (más cerca del cero), por lo tanto -6 > -8."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "¿Cuál es el orden ascendente (de menor a mayor) de los números enteros +8, -5, 0, -12, +3, -1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-1 < -5 < -12 < 0 < +3 < +8"
+        },
+        {
+          "id": "B",
+          "text": "-12 < -5 < -1 < 0 < +3 < +8"
+        },
+        {
+          "id": "C",
+          "text": "+8 < +3 < 0 < -1 < -5 < -12"
+        },
+        {
+          "id": "D",
+          "text": "-12 < -1 < -5 < 0 < +3 < +8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En orden ascendente vamos de izquierda a derecha en la recta numérica: primero los negativos (-12 < -5 < -1), luego el cero (0) y finalmente los positivos (+3 < +8)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Rosa tiene un saldo inicial de S/ 150. Recibe un depósito de S/ 450, luego paga S/ 320 por una compra y S/ 190 por un servicio. ¿Cuál es su saldo final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 110"
+        },
+        {
+          "id": "B",
+          "text": "S/ 280"
+        },
+        {
+          "id": "C",
+          "text": "S/ 90"
+        },
+        {
+          "id": "D",
+          "text": "-S/ 90"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Planteamos los movimientos: +150 + 450 - 320 - 190. Paso a paso: 150 + 450 = 600; 600 - 320 = 280; 280 - 190 = 90. El saldo final de Rosa es S/ 90."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

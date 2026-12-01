@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G3T13",
+    "grade": 3,
+    "topic_number": 13,
+    "title": "Función cuadrática",
+    "description": "Concepto de función cuadrática, elementos de la parábola y análisis de las formas f(x) = ax², f(x) = ax² + c y f(x) = ax² + bx.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes expresiones NO corresponde a una función cuadrática?",
+      "options": [
+        {
+          "id": "A",
+          "text": "f(x) = -x² + 7"
+        },
+        {
+          "id": "B",
+          "text": "g(x) = 4x²"
+        },
+        {
+          "id": "C",
+          "text": "p(x) = 5x - 1"
+        },
+        {
+          "id": "D",
+          "text": "h(x) = 3x² - 5x + 2"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para que una función sea cuadrática, el coeficiente principal a debe ser distinto de cero (a ≠ 0). En p(x) = 5x - 1 no existe término en x² (a = 0), por lo que es una función lineal."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si en una función cuadrática f(x) = ax² + bx + c el coeficiente a es negativo (a < 0), su parábola abre hacia abajo y el vértice es el punto máximo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La concavidad depende únicamente del signo de a. Cuando a < 0, la parábola es cóncava hacia abajo y su vértice V(h, k) representa el punto máximo."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Dada la función f(x) = 2x² - 3x + 1, ¿cuál es el valor de f(-2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "-1"
+        },
+        {
+          "id": "D",
+          "text": "-13"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sustituimos x = -2 con paréntesis: f(-2) = 2(-2)² - 3(-2) + 1 = 2(4) + 6 + 1 = 8 + 6 + 1 = 15."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En las funciones de la forma f(x) = ax², mientras mayor es el valor absoluto |a|, más abierta (ancha) resulta la parábola.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Ocurre lo contrario: cuanto mayor es |a|, más rápido cambian los valores de y y la parábola se vuelve más cerrada (estrecha). Mientras más cercano a cero sea |a|, más abierta es."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para la función f(x) = 3x² - 12, ¿cuáles son su vértice y su rango?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V(0, 12) y Ran(f) = [12, +∞)"
+        },
+        {
+          "id": "B",
+          "text": "V(0, -12) y Ran(f) = (-∞, -12]"
+        },
+        {
+          "id": "C",
+          "text": "V(0, -12) y Ran(f) = [-12, +∞)"
+        },
+        {
+          "id": "D",
+          "text": "V(-12, 0) y Ran(f) = [0, +∞)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En f(x) = ax² + c, el vértice es V(0, c), por lo que aquí es V(0, -12). Como a = 3 > 0, la parábola abre hacia arriba y su rango es [-12, +∞)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuántos puntos de corte con el eje X tiene la parábola g(x) = -3x² - 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ningún punto de corte"
+        },
+        {
+          "id": "B",
+          "text": "1 punto de corte"
+        },
+        {
+          "id": "C",
+          "text": "2 puntos de corte"
+        },
+        {
+          "id": "D",
+          "text": "3 puntos de corte"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Como a = -3 < 0 y c = -6 < 0 tienen el mismo signo, el vértice V(0, -6) está debajo del eje X y la parábola abre hacia abajo; además, x² = -c/a = -2 no tiene raíces reales. No corta al eje X."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "La gráfica de la función f(x) = ax² pasa por el punto A(-2, 20). ¿Cuál es el valor de f(3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "-45"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Reemplazamos A(-2, 20): 20 = a(-2)² = 4a, entonces a = 5 y la función es f(x) = 5x². Luego evaluamos f(3) = 5(3)² = 5(9) = 45."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Toda función cuadrática de la forma f(x) = ax² + bx (con a ≠ 0 y b ≠ 0) pasa obligatoriamente por el origen (0, 0) y corta al eje X en dos puntos distintos.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como c = 0, siempre se cumple f(0) = 0, pasando por (0, 0). Al factorizar ax² + bx = x(ax + b) = 0, se obtienen siempre dos raíces reales distintas: x₁ = 0 y x₂ = -b/a."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 70,
+      "question": "Para la función f(x) = x² - 4x, ¿cuáles son las coordenadas de su vértice y sus puntos de corte con el eje X?",
+      "options": [
+        {
+          "id": "A",
+          "text": "V(2, -4); cortes en (0, 0) y (4, 0)"
+        },
+        {
+          "id": "B",
+          "text": "V(-2, 12); cortes en (0, 0) y (-4, 0)"
+        },
+        {
+          "id": "C",
+          "text": "V(2, 4); cortes en (0, 0) y (2, 0)"
+        },
+        {
+          "id": "D",
+          "text": "V(4, 0); cortes en (0, 0) y (4, 0)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Con a = 1 y b = -4, h = -(-4)/(2·1) = 2 y k = f(2) = 2² - 4(2) = -4, así que V(2, -4). Factorizando x(x - 4) = 0, los cortes con el eje X son (0, 0) y (4, 0)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "El ingreso I(x), en soles, por la venta de x cajas de fruta está dado por I(x) = -4x² + 48x. ¿Cuántas cajas se deben vender para obtener el ingreso máximo y cuál es dicho ingreso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cajas y S/ 288"
+        },
+        {
+          "id": "B",
+          "text": "6 cajas y S/ 144"
+        },
+        {
+          "id": "C",
+          "text": "8 cajas y S/ 128"
+        },
+        {
+          "id": "D",
+          "text": "6 cajas y S/ 432"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Con a = -4 < 0 y b = 48, el máximo ocurre en h = -48 / (2·(-4)) = 6 cajas. El ingreso máximo es I(6) = -4(6)² + 48(6) = -144 + 288 = S/ 144."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G1T31",
+    "grade": 1,
+    "topic_number": 31,
+    "title": "Organización y presentación de datos",
+    "description": "Organización de datos no agrupados en tablas de frecuencias y representación en gráficos de barras, circulares y pictogramas.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de los siguientes ejemplos corresponde a una variable cualitativa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Número de hermanos"
+        },
+        {
+          "id": "B",
+          "text": "Estatura en metros"
+        },
+        {
+          "id": "C",
+          "text": "Plato favorito"
+        },
+        {
+          "id": "D",
+          "text": "Edad en años"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Una variable cualitativa expresa cualidades, categorías o preferencias que no se miden numéricamente, como el plato favorito."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En una tabla de frecuencias, la frecuencia relativa se calcula dividiendo el total de datos (n) entre la frecuencia absoluta de la categoría.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La frecuencia relativa siempre se obtiene dividiendo la frecuencia absoluta entre el total de datos (frecuencia absoluta ÷ n), nunca al revés."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En una tabla de frecuencias de datos numéricos no agrupados, ¿a qué valor debe ser igual la última frecuencia absoluta acumulada?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 1"
+        },
+        {
+          "id": "B",
+          "text": "Al total de datos (n)"
+        },
+        {
+          "id": "C",
+          "text": "A 100%"
+        },
+        {
+          "id": "D",
+          "text": "A 360°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La frecuencia acumulada suma las frecuencias absolutas desde la primera fila hasta la última, por lo que su último valor siempre coincide con el total de datos (n)."
+    },
+    {
+      "id": "Q004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un gráfico de barras para datos cualitativos, las barras deben estar separadas entre sí y el eje numérico debe comenzar siempre en 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Las barras se dibujan separadas para indicar que las categorías son independientes y el eje numérico debe iniciar en 0 para no distorsionar visualmente las diferencias."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un colegio se inscribieron 25 estudiantes en talleres artísticos y 7 eligieron Música. ¿Qué frecuencia porcentual corresponde a Música?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "28%"
+        },
+        {
+          "id": "D",
+          "text": "32%"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La frecuencia relativa es 7/25 = 0,28. Multiplicando por 100%, obtenemos 28%."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En una encuesta sobre el gasto diario en el quiosco de 25 estudiantes: 5 gastan S/ 4, 10 gastan S/ 5, 6 gastan S/ 6 y 4 gastan S/ 8. ¿Cuántos estudiantes gastan S/ 5 o menos al día?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "15 estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "20 estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "21 estudiantes"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Usando la frecuencia acumulada hasta S/ 5, sumamos los estudiantes que gastan S/ 4 y S/ 5: 5 + 10 = 15 estudiantes."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un pictograma de libros vendidos, cada ícono completo representa 10 libros. Si el lunes aparecen 3 íconos, el martes 4, el miércoles 2 y medio, y el jueves 5, ¿cuántos libros se vendieron en total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125 libros"
+        },
+        {
+          "id": "B",
+          "text": "140 libros"
+        },
+        {
+          "id": "C",
+          "text": "145 libros"
+        },
+        {
+          "id": "D",
+          "text": "150 libros"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos cada día: lunes 30, martes 40, miércoles 25 (2,5 × 10) y jueves 50. En total se vendieron 30 + 40 + 25 + 50 = 145 libros."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El gráfico circular conviene usarlo cuando hay pocas categorías (de 3 a 6) y se desea resaltar el porcentaje de cada parte respecto al total.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El gráfico circular muestra visualmente la proporción de cada categoría sobre el 100%, por lo que es ideal cuando hay entre 3 y 6 categorías."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "De 40 estudiantes encuestados sobre cómo llegan al colegio, el 30% va en combi o bus, 8 van en bicicleta, 4 en auto particular y el resto va a pie. ¿Qué ángulo central corresponde en un gráfico circular a quienes van a pie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "108°"
+        },
+        {
+          "id": "B",
+          "text": "120°"
+        },
+        {
+          "id": "C",
+          "text": "144°"
+        },
+        {
+          "id": "D",
+          "text": "160°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En combi o bus van 0,30 × 40 = 12 estudiantes. Quienes van a pie son 40 - (12 + 8 + 4) = 16. Su ángulo central es (16/40) × 360° = 144°."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "De 20 estudiantes encuestados sobre cuántos libros leyeron, 3 leyeron 0 libros; quienes leyeron 1 libro tienen una frecuencia relativa de 0,35; el 30% leyó 2 libros; y 4 leyeron 3 libros. ¿Cuántos estudiantes leyeron como máximo 2 libros?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 estudiantes"
+        },
+        {
+          "id": "B",
+          "text": "13 estudiantes"
+        },
+        {
+          "id": "C",
+          "text": "16 estudiantes"
+        },
+        {
+          "id": "D",
+          "text": "17 estudiantes"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para 1 libro hay 0,35 × 20 = 7 estudiantes y para 2 libros hay 0,30 × 20 = 6 estudiantes. La frecuencia acumulada hasta 2 libros es 3 + 7 + 6 = 16 estudiantes."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

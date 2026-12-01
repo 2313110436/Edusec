@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G2T2",
+    "grade": 2,
+    "topic_number": 2,
+    "title": "Operaciones con números enteros",
+    "description": "Práctica de adición, sustracción, multiplicación y división exacta de números enteros, aplicando la recta numérica, la regla de los signos y sus propiedades.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es el resultado de (-5) + (-8)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+13"
+        },
+        {
+          "id": "B",
+          "text": "-13"
+        },
+        {
+          "id": "C",
+          "text": "-3"
+        },
+        {
+          "id": "D",
+          "text": "+3"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando sumamos dos números enteros de signos iguales, sumamos sus valores absolutos (5 + 8 = 13) y anteponemos el signo común (-). El resultado es -13."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "En la recta numérica, sumar un número entero negativo significa desplazarse hacia la derecha.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En la recta numérica horizontal, sumar un entero positivo implica desplazarse hacia la derecha, mientras que sumar un entero negativo significa desplazarse hacia la izquierda."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Una congeladora está a -3 °C y luego su temperatura sube 6 °C. ¿Cuál es su temperatura actual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-9 °C"
+        },
+        {
+          "id": "B",
+          "text": "-3 °C"
+        },
+        {
+          "id": "C",
+          "text": "+3 °C"
+        },
+        {
+          "id": "D",
+          "text": "+9 °C"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Planteamos (-3) + (+6). Como tienen signos diferentes, restamos los valores absolutos (6 - 3 = 3) y colocamos el signo del mayor valor absoluto (+). La temperatura actual es +3 °C."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué propiedad de la adición en los números enteros se aplica en (+7) + (-7) = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elemento neutro"
+        },
+        {
+          "id": "B",
+          "text": "Conmutativa"
+        },
+        {
+          "id": "C",
+          "text": "Inverso aditivo"
+        },
+        {
+          "id": "D",
+          "text": "Asociativa"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Todo número entero a tiene un opuesto o inverso aditivo (-a) cuya suma con él siempre es igual a 0."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Calcula la diferencia entre una temperatura máxima de +3 °C y una mínima de -24 °C: (+3) - (-24).",
+      "options": [
+        {
+          "id": "A",
+          "text": "-27 °C"
+        },
+        {
+          "id": "B",
+          "text": "-21 °C"
+        },
+        {
+          "id": "C",
+          "text": "+21 °C"
+        },
+        {
+          "id": "D",
+          "text": "+27 °C"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Transformamos la sustracción en adición sumando al minuendo el opuesto del sustraendo: (+3) - (-24) = (+3) + (+24) = +27 °C."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La sustracción de números enteros cumple la propiedad conmutativa, es decir, a - b siempre es igual a b - a.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La sustracción en los números enteros no es conmutativa. Cambiar el orden cambia el signo del resultado; por ejemplo, (+8) - (+3) = +5, pero (+3) - (+8) = -5."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "¿Cuál es el producto de (-3) × (+4) × (-2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-24"
+        },
+        {
+          "id": "B",
+          "text": "+24"
+        },
+        {
+          "id": "C",
+          "text": "-14"
+        },
+        {
+          "id": "D",
+          "text": "+14"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiplicamos (-3) × (+4) = -12 y luego (-12) × (-2) = +24. Como hay una cantidad par de factores negativos (dos), el producto es positivo."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dividimos 0 entre cualquier número entero distinto de cero, como 0 ÷ (-15), el cociente es 0.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Para todo número entero a distinto de 0, se cumple que 0 ÷ a = 0. En cambio, la división entre cero (a ÷ 0) no está definida."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Camila tiene S/ 120 en su tarjeta. Realiza una compra de S/ 185, recibe un depósito de S/ 90 y finalmente paga un servicio de S/ 65. ¿Qué número entero representa su saldo final en soles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-40"
+        },
+        {
+          "id": "B",
+          "text": "+40"
+        },
+        {
+          "id": "C",
+          "text": "-90"
+        },
+        {
+          "id": "D",
+          "text": "+25"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Planteamos (+120) + (-185) + (+90) + (-65). Operando de izquierda a derecha: (-65) + (+90) = +25, y (+25) + (-65) = -40."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Resuelve la operación combinada: (-3) × [(-5) + (+9)] - (-18) ÷ (+3)",
+      "options": [
+        {
+          "id": "A",
+          "text": "-18"
+        },
+        {
+          "id": "B",
+          "text": "-6"
+        },
+        {
+          "id": "C",
+          "text": "+6"
+        },
+        {
+          "id": "D",
+          "text": "+18"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero resolvemos el corchete: (-5) + (+9) = +4. Luego multiplicamos y dividimos: (-3) × (+4) = -12 y (-18) ÷ (+3) = -6. Finalmente, (-12) - (-6) = (-12) + (+6) = -6."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

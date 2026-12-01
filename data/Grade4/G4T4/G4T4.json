@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G4T4",
+    "grade": 4,
+    "topic_number": 4,
+    "title": "Magnitudes derivadas",
+    "description": "Comprensión de las magnitudes derivadas, análisis dimensional, conversiones de velocidad, MRU, aceleración y MRUV.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes magnitudes es derivada y tiene como unidad en el Sistema Internacional el m/s²?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Longitud"
+        },
+        {
+          "id": "B",
+          "text": "Velocidad"
+        },
+        {
+          "id": "C",
+          "text": "Aceleración"
+        },
+        {
+          "id": "D",
+          "text": "Tiempo"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La aceleración es una magnitud derivada que relaciona la variación de velocidad con el tiempo, y su unidad en el SI es el metro por segundo al cuadrado (m/s²)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "La rapidez y la velocidad significan exactamente lo mismo porque ambas son magnitudes escalares.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La rapidez es una magnitud escalar basada en la distancia recorrida, mientras que la velocidad es una magnitud vectorial que considera el desplazamiento e indica dirección y sentido."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "En el análisis dimensional, ¿cuál es la expresión dimensional de la velocidad [v] en función de la longitud (L) y el tiempo (T)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L·T"
+        },
+        {
+          "id": "B",
+          "text": "L·T⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "L·T⁻²"
+        },
+        {
+          "id": "D",
+          "text": "L²·T⁻¹"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La velocidad se obtiene dividiendo distancia entre tiempo, por lo que su ecuación dimensional es [v] = L / T = L·T⁻¹."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Un autobús avanza a 108 km/h. ¿A cuántos metros por segundo (m/s) equivale esta rapidez?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 m/s"
+        },
+        {
+          "id": "B",
+          "text": "25 m/s"
+        },
+        {
+          "id": "C",
+          "text": "30 m/s"
+        },
+        {
+          "id": "D",
+          "text": "36 m/s"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para convertir de km/h a m/s multiplicamos por 5/18: 108 × (5/18) = 6 × 5 = 30 m/s."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Cuando un vehículo que avanza con velocidad positiva (vi > 0) frena hasta detenerse, su aceleración tiene signo negativo.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En un movimiento desacelerado (frenado), la velocidad final es menor que la inicial (vf < vi), por lo que la variación vf - vi es negativa y la aceleración es negativa (a < 0)."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un tren de carga avanza en MRU con rapidez constante de 72 km/h. ¿Qué distancia en metros recorre en 25 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "250 m"
+        },
+        {
+          "id": "B",
+          "text": "500 m"
+        },
+        {
+          "id": "C",
+          "text": "720 m"
+        },
+        {
+          "id": "D",
+          "text": "1800 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero convertimos 72 km/h a m/s: 72 × (5/18) = 20 m/s. Luego calculamos la distancia con MRU: d = v × t = 20 × 25 = 500 m."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un repartidor recorre 60 km a 30 km/h y luego otros 60 km a 20 km/h. ¿Cuál es su rapidez media en todo el trayecto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 km/h"
+        },
+        {
+          "id": "B",
+          "text": "25 km/h"
+        },
+        {
+          "id": "C",
+          "text": "26 km/h"
+        },
+        {
+          "id": "D",
+          "text": "50 km/h"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Los tiempos por tramo son t1 = 60/30 = 2 h y t2 = 60/20 = 3 h. La rapidez media es la distancia total entre el tiempo total: (60 + 60) / (2 + 3) = 120 / 5 = 24 km/h."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "En un gráfico velocidad vs. tiempo (v-t) de un movimiento rectilíneo, el área bajo la gráfica entre dos instantes representa la aceleración.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En una gráfica v-t, el área bajo la gráfica representa la distancia recorrida (d), mientras que la pendiente de la recta representa la aceleración."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Una camioneta circula a 72 km/h y frena con una desaceleración constante de módulo 4 m/s² hasta detenerse por completo. ¿Qué distancia recorre mientras frena?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 m"
+        },
+        {
+          "id": "B",
+          "text": "40 m"
+        },
+        {
+          "id": "C",
+          "text": "50 m"
+        },
+        {
+          "id": "D",
+          "text": "100 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Convertimos 72 km/h a 20 m/s. Como se detiene (vf = 0) y desacelera (a = -4 m/s²), aplicamos vf² = vi² + 2·a·d: 0 = 20² + 2(-4)d, de donde 8d = 400 y d = 50 m."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Un tren parte del reposo y acelera uniformemente a 1,5 m/s² durante 10 s; luego mantiene la rapidez alcanzada de forma constante durante 20 s adicionales. ¿Qué distancia total recorre en los 30 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "225 m"
+        },
+        {
+          "id": "B",
+          "text": "300 m"
+        },
+        {
+          "id": "C",
+          "text": "375 m"
+        },
+        {
+          "id": "D",
+          "text": "450 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "En el tramo 1 (MRUV): v1 = 0 + 1,5 × 10 = 15 m/s y d1 = (1/2)(1,5)(10²) = 75 m. En el tramo 2 (MRU): d2 = 15 × 20 = 300 m. Distancia total = 75 + 300 = 375 m."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

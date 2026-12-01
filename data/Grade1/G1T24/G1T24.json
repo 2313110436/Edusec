@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G1T24",
+    "grade": 1,
+    "topic_number": 24,
+    "title": "Medidas de figuras bidimensionales",
+    "description": "Cálculo de lados desconocidos, perímetros y áreas de triángulos, cuadriláteros y formas compuestas rectangulares.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál es la diferencia correcta entre el perímetro y el área de una figura bidimensional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El perímetro mide la superficie interior en cm² y el área el contorno en cm"
+        },
+        {
+          "id": "B",
+          "text": "El perímetro mide la longitud del contorno en unidades lineales y el área la superficie interior en unidades cuadradas"
+        },
+        {
+          "id": "C",
+          "text": "Ambos miden el contorno de la figura, pero el área se multiplica por 2"
+        },
+        {
+          "id": "D",
+          "text": "El perímetro solo se calcula en cuadriláteros y el área solo en triángulos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El perímetro es la suma de todos los lados del contorno (en cm, m, etc.) y el área mide la superficie interior (en cm², m², etc.)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Para calcular el área de un paralelogramo se debe multiplicar la medida de su base por la de su lado inclinado (oblicuo).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "El área del paralelogramo es base × altura perpendicular (que forma 90° con la base), nunca se usa el lado oblicuo como altura."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Un pañuelo cuadrado tiene un lado que mide 9 cm. ¿Cuáles son su perímetro y su área?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = 18 cm y A = 36 cm²"
+        },
+        {
+          "id": "B",
+          "text": "P = 36 cm y A = 81 cm²"
+        },
+        {
+          "id": "C",
+          "text": "P = 81 cm y A = 36 cm²"
+        },
+        {
+          "id": "D",
+          "text": "P = 36 cm y A = 18 cm²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En un cuadrado de lado 9 cm, el perímetro es 4 × 9 = 36 cm y el área es 9² = 81 cm²."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Una cometa con forma de rombo tiene una diagonal mayor de 8 dm y una diagonal menor de 6 dm. ¿Cuál es su área?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 dm²"
+        },
+        {
+          "id": "B",
+          "text": "14 dm²"
+        },
+        {
+          "id": "C",
+          "text": "24 dm²"
+        },
+        {
+          "id": "D",
+          "text": "28 dm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El área del rombo es (D × d) / 2. Entonces A = (8 × 6) / 2 = 48 / 2 = 24 dm²."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El perímetro de una figura compuesta en forma de 'U' es siempre igual al perímetro del rectángulo grande que la encierra.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En las figuras con entradas o cavidades en forma de 'U', las paredes internas de la abertura se suman al contorno, haciendo que el perímetro sea mayor que el del rectángulo exterior."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un jardín rectangular tiene un área de 48 m² y su base mide 8 m. ¿Cuánto mide su perímetro?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 m"
+        },
+        {
+          "id": "B",
+          "text": "24 m"
+        },
+        {
+          "id": "C",
+          "text": "28 m"
+        },
+        {
+          "id": "D",
+          "text": "56 m"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Primero hallamos la altura: h = 48 / 8 = 6 m. Luego calculamos el perímetro: P = 2 × (8 + 6) = 28 m."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un banderín triangular tiene un área de 90 cm² y su base mide 15 cm. ¿Cuánto mide su altura?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm"
+        },
+        {
+          "id": "B",
+          "text": "12 cm"
+        },
+        {
+          "id": "C",
+          "text": "15 cm"
+        },
+        {
+          "id": "D",
+          "text": "24 cm"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Despejamos la altura del área del triángulo: h = (2 × A) / b = (2 × 90) / 15 = 180 / 15 = 12 cm."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Calcula el área de un trapecio cuya base mayor mide 14 cm, su base menor mide 8 cm y su altura es de 4 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "44 cm²"
+        },
+        {
+          "id": "B",
+          "text": "88 cm²"
+        },
+        {
+          "id": "C",
+          "text": "26 cm²"
+        },
+        {
+          "id": "D",
+          "text": "56 cm²"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Aplicamos la fórmula del trapecio: A = ((B + b) × h) / 2 = ((14 + 8) × 4) / 2 = (22 × 4) / 2 = 44 cm²."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una figura en forma de 'L' tiene base inferior de 12 cm, lado izquierdo de 10 cm, lado superior de 5 cm y lado derecho inferior de 4 cm. Entonces los dos lados internos del escalón miden 7 cm y 6 cm.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El lado horizontal faltante es 12 - 5 = 7 cm y el lado vertical faltante es 10 - 4 = 6 cm."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una sala en forma de 'L' tiene base inferior de 10 m, pared izquierda de 8 m, borde superior de 4 m y pared derecha inferior de 3 m. Si colocar piso cerámico cuesta S/ 45 por m², ¿cuál será el costo total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 1620"
+        },
+        {
+          "id": "B",
+          "text": "S/ 2250"
+        },
+        {
+          "id": "C",
+          "text": "S/ 2700"
+        },
+        {
+          "id": "D",
+          "text": "S/ 3600"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El lado vertical del escalón mide 8 - 3 = 5 m. Dividimos en dos rectángulos horizontales: superior (4 × 5 = 20 m²) e inferior (10 × 3 = 30 m²). Área total = 50 m². Costo = 50 × 45 = S/ 2250."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "id": "G1T22",
+    "grade": 1,
+    "topic_number": 22,
+    "title": "Construcción de figuras geométricas",
+    "description": "Construcción con regla y compás de rectas, ángulos, triángulos y cuadriláteros aplicando sus propiedades geométricas.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Qué elemento geométrico es una porción de recta limitada por dos puntos extremos y tiene longitud medible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recta"
+        },
+        {
+          "id": "B",
+          "text": "Semirrecta o rayo"
+        },
+        {
+          "id": "C",
+          "text": "Segmento"
+        },
+        {
+          "id": "D",
+          "text": "Ángulo llano"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Un segmento es la porción de una recta limitada por dos puntos extremos y posee una longitud medible."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si la recta L1 es paralela a L3 (L1 ∥ L3) y la recta L2 es perpendicular a L1 (L2 ⊥ L1), entonces L2 también es perpendicular a L3.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Como L1 y L3 son paralelas y L2 corta a L1 formando un ángulo de 90°, la recta L2 también corta a L3 formando ángulos rectos."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cómo se llama la recta perpendicular a un segmento que pasa exactamente por su punto medio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secante oblicua"
+        },
+        {
+          "id": "B",
+          "text": "Mediatriz"
+        },
+        {
+          "id": "C",
+          "text": "Diagonal"
+        },
+        {
+          "id": "D",
+          "text": "Base menor"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La mediatriz es la recta perpendicular a un segmento que lo corta exactamente en su punto medio."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Según la desigualdad triangular, ¿con cuál de los siguientes tríos de medidas es posible construir un triángulo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm, 5 cm y 10 cm"
+        },
+        {
+          "id": "B",
+          "text": "3 cm, 4 cm y 9 cm"
+        },
+        {
+          "id": "C",
+          "text": "5 cm, 6 cm y 8 cm"
+        },
+        {
+          "id": "D",
+          "text": "2 cm, 6 cm y 8 cm"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Para que el triángulo exista, el lado mayor debe ser menor que la suma de los otros dos. Con 5 cm, 6 cm y 8 cm se cumple que 8 < 5 + 6 (8 < 11)."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si se intenta construir un triángulo por el criterio ALA con base AB = 8 cm, ∠A = 95° y ∠B = 90°, ¿qué sucede?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se forma un triángulo rectángulo"
+        },
+        {
+          "id": "B",
+          "text": "Se forma un triángulo obtusángulo"
+        },
+        {
+          "id": "C",
+          "text": "No es posible construirlo porque 95° + 90° > 180°"
+        },
+        {
+          "id": "D",
+          "text": "Se forma un triángulo equilátero"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Al sumar 95° + 90° = 185°, la suma supera los 180°, por lo que las semirrectas divergen y nunca se cruzarán."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Todo paralelogramo (incluidos el rombo y el romboide) tiene siempre sus cuatro ángulos interiores iguales a 90°.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Solo el cuadrado y el rectángulo tienen cuatro ángulos rectos (90°); el rombo y el romboide pueden tener ángulos agudos y obtusos."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Se construye con regla y compás un triángulo isósceles △ABC donde AB = AC = 5 cm y el ángulo comprendido ∠A = 70°. ¿Cuánto mide cada uno de los otros dos ángulos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35°"
+        },
+        {
+          "id": "B",
+          "text": "55°"
+        },
+        {
+          "id": "C",
+          "text": "70°"
+        },
+        {
+          "id": "D",
+          "text": "110°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Como los ángulos opuestos a los lados iguales miden igual (β), se cumple 70° + 2β = 180°, de donde 2β = 110° y β = 55°."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un trapecio rectángulo ABCD de bases paralelas AB y DC, los ángulos en la base mayor miden ∠A = 90° y ∠B = 68°. ¿Cuánto mide el ángulo ∠C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "102°"
+        },
+        {
+          "id": "C",
+          "text": "112°"
+        },
+        {
+          "id": "D",
+          "text": "122°"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como las bases AB y DC son paralelas, los ángulos conjugados internos ∠B y ∠C suman 180°: ∠C = 180° - 68° = 112°."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Se construye un rombo ABCD con regla y compás a partir de sus diagonales AC = 8 cm y BD = 6 cm, que son perpendiculares y se cortan en su punto medio O. ¿Cuánto mide cada lado del rombo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Las semidiagonales miden AO = 4 cm y BO = 3 cm. En el triángulo rectángulo △AOB, el lado mide AB = √(4² + 3²) = √25 = 5 cm."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Sofía construye un romboide PQRS con base PQ = 10 cm, lado PS = 6 cm y ángulo ∠P = 115°. ¿Cuál es el perímetro del romboide y la medida del ángulo ∠Q?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = 16 cm y ∠Q = 65°"
+        },
+        {
+          "id": "B",
+          "text": "P = 32 cm y ∠Q = 65°"
+        },
+        {
+          "id": "C",
+          "text": "P = 32 cm y ∠Q = 115°"
+        },
+        {
+          "id": "D",
+          "text": "P = 60 cm y ∠Q = 75°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Los lados opuestos son iguales, por lo que P = 2(10) + 2(6) = 32 cm. Además, ∠P y ∠Q son suplementarios: ∠Q = 180° - 115° = 65°."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

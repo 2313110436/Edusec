@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "id": "G5T21",
+    "grade": 5,
+    "topic_number": 21,
+    "title": "Eventos probabilísticos",
+    "description": "Cálculo de probabilidades para sucesos compuestos mediante las reglas de adición, multiplicación, probabilidad condicional y diagramas de árbol.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos sucesos A y B son mutuamente excluyentes (A ∩ B = ∅), ¿qué fórmula calcula P(A ∪ B)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P(A) · P(B)"
+        },
+        {
+          "id": "B",
+          "text": "P(A) + P(B)"
+        },
+        {
+          "id": "C",
+          "text": "P(A) + P(B) - P(A ∩ B)"
+        },
+        {
+          "id": "D",
+          "text": "1 - P(A)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cuando dos sucesos son mutuamente excluyentes no tienen resultados en común, por lo que P(A ∩ B) = 0 y la regla especial de la adición indica P(A ∪ B) = P(A) + P(B)."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos eventos A y B tienen probabilidad positiva y son mutuamente excluyentes, entonces también son independientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Si A y B son mutuamente excluyentes con P(A) > 0 y P(B) > 0, entonces P(A ∩ B) = 0 ≠ P(A) · P(B). Si ocurre uno, el otro queda descartado; por ello no son independientes."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Al lanzar un dado común de 6 caras, ¿cuál es la probabilidad de obtener un número menor que 3 o mayor que 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "5/6"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Los sucesos {1, 2} y {5, 6} son mutuamente excluyentes. Sumamos sus probabilidades: 2/6 + 2/6 = 4/6 = 2/3."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "De una baraja inglesa de 52 cartas (13 de cada palo), se extrae una carta al azar. ¿Cuál es la probabilidad de obtener un As o un corazón?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17/52"
+        },
+        {
+          "id": "B",
+          "text": "4/13"
+        },
+        {
+          "id": "C",
+          "text": "1/13"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Son sucesos compatibles porque existe el As de corazones. Aplicando la regla general de la adición: 4/52 + 13/52 - 1/52 = 16/52 = 4/13."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "La probabilidad condicional P(A | B) es siempre igual a P(B | A), porque ambas usan la intersección P(A ∩ B).",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "P(A | B) = P(A ∩ B) / P(B), mientras que P(B | A) = P(A ∩ B) / P(A). El evento después de la barra determina el denominador, por lo que en general no son iguales."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En un salón de 36 estudiantes, 22 aprobaron Física, 18 Química y 10 ambos cursos. Al elegir uno al azar, ¿cuál es la probabilidad de que NO haya aprobado ninguno de los dos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6"
+        },
+        {
+          "id": "B",
+          "text": "5/6"
+        },
+        {
+          "id": "C",
+          "text": "5/18"
+        },
+        {
+          "id": "D",
+          "text": "1/9"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Primero hallamos P(F ∪ Q) = 22/36 + 18/36 - 10/36 = 30/36 = 5/6. Usando el complemento: P(ninguno) = 1 - 5/6 = 1/6."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En un concurso, la probabilidad de que Lucía resuelva el problema final es 0,60, la de Mateo es 0,50 y la de Sofía es 0,80 (de forma independiente). ¿Cuál es la probabilidad de que al menos uno lo resuelva?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,24"
+        },
+        {
+          "id": "B",
+          "text": "0,04"
+        },
+        {
+          "id": "C",
+          "text": "0,96"
+        },
+        {
+          "id": "D",
+          "text": "0,80"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Calculamos primero la probabilidad de que ninguno lo resuelva: 0,40 · 0,50 · 0,20 = 0,04. Luego, P(al menos uno) = 1 - 0,04 = 0,96."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Al realizar extracciones sucesivas de una urna sin reposición, el denominador disminuye en 1 en cada etapa porque los sucesos son dependientes.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Sin reposición, cada extracción altera la cantidad total de elementos disponibles (n, n - 1, n - 2, ...), por lo que el resultado anterior modifica la probabilidad siguiente."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "En una tienda, el 60% de los clientes compra un celular (C), el 45% compra un protector (P) y el 30% compra ambos. ¿Cuál es la probabilidad condicional P(C | P)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "3/10"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos la definición de probabilidad condicional: P(C | P) = P(C ∩ P) / P(P) = 0,30 / 0,45 = 30/45 = 2/3."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "La Urna 1 tiene 3 bolillas rojas y 2 azules; la Urna 2 tiene 2 rojas y 4 azules. Se elige una urna al azar (probabilidad 1/2 cada una) y se saca una bolilla. ¿Cuál es la probabilidad de que sea roja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/11"
+        },
+        {
+          "id": "B",
+          "text": "7/15"
+        },
+        {
+          "id": "C",
+          "text": "1/5"
+        },
+        {
+          "id": "D",
+          "text": "14/15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Por diagrama de árbol sumamos ambos caminos: P(R) = (1/2 · 3/5) + (1/2 · 2/6) = 3/10 + 1/6 = 9/30 + 5/30 = 14/30 = 7/15."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

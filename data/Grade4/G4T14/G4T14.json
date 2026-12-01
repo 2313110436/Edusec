@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "id": "G4T14",
+    "grade": 4,
+    "topic_number": 14,
+    "title": "Medidas de formas bidimensionales",
+    "description": "Aplicación de razones e identidades trigonométricas, ángulos verticales, polígonos irregulares y sólidos compuestos.",
+    "version": 1,
+    "language": "es"
+  },
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "En un triángulo rectángulo, respecto al ángulo agudo α, el cateto opuesto mide 8 cm y el cateto adyacente mide 15 cm. ¿Cuál es el valor de sin α?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8/15"
+        },
+        {
+          "id": "B",
+          "text": "15/17"
+        },
+        {
+          "id": "C",
+          "text": "8/17"
+        },
+        {
+          "id": "D",
+          "text": "17/8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Por el teorema de Pitágoras, la hipotenusa es √(8² + 15²) = √(64 + 225) = √289 = 17 cm. Luego, sin α = CO / H = 8/17."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Tanto el ángulo de elevación como el ángulo de depresión siempre se miden respecto a la línea horizontal que pasa por los ojos del observador.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Los ángulos verticales (elevación y depresión) siempre se forman entre la línea horizontal y la línea visual, nunca respecto a una línea vertical."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Calcula el valor numérico de la expresión: E = 4·sin 30° + 5·cos 53° - tan 45°",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sustituimos los valores notables: E = 4(1/2) + 5(3/5) - 1 = 2 + 3 - 1 = 4."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Simplifica la siguiente expresión para un ángulo agudo θ: E = (1 - cos² θ) / sin θ + (1 - sin² θ) / cos θ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "sin θ + cos θ"
+        },
+        {
+          "id": "D",
+          "text": "tan θ + cot θ"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Usamos la identidad pitagórica sin² θ + cos² θ = 1: 1 - cos² θ = sin² θ y 1 - sin² θ = cos² θ. Al dividir, resulta sin² θ / sin θ + cos² θ / cos θ = sin θ + cos θ."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Para hallar el área superficial total de un sólido compuesto formado al unir dos sólidos simples por una cara común, se deben sumar directamente las áreas totales de ambos sólidos por separado.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al unir dos sólidos por una cara o base común, esa superficie queda oculta en el interior y debe excluirse; solo se suman las superficies expuestas al exterior."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Una persona de 1,7 m de estatura se ubica a 24 m de la base de un asta de bandera y observa su extremo superior con un ángulo de elevación de 37°. ¿Cuál es la altura total del asta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18,0 m"
+        },
+        {
+          "id": "B",
+          "text": "19,7 m"
+        },
+        {
+          "id": "C",
+          "text": "21,7 m"
+        },
+        {
+          "id": "D",
+          "text": "33,7 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Desde los ojos, x / 24 = tan 37° = 3/4, por lo que x = 18 m. Al sumar la estatura de la persona (1,7 m), la altura total del asta es 18 + 1,7 = 19,7 m."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Un terreno con forma de cuadrilátero irregular tiene vértices consecutivos A(0; 0), B(6; 0), C(8; 4) y D(2; 5), medidos en metros. Calcula su área usando el método de coordenadas (fórmula de Gauss).",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 m²"
+        },
+        {
+          "id": "B",
+          "text": "26 m²"
+        },
+        {
+          "id": "C",
+          "text": "28 m²"
+        },
+        {
+          "id": "D",
+          "text": "56 m²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Aplicando la fórmula de Gauss en orden antihorario: S₁ = 0(0) + 6(4) + 8(5) + 2(0) = 64 y S₂ = 0(6) + 0(8) + 4(2) + 5(0) = 8. Luego, A = (1/2)|64 - 8| = 56/2 = 28 m²."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 65,
+      "question": "A un terreno rectangular de 12 m por 7 m se le recorta en una esquina un triángulo rectángulo de catetos 3 m y 4 m. Si cercar todo su contorno cuesta S/ 25 por metro lineal, ¿cuál es el costo total del cerco?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 775"
+        },
+        {
+          "id": "B",
+          "text": "S/ 900"
+        },
+        {
+          "id": "C",
+          "text": "S/ 950"
+        },
+        {
+          "id": "D",
+          "text": "S/ 1950"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El lado inclinado del corte mide √(3² + 4²) = 5 m. Los lados del contorno miden 12 m, 7 m, (12 - 4) = 8 m, 5 m y (7 - 3) = 4 m. El perímetro es 12 + 7 + 8 + 5 + 4 = 36 m, y el costo es 36 × 25 = S/ 900."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Una pieza metálica está formada por un cilindro recto de radio r = 3 cm y altura 5 cm, unido por su cara superior a un cono recto del mismo radio r = 3 cm y altura 4 cm. ¿Cuál es su área superficial exterior total (incluyendo la base inferior) en términos de π?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45π cm²"
+        },
+        {
+          "id": "B",
+          "text": "51π cm²"
+        },
+        {
+          "id": "C",
+          "text": "54π cm²"
+        },
+        {
+          "id": "D",
+          "text": "72π cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La generatriz del cono es g = √(3² + 4²) = 5 cm. Sumamos las superficies exteriores: base inferior π(3²) = 9π cm², área lateral del cilindro 2π(3)(5) = 30π cm² y área lateral del cono π(3)(5) = 15π cm². Total = 9π + 30π + 15π = 54π cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 90,
+      "question": "Desde un punto en el suelo horizontal, una persona observa la cima de una torre con un ángulo de elevación de 37°. Luego camina 21 m en línea recta hacia la torre y observa la cima con un ángulo de elevación de 53°. ¿Cuál es la altura de la torre?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 m"
+        },
+        {
+          "id": "B",
+          "text": "28 m"
+        },
+        {
+          "id": "C",
+          "text": "32 m"
+        },
+        {
+          "id": "D",
+          "text": "36 m"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sea x la distancia final a la torre y h su altura: tan 53° = h/x = 4/3, luego x = 3h/4. En el primer punto, tan 37° = h/(x + 21) = 3/4, luego x + 21 = 4h/3. Restando: 4h/3 - 3h/4 = 21 → 7h/12 = 21 → h = 36 m."
+    }
+  ],
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

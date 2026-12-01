@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T12",
+    "grade": 2,
+    "topic_number": 12,
+    "title": "Magnitudes proporcionales",
+    "description": "Identificación de magnitudes directamente e inversamente proporcionales, cálculo de la constante de proporcionalidad, interpretación de gráficos y resolución de problemas.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Cuando dos magnitudes A y B son directamente proporcionales (D. P.), ¿qué operación entre sus valores correspondientes se mantiene siempre constante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La suma A + B"
+        },
+        {
+          "id": "B",
+          "text": "La diferencia B - A"
+        },
+        {
+          "id": "C",
+          "text": "El cociente B/A"
+        },
+        {
+          "id": "D",
+          "text": "El producto A × B"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Si A y B son directamente proporcionales, el cociente entre sus valores correspondientes es siempre igual a la constante de proporcionalidad directa: B/A = k."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si dos magnitudes aumentan juntas al mismo tiempo, entonces siempre son directamente proporcionales.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para ser directamente proporcionales no basta con que ambas aumenten juntas; deben hacerlo en la misma proporción manteniendo constante su cociente. Por ejemplo, la edad y la estatura de una persona aumentan juntas, pero no son D. P."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuál de las siguientes parejas de magnitudes es inversamente proporcional (I. P.)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La cantidad de cuadernos iguales comprados y el costo total"
+        },
+        {
+          "id": "B",
+          "text": "La velocidad de un automóvil y el tiempo que tarda en recorrer una misma distancia"
+        },
+        {
+          "id": "C",
+          "text": "Los kilogramos de arroz y el precio total a pagar"
+        },
+        {
+          "id": "D",
+          "text": "El número de semanas ahorrando una misma cuota y el ahorro acumulado"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para una misma distancia, si la velocidad del automóvil aumenta, el tiempo de viaje disminuye en la misma proporción; por lo tanto, velocidad y tiempo son magnitudes I. P."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cómo es la representación gráfica en el plano cartesiano de dos magnitudes inversamente proporcionales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Una línea recta ascendente que pasa por el origen (0; 0)"
+        },
+        {
+          "id": "B",
+          "text": "Una línea recta horizontal paralela al eje X"
+        },
+        {
+          "id": "C",
+          "text": "Una curva descendente en el primer cuadrante que nunca toca los ejes"
+        },
+        {
+          "id": "D",
+          "text": "Una línea recta descendente que corta a ambos ejes coordenados"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La gráfica de dos magnitudes I. P. es una curva decreciente (rama de hipérbola equilátera) en el primer cuadrante que nunca corta ni toca los ejes coordenados."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "La gráfica de dos magnitudes directamente proporcionales es una línea recta ascendente que parte desde el origen (0; 0) y su pendiente coincide con la constante k.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En una relación D. P. se cumple B = k × A. Cuando A = 0, B = 0, por lo que los puntos se alinean sobre una recta ascendente que pasa por (0; 0) con pendiente igual a k."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Si 5 kg de papa amarilla cuestan S/ 24,00, ¿cuánto costarán 8 kg de la misma papa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S/ 36,00"
+        },
+        {
+          "id": "B",
+          "text": "S/ 38,40"
+        },
+        {
+          "id": "C",
+          "text": "S/ 40,00"
+        },
+        {
+          "id": "D",
+          "text": "S/ 42,40"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La masa y el costo son magnitudes D. P. La constante de proporcionalidad es k = 24 / 5 = 4,80 soles por kg. Para 8 kg el costo es 4,80 × 8 = S/ 38,40."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Un grifo con un caudal de 30 L/min llena un depósito en 16 minutos. ¿Cuánto tiempo tardará en llenar el mismo depósito si el caudal se aumenta a 40 L/min?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 minutos"
+        },
+        {
+          "id": "B",
+          "text": "12 minutos"
+        },
+        {
+          "id": "C",
+          "text": "14 minutos"
+        },
+        {
+          "id": "D",
+          "text": "21 minutos"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "El caudal y el tiempo de llenado son magnitudes I. P., por lo que su producto es constante: 30 × 16 = 480 L. Con 40 L/min tardará 480 / 40 = 12 minutos."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si dos magnitudes A y B son inversamente proporcionales y el valor de A se triplica, entonces el valor correspondiente de B se divide entre 3.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "En magnitudes I. P., el producto A × B = k es constante. Si A se multiplica por 3, entonces B debe dividirse entre 3 para mantener el mismo producto."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 60,
+      "question": "Las magnitudes A y B son directamente proporcionales. Se sabe que cuando A = 3, B = 12; cuando A = 6, B = b; y cuando A = a, B = 36. ¿Cuál es el valor de a + b?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "33"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Como A y B son D. P., la constante es k = 12 / 3 = 4. Entonces b = 6 × 4 = 24 y a = 36 / 4 = 9. Finalmente, a + b = 9 + 24 = 33."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un grupo de 15 excursionistas lleva provisiones de agua que alcanzan exactamente para 8 días. Si antes de partir se unen 5 excursionistas más y todos consumen la misma ración diaria, ¿para cuántos días alcanzarán las provisiones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 días"
+        },
+        {
+          "id": "B",
+          "text": "6 días"
+        },
+        {
+          "id": "C",
+          "text": "7 días"
+        },
+        {
+          "id": "D",
+          "text": "10 días"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "La nueva cantidad de excursionistas es 15 + 5 = 20. Como la cantidad de personas y los días de duración son magnitudes I. P., igualamos productos: 15 × 8 = 20 × x, de donde x = 120 / 20 = 6 días."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

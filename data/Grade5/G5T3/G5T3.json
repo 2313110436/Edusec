@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G5T3",
+    "grade": 5,
+    "topic_number": 3,
+    "title": "Magnitudes derivadas",
+    "description": "Comprensión y aplicación de la velocidad, conversión de unidades, aceleración constante, lanzamiento vertical y desaceleración en el Sistema Internacional.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuál de las siguientes opciones corresponde a una magnitud derivada con su unidad oficial en el Sistema Internacional (S. I.)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Longitud — metro (m)"
+        },
+        {
+          "id": "B",
+          "text": "Tiempo — segundo (s)"
+        },
+        {
+          "id": "C",
+          "text": "Aceleración — metro por segundo al cuadrado (m/s²)"
+        },
+        {
+          "id": "D",
+          "text": "Velocidad — kilómetro por hora (km/h)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La aceleración es una magnitud derivada cuya unidad oficial en el S. I. es el m/s². La longitud y el tiempo son magnitudes fundamentales, y km/h no es la unidad oficial de velocidad en el S. I."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Si un avión vuela en línea recta con una velocidad muy alta pero constante de 250 m/s, entonces su aceleración es igual a 0 m/s².",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "La aceleración mide la variación de la velocidad respecto al tiempo. Si la velocidad permanece constante, no hay cambio de velocidad (Δv = 0) y la aceleración es cero."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Un bus urbano avanza a 54 km/h. ¿A cuántos metros por segundo (m/s) equivale esta velocidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 m/s"
+        },
+        {
+          "id": "B",
+          "text": "18 m/s"
+        },
+        {
+          "id": "C",
+          "text": "20 m/s"
+        },
+        {
+          "id": "D",
+          "text": "27 m/s"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Para convertir de km/h a m/s se multiplica por 5/18. Así, 54 × (5/18) = 3 × 5 = 15 m/s."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un corredor recorre una pista recta de 400 m en 50 s con velocidad constante. ¿Cuál es su velocidad en m/s y en km/h?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 m/s y 28,8 km/h"
+        },
+        {
+          "id": "B",
+          "text": "8 m/s y 14,4 km/h"
+        },
+        {
+          "id": "C",
+          "text": "10 m/s y 36 km/h"
+        },
+        {
+          "id": "D",
+          "text": "8 m/s y 2,2 km/h"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos v = d/t = 400/50 = 8 m/s. Al convertir a km/h multiplicando por 18/5 obtenemos 8 × (18/5) = 144/5 = 28,8 km/h."
+    },
+    {
+      "id": "Q005",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Un tren disminuye su velocidad de 30 m/s a 12 m/s en un intervalo de 6 s. ¿Cuál es su aceleración media?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 m/s²"
+        },
+        {
+          "id": "B",
+          "text": "-3 m/s²"
+        },
+        {
+          "id": "C",
+          "text": "-7 m/s²"
+        },
+        {
+          "id": "D",
+          "text": "-18 m/s²"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Aplicamos a = (v_f - v₀)/t = (12 - 30)/6 = -18/6 = -3 m/s². El signo negativo indica una desaceleración."
+    },
+    {
+      "id": "Q006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "En un movimiento rectilíneo con aceleración constante, la gráfica de posición versus tiempo (x vs. t) es una línea recta inclinada.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "La gráfica de velocidad vs. tiempo (v vs. t) es una línea recta inclinada, mientras que la de posición vs. tiempo (x vs. t) forma una curva parabólica porque depende de t²."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "Un móvil parte con una velocidad inicial de 4 m/s y acelera uniformemente a razón de 2 m/s² durante 10 s. ¿Qué distancia recorre en ese intervalo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 m"
+        },
+        {
+          "id": "B",
+          "text": "140 m"
+        },
+        {
+          "id": "C",
+          "text": "240 m"
+        },
+        {
+          "id": "D",
+          "text": "24 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Usamos x(t) = v₀t + (1/2)at²: x(10) = 4(10) + (1/2)(2)(10)² = 40 + 100 = 140 m."
+    },
+    {
+      "id": "Q008",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Se lanza un objeto verticalmente hacia arriba desde el suelo con v₀ = 29,4 m/s (g = 9,8 m/s², sin resistencia del aire). ¿Cuál es su altura máxima y el tiempo total que permanece en el aire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "h_máx = 44,1 m y t_total = 3 s"
+        },
+        {
+          "id": "B",
+          "text": "h_máx = 44,1 m y t_total = 6 s"
+        },
+        {
+          "id": "C",
+          "text": "h_máx = 88,2 m y t_total = 6 s"
+        },
+        {
+          "id": "D",
+          "text": "h_máx = 29,4 m y t_total = 3 s"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En la altura máxima v = 0, luego t_subida = 29,4/9,8 = 3 s. La altura máxima es h_máx = 29,4(3) - 4,9(3)² = 88,2 - 44,1 = 44,1 m. Por simetría, t_total = 2 × 3 = 6 s."
+    },
+    {
+      "id": "Q009",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Cuando una pelota lanzada verticalmente hacia arriba alcanza su altura máxima, tanto su velocidad instantánea como su aceleración valen cero.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "En la altura máxima la velocidad instantánea es 0 m/s, pero la aceleración de la gravedad nunca es cero: sigue actuando con a = -9,8 m/s²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Un bus viaja a 90 km/h y frena con aceleración constante de -5 m/s² hasta detenerse por completo. ¿Qué distancia recorre durante el frenado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "31,25 m"
+        },
+        {
+          "id": "B",
+          "text": "62,5 m"
+        },
+        {
+          "id": "C",
+          "text": "125 m"
+        },
+        {
+          "id": "D",
+          "text": "187,5 m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Primero convertimos: v₀ = 90 × (5/18) = 25 m/s. Se detiene cuando 0 = 25 - 5t, es decir, t = 5 s. La distancia de frenado es x(5) = 25(5) - (1/2)(5)(5)² = 125 - 62,5 = 62,5 m."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

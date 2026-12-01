@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T17",
+    "grade": 2,
+    "topic_number": 17,
+    "title": "Formas tridimensionales",
+    "description": "Identificación y clasificación de prismas y pirámides, cálculo de áreas y volúmenes, análisis de desarrollos planos y vistas ortogonales.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cuántas caras, vértices y aristas tiene un prisma cuya base es un hexágono?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 caras, 12 vértices y 18 aristas"
+        },
+        {
+          "id": "B",
+          "text": "6 caras, 12 vértices y 18 aristas"
+        },
+        {
+          "id": "C",
+          "text": "8 caras, 8 vértices y 12 aristas"
+        },
+        {
+          "id": "D",
+          "text": "7 caras, 7 vértices y 12 aristas"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Para un prisma de base hexagonal (n = 6), se cumple: caras C = 6 + 2 = 8, vértices V = 2 × 6 = 12 y aristas A = 3 × 6 = 18."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 20,
+      "question": "Todo prisma recto es necesariamente un prisma regular.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Para ser regular, un prisma debe ser recto y tener bases formadas por polígonos regulares. Por ejemplo, una caja de zapatos es un prisma recto con bases rectangulares, pero no es regular."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "¿Cómo está formado el desarrollo plano válido de un prisma pentagonal regular?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 rectángulos en fila y 2 pentágonos en lados opuestos de la fila"
+        },
+        {
+          "id": "B",
+          "text": "5 triángulos unidos y 1 pentágono como base"
+        },
+        {
+          "id": "C",
+          "text": "5 rectángulos en fila y 2 pentágonos unidos al mismo borde superior"
+        },
+        {
+          "id": "D",
+          "text": "7 rectángulos idénticos unidos lado con lado"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El desarrollo plano de un prisma recto de base pentagonal consta de 5 rectángulos laterales alineados y 2 pentágonos congruentes ubicados en lados opuestos de la franja."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 55,
+      "question": "En el desarrollo plano de un prisma recto de base cuadrada, la franja lateral formada por los 4 rectángulos mide 32 cm de largo total y 12 cm de altura. ¿Cuál es el área total del desarrollo plano?",
+      "options": [
+        {
+          "id": "A",
+          "text": "384 cm²"
+        },
+        {
+          "id": "B",
+          "text": "448 cm²"
+        },
+        {
+          "id": "C",
+          "text": "512 cm²"
+        },
+        {
+          "id": "D",
+          "text": "768 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "El largo de la franja equivale al perímetro de la base cuadrada (32 cm), así que cada lado mide 32 / 4 = 8 cm y cada base tiene área 8² = 64 cm². El área lateral es 32 × 12 = 384 cm², y el área total es 384 + 2 × 64 = 512 cm²."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "Si en una plantilla se dibujan 4 rectángulos consecutivos de 5 cm × 10 cm y dos cuadrados de 5 cm × 5 cm pegados ambos al borde superior de la franja, al plegarla se forma un prisma cuadrangular cerrado.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Al ubicar ambas bases al mismo lado de la franja lateral, los dos cuadrados se superponen en la parte superior y la base inferior queda completamente abierta."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Una pirámide tiene 12 aristas en total. ¿Qué polígono forma su base y cuántas caras tiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pentágono y 6 caras"
+        },
+        {
+          "id": "B",
+          "text": "Hexágono y 7 caras"
+        },
+        {
+          "id": "C",
+          "text": "Hexágono y 8 caras"
+        },
+        {
+          "id": "D",
+          "text": "Octógono y 9 caras"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "En una pirámide se cumple A = 2n, por lo que 2n = 12 da n = 6 lados (base hexagonal). El número total de caras es C = n + 1 = 6 + 1 = 7 caras."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "¿Cómo se ve la vista superior (planta) de una pirámide cuadrangular regular apoyada sobre su base con los lados paralelos a los ejes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un triángulo isósceles"
+        },
+        {
+          "id": "B",
+          "text": "Un cuadrado vacío sin líneas interiores"
+        },
+        {
+          "id": "C",
+          "text": "Un cuadrado con sus dos diagonales"
+        },
+        {
+          "id": "D",
+          "text": "Un rectángulo dividido en tres franjas"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Desde arriba se observa el contorno cuadrado de la base y las cuatro aristas laterales convergiendo en la cúspide central, formando las dos diagonales del cuadrado."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "El volumen de una pirámide es la tercera parte del volumen de un prisma que tiene exactamente la misma base y la misma altura.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "El volumen del prisma es V = A_b × h, mientras que el volumen de la pirámide es V = (A_b × h) / 3, es decir, exactamente la tercera parte."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 80,
+      "question": "Calcula el área total de una pirámide cuadrangular regular cuya arista básica mide 10 cm y cuya altura mide 12 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "260 cm²"
+        },
+        {
+          "id": "B",
+          "text": "340 cm²"
+        },
+        {
+          "id": "C",
+          "text": "360 cm²"
+        },
+        {
+          "id": "D",
+          "text": "400 cm²"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "La apotema de la base es 10 / 2 = 5 cm. Por Pitágoras, la apotema de la pirámide es √(12² + 5²) = √169 = 13 cm. Con perímetro P_b = 40 cm y área de base A_b = 100 cm², tenemos A_L = (40 × 13) / 2 = 260 cm² y A_T = 260 + 100 = 360 cm²."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Un sólido construido con cubos unitarios sobre una base de 3 × 2 tiene la matriz de alturas vista desde arriba: fila posterior [1, 2, 3] y fila anterior (al frente) [2, 1, 1]. ¿Cuántos cubos tiene en total y cuáles son las alturas de cada columna en la vista frontal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 cubos; alturas frontales: (2, 2, 3)"
+        },
+        {
+          "id": "B",
+          "text": "10 cubos; alturas frontales: (1, 2, 3)"
+        },
+        {
+          "id": "C",
+          "text": "10 cubos; alturas frontales: (3, 2, 1)"
+        },
+        {
+          "id": "D",
+          "text": "9 cubos; alturas frontales: (2, 1, 1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sumamos todas las casillas: 1 + 2 + 3 + 2 + 1 + 1 = 10 cubos. En la vista frontal tomamos el máximo de cada columna: máx(1, 2) = 2, máx(2, 1) = 2 y máx(3, 1) = 3, obteniendo (2, 2, 3)."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}

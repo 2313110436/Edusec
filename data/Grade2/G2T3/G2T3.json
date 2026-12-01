@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "id": "G2T3",
+    "grade": 2,
+    "topic_number": 3,
+    "title": "Fracciones heterogéneas",
+    "description": "Identificación, equivalencia, homogeneización mediante el m. c. m. y comparación de fracciones heterogéneas en la recta numérica y por producto cruzado.",
+    "version": 1,
+    "language": "es"
+  },
+
+  "settings": {
+    "individual": {
+      "enabled": true,
+      "show_correct_answers": false,
+      "show_explanations": false,
+      "grade_scale": {
+        "min": 0,
+        "max": 20,
+        "decimals": 0
+      }
+    },
+    "party": {
+      "enabled": true,
+      "min_players": 1,
+      "max_players": 40,
+      "question_time_seconds": 30,
+      "show_correct_answer_after_question": true,
+      "show_podium_after_question": true,
+      "podium_duration_seconds": 5,
+      "final_podium": true
+    }
+  },
+
+  "questions": [
+    {
+      "id": "Q001",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "¿Cuándo dos o más fracciones son heterogéneas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuando tienen el mismo numerador"
+        },
+        {
+          "id": "B",
+          "text": "Cuando tienen diferente denominador"
+        },
+        {
+          "id": "C",
+          "text": "Cuando representan números enteros"
+        },
+        {
+          "id": "D",
+          "text": "Cuando tienen el mismo denominador"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Dos o más fracciones son heterogéneas cuando tienen diferente denominador, porque la unidad se dividió en distinta cantidad de partes iguales."
+    },
+    {
+      "id": "Q002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 25,
+      "question": "Dos fracciones heterogéneas nunca pueden ser equivalentes ni representar la misma cantidad.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Dos fracciones con distinto denominador pueden ser equivalentes y representar la misma cantidad, como 1/3 y 3/9, ya que 1 × 9 = 3 × 3."
+    },
+    {
+      "id": "Q003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 30,
+      "question": "Dos carpinteros cortan tablones iguales: uno usa 1/5 de su tablón y el otro usa 1/2 del suyo. ¿Cuál fracción representa una porción mayor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/5, porque 5 es mayor que 2"
+        },
+        {
+          "id": "B",
+          "text": "1/2, porque la unidad se dividió en menos partes y cada parte es más grande"
+        },
+        {
+          "id": "C",
+          "text": "Ambas representan exactamente la misma cantidad"
+        },
+        {
+          "id": "D",
+          "text": "No se pueden comparar porque tienen distinto denominador"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Un denominador más grande indica que la unidad se dividió en partes más pequeñas. Por eso, 1/2 es mayor que 1/5."
+    },
+    {
+      "id": "Q004",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "points": 1000,
+      "time_limit_seconds": 35,
+      "question": "Aplicando el producto cruzado (a × d = b × c), ¿qué par de fracciones heterogéneas son equivalentes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/5 y 7/10"
+        },
+        {
+          "id": "B",
+          "text": "4/6 y 10/15"
+        },
+        {
+          "id": "C",
+          "text": "2/3 y 5/9"
+        },
+        {
+          "id": "D",
+          "text": "1/4 y 3/8"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Para 4/6 y 10/15, multiplicamos en aspa: 4 × 15 = 60 y 6 × 10 = 60. Como ambos productos son iguales, son fracciones equivalentes."
+    },
+    {
+      "id": "Q005",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 40,
+      "question": "En la recta numérica dividida en 8 partes iguales entre 0 y 1, 1/2 equivale a 4/8 y queda a la izquierda de 5/8, por lo que 1/2 < 5/8.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "TRUE",
+      "explanation": "Al dividir la unidad en 8 partes iguales, 1/2 = 4/8 se ubica en la cuarta marca y 5/8 en la quinta marca. Como está más a la izquierda, 1/2 < 5/8."
+    },
+    {
+      "id": "Q006",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "Al homogeneizar las fracciones 1/4 y 5/6 utilizando el m. c. m. de sus denominadores, ¿qué fracciones homogéneas se obtienen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/12 y 10/12"
+        },
+        {
+          "id": "B",
+          "text": "1/12 y 5/12"
+        },
+        {
+          "id": "C",
+          "text": "6/24 y 15/24"
+        },
+        {
+          "id": "D",
+          "text": "4/12 y 6/12"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Calculamos m. c. m.(4; 6) = 12. Amplificamos 1/4 por 3 para obtener 3/12 y amplificamos 5/6 por 2 para obtener 10/12."
+    },
+    {
+      "id": "Q007",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 50,
+      "question": "En el mercado, un puesto vende 3/4 kg de mandarinas a S/ 6,00 y otro vende 2/3 kg al mismo precio. Al comparar con el producto cruzado, ¿qué relación es correcta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4 < 2/3, porque 9 < 8"
+        },
+        {
+          "id": "B",
+          "text": "3/4 > 2/3, porque 3 × 3 = 9 y 4 × 2 = 8"
+        },
+        {
+          "id": "C",
+          "text": "3/4 = 2/3, porque ambos cuestan S/ 6,00"
+        },
+        {
+          "id": "D",
+          "text": "2/3 > 3/4, porque 4 × 2 = 8 es el primer producto"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Respetando el orden en el método del aspa, para 3/4 el primer producto es 3 × 3 = 9 y para 2/3 el segundo producto es 4 × 2 = 8. Como 9 > 8, se cumple que 3/4 > 2/3."
+    },
+    {
+      "id": "Q008",
+      "type": "true_false",
+      "difficulty": "medium",
+      "points": 1000,
+      "time_limit_seconds": 45,
+      "question": "Para calcular cuánta harina reúnen 2/3 kg y 1/4 kg, se deben sumar numeradores y denominadores entre sí para obtener 3/7 kg.",
+      "options": [
+        {
+          "id": "TRUE",
+          "text": "Verdadero"
+        },
+        {
+          "id": "FALSE",
+          "text": "Falso"
+        }
+      ],
+      "correct_answer": "FALSE",
+      "explanation": "Nunca se suman los denominadores al operar fracciones heterogéneas. Primero se homogeneizan con m. c. m.(3; 4) = 12: 8/12 + 3/12 = 11/12 kg."
+    },
+    {
+      "id": "Q009",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 75,
+      "question": "Al homogeneizar las tres fracciones 2/5, 3/4 y 7/10 mediante el m. c. m. de sus denominadores, ¿qué resultado se obtiene?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8/20, 15/20 y 14/20"
+        },
+        {
+          "id": "B",
+          "text": "4/20, 12/20 y 14/20"
+        },
+        {
+          "id": "C",
+          "text": "8/40, 30/40 y 28/40"
+        },
+        {
+          "id": "D",
+          "text": "10/20, 15/20 y 14/20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "El m. c. m.(5; 4; 10) = 20. Amplificando cada fracción obtenemos 2/5 = 8/20 (× 4), 3/4 = 15/20 (× 5) y 7/10 = 14/20 (× 2)."
+    },
+    {
+      "id": "Q010",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "points": 1000,
+      "time_limit_seconds": 85,
+      "question": "Ordena de menor a mayor las fracciones 5/6, 2/3, 7/12 y 3/4 homogeneizándolas con su m. c. m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3 < 7/12 < 3/4 < 5/6"
+        },
+        {
+          "id": "B",
+          "text": "7/12 < 3/4 < 2/3 < 5/6"
+        },
+        {
+          "id": "C",
+          "text": "7/12 < 2/3 < 3/4 < 5/6"
+        },
+        {
+          "id": "D",
+          "text": "5/6 < 3/4 < 2/3 < 7/12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Con m. c. m.(3; 4; 6; 12) = 12, homogeneizamos: 5/6 = 10/12, 2/3 = 8/12, 7/12 = 7/12 y 3/4 = 9/12. Ordenando los numeradores: 7/12 < 2/3 < 3/4 < 5/6."
+    }
+  ],
+
+  "individual": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": true,
+    "allow_question_navigation": false,
+    "show_final_score": true
+  },
+
+  "party": {
+    "question_order": [
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "shuffle_questions": false,
+    "shuffle_options": false,
+    "scoring": {
+      "correct_answer_points": 500,
+      "speed_bonus_max": 500,
+      "first_answer_bonus": 0,
+      "incorrect_answer_points": 0,
+      "no_answer_points": 0
+    }
+  }
+}
